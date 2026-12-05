@@ -55,3 +55,10 @@
 - [Support](https://klenzer.online/legal/support/)
 - [Privacy Policy](https://klenzer.online/legal/privacy/)
 - [Terms of Use](https://klenzer.online/legal/terms/)
+
+<!-- seo:start -->
+## Reviews, comparisons and articles
+
+- [Klenzer vs Slidebox: which iPhone photo cleaner fits you?](https://klenzer.online/compare/klenzer-vs-slidebox/): Klenzer and Slidebox compared using their App Store listings: features, free limits, pricing, size, iOS support, languages and ratings, with where each one wins.
+- [Klenzer review: what it cleans, what is free and what to know first](https://klenzer.online/reviews/klenzer-ai-storage-cleaner/): A plain review of Klenzer, the iPhone photo and storage cleaner: duplicates, screenshots, large videos, contacts, the free daily limit, Pro, privacy and limits.
+<!-- seo:end -->
