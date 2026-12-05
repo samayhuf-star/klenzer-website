@@ -1,0 +1,9 @@
+{
+ "_note": "Live store listings, verified via iTunes lookup on 2026-12-05. seo.mjs merges these over tools/apps.mjs for store buttons. storeName is the exact App Store title. Add play URLs only after verifying a live Google Play listing.",
+ "klenzer-app": {"ios": "https://apps.apple.com/us/app/id6820685404", "storeName": "Klenzer AI: Storage Cleaner"},
+ "alarm-klock": {"ios": "https://apps.apple.com/us/app/id6835240404", "storeName": "Alarm Klock: Wake-Up Missions"},
+ "ank-numerology": {"ios": "https://apps.apple.com/us/app/id6835341528", "storeName": "Ank Numerology"},
+ "divi-mood": {"ios": "https://apps.apple.com/us/app/id6835859517", "storeName": "Divi Mood: Cycle & Journal"},
+ "stargaze": {"ios": "https://apps.apple.com/us/app/id6835335478", "storeName": "Stargaze: AR Sky Map Finder"},
+ "scanwise": {"ios": "https://apps.apple.com/us/app/id6833134833", "storeName": "Scanwise: QR Code Scanner"}
+}
