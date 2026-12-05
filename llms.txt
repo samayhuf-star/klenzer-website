@@ -1,10 +1,10 @@
 # Apps by Sunny Vashisht
 
-> Directory of 28 iPhone and Android apps published by Sunny Vashisht. Contact: samayhuf@gmail.com.
+> Directory of 29 iPhone and Android apps published by Sunny Vashisht. Contact: samayhuf@gmail.com.
 
 ## Apps
 
-- [Klenzer](https://klenzer.online/klenzer-app/): Free up phone storage in a few taps. Platforms: iPhone, Android. Free to scan and review, with 10 free actions a day. Pro: $5.99/month or $29.99/year with a 7-day free trial, or $29.99 lifetime. Prices can differ by country and are shown in the App Store before you buy.
+- [Klenzer AI: Storage Cleaner](https://klenzer.online/klenzer-app/): Free up phone storage in a few taps. Platforms: iPhone, Android. Free to scan and review, with 10 free actions a day. Klenzer Pro removes the daily limit and adds Convert Live Photo to still. Pro is a weekly, monthly or yearly subscription, or a one-time Lifetime unlock. Monthly and yearly plans can start with a 7-day free trial for eligible new subscribers. Prices are shown in the app and can differ by country.
 - [Lulla - Sleep Sounds](https://klenzer.online/lulla/): Calming sounds for faster, deeper sleep. Platforms: iPhone, Android. $4.99/month, annual plan 30% off.
 - [Chezz: City Chess League](https://klenzer.online/chezz/): Chess against bots and real players, with city leaderboards. Platforms: iPhone, Android. Free to start with a premium unlock.
 - [Twist 21](https://klenzer.online/twist-21/): Blackjack meets UNO-style action cards. Platforms: iPhone, Android. Free to play. Optional chip packs from $1.99 to $49.99. Chips have no cash value.
@@ -12,9 +12,10 @@
 - [Alarm Klock](https://klenzer.online/alarm-klock/): An alarm clock that actually gets you out of bed. Platforms: iPhone, Android. 7-day free trial, then $2.99/month or $19.99/year. Cancel in Settings › your name › Subscriptions. Prices can differ by country and are shown in the App Store before you buy.
 - [Klarity](https://klenzer.online/klarity/): Pause before you open the apps that eat your day. Platforms: iPhone. Pricing will be announced at launch.
 - [Pondly](https://klenzer.online/pondly/): A water tracker with a penguin that grows as you hydrate. Platforms: iPhone. Pricing will be announced at launch.
-- [Momentum – Men’s Workout](https://klenzer.online/momentum-mens-workout/): Sleek, minimalist workouts for every level. Platforms: iPhone. Pricing will be announced at launch.
+- [Surefit: Gym & Home Workouts](https://klenzer.online/surefit/): Strength sessions built around you, at home or in the gym. Platforms: iPhone. Beginner sessions, the workout player and progress are free. Surefit Pro is $2.99 a week, $5.99 a month or $29.99 a year, each with a 7-day free trial for new subscribers, or $39.99 lifetime. Prices can differ by country and are shown in the App Store before you buy.
 - [Hybrid Trainer](https://klenzer.online/hyrox-coach/): Hybrid training with an AI coach, at your pace. Platforms: iPhone. Free to start with 20 AI coach replies each month. Final pricing will be announced at launch.
 - [ClearScan](https://klenzer.online/clearscan/): Document scanner with no watermark, ever. Platforms: iPhone. Free core features with an optional subscription.
+- [Scanwise: QR Code Scanner](https://klenzer.online/scanwise/): Scan any QR code or barcode, and know if the link is safe before you open it. Platforms: iPhone. Scanning, Safe-Link Shield, basic QR creation and recent history are free. Scanwise Pro is $2.99 a month or $19.99 a year, each with a 7-day free trial. Prices can differ by country and are shown in the App Store before you buy.
 - [Photo Clutter Sorter](https://klenzer.online/photo-clutter-sorter/): Sort screenshots into lists. Platforms: iPhone. Pricing will be announced at launch.
 - [Photo Info Scanner](https://klenzer.online/photo-info-scanner/): Pull links, text and places out of your photos. Platforms: iPhone, Android. Free trial, then the same plans as our other apps.
 - [Ank Numerology](https://klenzer.online/ank-numerology/): Numerology readings built on the Lo Shu grid. Platforms: iPhone. Free short reading to start. Ank Pro: $1.99/week, $3.99/month or $19.99/year, as shown on the App Store. Prices can differ by country.
