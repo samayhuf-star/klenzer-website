@@ -1,0 +1,98 @@
+{
+ "type": "blog",
+ "slug": "how-to-stop-hitting-snooze",
+ "app": "alarm-klock",
+ "campaign": "how-to-stop-hitting-snooze",
+ "date": "2026-12-06",
+ "title": "How to Stop Hitting Snooze: 9 Habits That Work",
+ "h1": "How to stop hitting snooze: 9 habits that make mornings easier",
+ "desc": "Why you keep hitting snooze, what morning grogginess really is, and 9 practical habits to stop, from sleep timing and light to alarms that need you awake.",
+ "tldr": "Most people hit snooze because they are short on sleep or waking at a time their body clock does not expect. Fix the night first: aim for 7 or more hours (the CDC figure for adults 18 to 60) and keep the same wake time every day. Then make the morning harder to undo: move the alarm away from the bed, limit or turn off snooze, get light straight away, and if you still switch alarms off half-asleep, use an alarm that only stops after a small task.",
+ "sections": [
+  {
+   "h": "Why the snooze button is so hard to resist",
+   "html": "<p>The first minutes after waking are the hardest part of the day to make good decisions. Sleep researchers call that groggy, slow feeling <b>sleep inertia</b>. The Sleep Foundation describes it as the grogginess, disorientation and drop in thinking ability that follows waking, and says it generally lasts 15 to 60 minutes, sometimes longer. In other words, the version of you holding the phone at 6:30 a.m. is not the version that set the alarm the night before.</p><p>That is why willpower alone rarely works. The snooze button asks a groggy brain a simple question, <i>a few more minutes?</i>, and the answer is almost always yes. The habits below work because they either reduce how groggy you are, or take the decision away from the groggy version of you.</p>"
+  },
+  {
+   "h": "First, check whether you are simply short on sleep",
+   "html": "<p>Heavy snoozing is often a sign that the alarm is cutting your sleep short. The CDC recommends <b>7 or more hours</b> a night for adults aged 18 to 60, 7 to 9 hours for ages 61 to 64, and 7 to 8 hours for 65 and older. Teens aged 13 to 17 need 8 to 10 hours.</p><table class=\"tbl\"><tr><th>Age</th><th>Recommended sleep (CDC)</th></tr><tr><td>Teens 13 to 17</td><td>8 to 10 hours</td></tr><tr><td>Adults 18 to 60</td><td>7 or more hours</td></tr><tr><td>Adults 61 to 64</td><td>7 to 9 hours</td></tr><tr><td>Adults 65 and older</td><td>7 to 8 hours</td></tr></table><p>Count back from your alarm. If you need to be up at 6:30 and you are asleep at midnight, no alarm trick will make 6:30 feel easy. The NHLBI at the US National Institutes of Health puts it plainly: the first step to better sleep habits is giving yourself enough time to sleep.</p>"
+  },
+  {
+   "h": "9 habits that help you stop snoozing",
+   "html": "<ol><li><b>Protect a real bedtime.</b> Set a reminder for the time you need to start winding down, not just the time you need to wake up. The NHLBI suggests using the hour before bed as quiet time and avoiding bright screens, since light can signal the brain that it is time to be awake.</li><li><b>Keep one wake time, weekends included.</b> Both the CDC and the NHLBI recommend going to bed and getting up at the same time every day. The NHLBI suggests keeping the weekday and weekend difference to about an hour; sleeping in late on weekends can disrupt your body clock, which makes Monday's alarm feel brutal.</li><li><b>Put the alarm out of reach.</b> If you have to stand up and walk to turn it off, you have already done the hardest part. Across the room or just outside the door both work.</li><li><b>Limit snooze, or turn it off.</b> On iPhone, Apple's Clock app lets you turn Snooze off for each alarm and, on recent iOS versions, choose the snooze duration. If an all-or-nothing switch is too strict, an alarm with a snooze limit is a middle ground: one or two snoozes, then it stays on.</li><li><b>Set the alarm for when you really need to get up.</b> Setting it 30 minutes early so you can snooze three times trades half an hour of unbroken sleep for broken, light dozing. Set one alarm for the real time instead.</li><li><b>Get light straight away.</b> The NIH's National Institute of General Medical Sciences says light and dark have the biggest influence on circadian rhythms, the body's 24-hour cycle. Open the curtains or switch on a bright light as soon as the alarm goes, and get outside during the day when you can, as the NHLBI also recommends.</li><li><b>Give yourself a small task that needs you awake.</b> A sum to solve, a short pattern to repeat, or a walk to the bathroom sink keeps your brain working through the worst of the grogginess, so you do not drift straight back to sleep. This is the idea behind mission alarms (more below).</li><li><b>Watch caffeine, alcohol and late meals.</b> The NHLBI notes caffeine's effects can last up to 8 hours, so an afternoon coffee can delay sleep, and it recommends avoiding heavy meals and alcohol close to bedtime. The CDC also advises avoiding caffeine in the afternoon or evening.</li><li><b>Keep the bedroom quiet, cool and dark.</b> Better sleep at night means less to pay back in the morning. A softer, gradually rising alarm sound is also worth trying: the Sleep Foundation suggests gentle waking, as jarring alarms can make grogginess worse.</li></ol>"
+  },
+  {
+   "h": "A simple one-week plan",
+   "html": "<p>Changing everything at once rarely sticks. Try this order instead, one step every day or two:</p><ul><li><b>Days 1 and 2:</b> pick your fixed wake time and a bedtime that gives you the hours above. Set a bedtime reminder.</li><li><b>Days 3 and 4:</b> move the phone or alarm across the room, and set the alarm for the real time you need to get up. Limit snooze to one or none.</li><li><b>Days 5 and 6:</b> open the curtains or turn on a light the moment you stand up. Drink a glass of water before you look at your phone.</li><li><b>Day 7 and the weekend:</b> keep the same wake time, within about an hour. This is the step most people skip, and it is what makes Monday easier.</li></ul><p>If you are still switching alarms off without remembering it by the end of the week, add a task-based alarm.</p>"
+  },
+  {
+   "h": "Try a mission alarm",
+   "html": "<p>A mission alarm only stops after you complete a task, so you cannot silence it half-asleep. Several iPhone apps work this way. We publish one of them, <a href=\"/alarm-klock/\">Alarm Klock</a> (listed on the App Store as Alarm Klock: Wake-Up Missions). According to its App Store listing, you choose a brain mission such as math, memory, typing or colour clash, or a move mission such as walking a set number of steps, shaking the phone or taking a photo of a place you choose, and the alarm keeps ringing until you finish it. It also has a gentle volume ramp, snooze limits and repeat by day, and it needs no account. It is free to download, with a Premium subscription that adds extra move missions; the price is shown in the app.</p><figure class=\"viz shot\"><img src=\"/alarm-klock/img/ring.webp\" alt=\"Alarm Klock Color clash mission at 7:00, tap the colour of the text, not the word, five in a row\" width=\"270\" loading=\"lazy\"><figcaption><span class=\"tag\">App screenshot</span> A Color clash mission: the alarm stops after five correct answers in a row.</figcaption></figure><p>Whatever app you use, it is only one part of the fix. A mission alarm gets you up; enough sleep and a steady wake time are what make getting up feel less awful. Our <a href=\"/reviews/alarm-klock-wake-up-missions/\">Alarm Klock review</a> covers what is free, what Premium adds and its limits in detail.</p>"
+  },
+  {
+   "h": "Snoozing vs sleeping through the alarm",
+   "html": "<p>These are related but different problems. If you hear the alarm and hit snooze, the habits above are the fix. If you do not hear it at all, or turn it off with no memory of doing so, start with our guide for <a href=\"/articles/how-to-wake-up-heavy-sleeper/\">heavy sleepers who sleep through alarms</a>, which looks at volume, placement and backup alarms.</p>"
+  },
+  {
+   "h": "When to talk to a doctor",
+   "html": "<p>Snoozing now and then is normal. But the CDC lists feeling sleepy or tired even after getting enough sleep as a sign of poor sleep quality, and names sleep disorders such as insomnia, sleep apnea, restless legs syndrome and narcolepsy that can stop people getting enough good sleep no matter how hard they try. If you are regularly exhausted despite 7 or more hours, struggle to stay awake during the day, or a partner notices loud snoring or pauses in your breathing, talk to a healthcare provider. The CDC suggests keeping a sleep diary of when you go to bed, wake up, nap, exercise and have caffeine or alcohol, which helps that conversation. No app or habit replaces medical advice.</p>"
+  }
+ ],
+ "faq": [
+  [
+   "Why do I keep hitting snooze?",
+   "Usually because you are short on sleep, waking at an irregular time, or groggy from sleep inertia, which the Sleep Foundation says generally lasts 15 to 60 minutes after waking. A groggy brain will almost always choose a few more minutes."
+  ],
+  [
+   "Is hitting snooze bad for you?",
+   "An occasional snooze is not a problem. The issue is relying on it every day: snooze time is broken into short chunks, it makes it easy to oversleep, and it often signals that you need more sleep or a steadier schedule."
+  ],
+  [
+   "How do I turn off snooze on iPhone?",
+   "Open Clock, tap Alarms, tap the alarm's time, turn off Snooze and save. Apple's Clock app also lets you set a snooze duration on recent iOS versions."
+  ],
+  [
+   "How much sleep do adults need?",
+   "The CDC recommends 7 or more hours for adults aged 18 to 60, 7 to 9 hours for ages 61 to 64, and 7 to 8 hours for 65 and older."
+  ],
+  [
+   "Do mission alarms work?",
+   "They take the decision away from your groggy self, because the alarm only stops after a task such as solving sums or walking. They work best alongside enough sleep and a regular wake time."
+  ]
+ ],
+ "sources": [
+  [
+   "CDC: About Sleep (recommended hours, sleep habits, sleep diary)",
+   "https://www.cdc.gov/sleep/about/index.html"
+  ],
+  [
+   "NHLBI, NIH: Healthy Sleep Habits",
+   "https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits"
+  ],
+  [
+   "NIGMS, NIH: Circadian Rhythms",
+   "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx"
+  ],
+  [
+   "Sleep Foundation: Sleep Inertia",
+   "https://www.sleepfoundation.org/how-sleep-works/sleep-inertia"
+  ],
+  [
+   "Apple Support: Set an alarm in Clock on iPhone",
+   "https://support.apple.com/guide/iphone/set-an-alarm-iph2909d3a74/ios"
+  ],
+  [
+   "Alarm Klock: Wake-Up Missions on the App Store",
+   "https://apps.apple.com/us/app/alarm-klock-wake-up-missions/id6835240404"
+  ]
+ ],
+ "related": [
+  "review/alarm-klock-wake-up-missions",
+  "/articles/how-to-wake-up-heavy-sleeper/",
+  "/articles/"
+ ],
+ "cta": {
+  "h": "An alarm that needs you awake",
+  "p": "Alarm Klock only stops after a wake-up mission. Free to download, no account needed."
+ }
+}

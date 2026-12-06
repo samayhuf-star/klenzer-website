@@ -60,6 +60,8 @@
 <!-- seo:start -->
 ## Reviews, comparisons and articles
 
+- [How to stop hitting snooze: 9 habits that make mornings easier](https://klenzer.online/articles/how-to-stop-hitting-snooze/): Why you keep hitting snooze, what morning grogginess really is, and 9 practical habits to stop, from sleep timing and light to alarms that need you awake.
+- [Alarm Klock review: mission alarms, what Premium adds and what to know first](https://klenzer.online/reviews/alarm-klock-wake-up-missions/): A plain review of Alarm Klock, the iPhone alarm that only stops after a wake-up mission: brain and move missions, snooze limits, Premium, privacy and limits.
 - [Klenzer vs Slidebox: which iPhone photo cleaner fits you?](https://klenzer.online/compare/klenzer-vs-slidebox/): Klenzer and Slidebox compared using their App Store listings: features, free limits, pricing, size, iOS support, languages and ratings, with where each one wins.
 - [Klenzer review: what it cleans, what is free and what to know first](https://klenzer.online/reviews/klenzer-ai-storage-cleaner/): A plain review of Klenzer, the iPhone photo and storage cleaner: duplicates, screenshots, large videos, contacts, the free daily limit, Pro, privacy and limits.
 <!-- seo:end -->
