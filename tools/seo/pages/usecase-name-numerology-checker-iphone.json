@@ -1,0 +1,79 @@
+{
+ "type": "usecase",
+ "slug": "name-numerology-checker-iphone",
+ "app": "ank-numerology",
+ "campaign": "name-numerology-checker-iphone",
+ "date": "2026-12-11",
+ "title": "Name Numerology Checker Apps for iPhone: Test a Spelling",
+ "h1": "Name numerology checker apps: test a spelling on your iPhone before you change it",
+ "desc": "How name numerology works, Chaldean vs Pythagorean letter values with a worked example, and five iPhone apps that check a name or spelling, from their listings.",
+ "tldr": "A name number adds up letter values, and the result depends on the table: Chaldean and Pythagorean give different numbers for the same name. Ank Numerology (ours), Numerology: Life Path &amp; Name and Pocket Numerology check a name against your birth numbers or show letter values as you type; Numerology by Nic Kolbe and CUE work on any word. Treat the result as reflection, and never change a legal name on numerology alone.",
+ "sections": [
+  {
+   "h": "Why the same name gets different numbers",
+   "html": "<p>Name numerology gives each letter a number, adds them up and reduces the total to one digit. The catch is that there are two common letter tables.</p><table class=\"tbl\"><tr><th>Value</th><th>Chaldean letters</th><th>Pythagorean letters</th></tr><tr><td>1</td><td>A I J Q Y</td><td>A J S</td></tr><tr><td>2</td><td>B K R</td><td>B K T</td></tr><tr><td>3</td><td>C G L S</td><td>C L U</td></tr><tr><td>4</td><td>D M T</td><td>D M V</td></tr><tr><td>5</td><td>E H N X</td><td>E N W</td></tr><tr><td>6</td><td>U V W</td><td>F O X</td></tr><tr><td>7</td><td>O Z</td><td>G P Y</td></tr><tr><td>8</td><td>F P</td><td>H Q Z</td></tr><tr><td>9</td><td>(not used)</td><td>I R</td></tr></table><p>Try ASHA. Chaldean: A 1 + S 3 + H 5 + A 1 = 10, reduced to 1. Pythagorean: A 1 + S 1 + H 8 + A 1 = 11, which some keep as a master number and others reduce to 2. Same name, two answers. So the first thing to check in any app is which table it uses, and whether it shows the letter values so you can follow along.</p><p>Disclosure up front: we publish Ank Numerology, so it is in every list here. We include it because it fits the job, not ranked first because it is ours, and we say where other apps do more.</p>"
+  },
+  {
+   "h": "Five apps that check a name",
+   "html": "<table class=\"tbl\"><tr><th>App</th><th>Price model (US)</th><th>Trial in listing</th><th>Size</th><th>Needs iOS</th><th>Rating (count)</th><th>What stands out</th></tr><tr><td><a href=\"/ank-numerology/\">Ank: Numerology Calculator</a> (ours)</td><td>Free; Pro $2.99/week, $5.99/month or $29.99/year</td><td>7 days (weekly), 3 days (yearly)</td><td>69.1 MB</td><td>16.4 or later</td><td>No ratings yet</td><td>Vedic, Chaldean and Western numbers side by side, with the arithmetic shown</td></tr><tr><td>Numerology: Life Path & Name</td><td>Free with ads and coins; Pro $7.99/month or $49.99/year; PDF reports from $2.99</td><td>Not stated</td><td>59.4 MB</td><td>15.1 or later</td><td>4.6 (12)</td><td>Mulank, Bhagyank, Chaldean name number, mobile number and baby-name checks, Lo Shu grid</td></tr><tr><td>Pocket Numerology</td><td>Free; Plus $2.99/month or $14.99/year, Pro $4.99/month or $24.99/year, lifetime $79.99</td><td>Not stated</td><td>32.3 MB</td><td>16.4 or later</td><td>4.6 (479)</td><td>Chaldean and Pythagorean switch, name calculator with saved lists, Lo Shu grid (Pro), no ads, works offline</td></tr><tr><td>Numerology (Nic Kolbe)</td><td>$0.99 to buy; no in-app purchases listed</td><td>None</td><td>65.7 MB</td><td>15.0 or later</td><td>4.7 (11)</td><td>Number for any name, word or number in Tibetan or Vedic numerology, with each word's value shown</td></tr><tr><td>CUE: Numerology & Astrology</td><td>Free; in-app purchases from $4.49 to $300.00 (weekly, quarterly, annual plans and single tools)</td><td>Not stated</td><td>131.7 MB</td><td>15.2 or later</td><td>4.8 (7,796)</td><td>Numerology plus astrology, birthday compatibility, a daily energy calendar and an AI Q&A</td></tr></table><p class=\"muted\">Facts from each US App Store listing, checked on 11 December 2026. Ratings change daily; prices can differ by country.</p>"
+  },
+  {
+   "h": "What each one does with a name",
+   "html": "<ul><li><b>Ank Numerology</b> has a name checker that tests a name or spelling against your birth numbers and shows each letter's value step by step. It uses the Chaldean table for the name number, and Pro compares Chaldean, Pythagorean and Vedic results for the same name with the arithmetic shown.</li><li><b>Numerology: Life Path &amp; Name</b> works out the name number (naamank) with the Chaldean table and says the check against your birth numbers is free. Spelling suggestions, business names and baby names use coins. It is the most India-focused option here.</li><li><b>Pocket Numerology</b> shows number values as you type any name, switches between Chaldean and Pythagorean, and lets you save names in lists such as personal, business or baby and mark them liked or disliked. It also allows custom letter values for other alphabets.</li><li><b>Numerology (Nic Kolbe)</b> calculates any name, word or number in Tibetan or Vedic numerology and shows the value of each word, for a one-time $0.99.</li><li><b>CUE</b> lists Letterology and name numerology for any name, word, brand or street, as part of a much broader numerology and astrology app.</li></ul>"
+  },
+  {
+   "h": "A sensible way to use a name check",
+   "html": "<ol><li>Enter your name exactly as it appears on your documents, then the version you actually use day to day. They may give different numbers.</li><li>Check the table the app used, and follow the letter values once by hand.</li><li>Test alternatives side by side: a spelling with a doubled letter, a middle initial, a shortened first name.</li><li>Write down the result and sit with it. If a spelling simply feels better to you, that is a fine reason to use it socially, as many people do with nicknames or stage names.</li><li>Keep legal names separate. Changing a name on official documents involves paperwork and can affect records you already hold, so do not do it because an app gave a number.</li></ol><p>For brands and shop names the same logic applies: a name number is a talking point, while whether a name is free, memorable and easy to spell matters far more.</p><figure class=\"viz shot\"><img src=\"/ank-numerology/img/v102-setup.webp\" alt=\"Ank Numerology setup screen asking for your full name as it is on your documents and your date of birth\" width=\"270\" loading=\"lazy\"><figcaption><span class=\"tag\">App Store screenshot</span> Ank Numerology asks for the name as it is on your documents; other spellings can be tested later.</figcaption></figure>"
+  }
+ ],
+ "faq": [
+  [
+   "Which is better, Chaldean or Pythagorean?",
+   "Neither is provably better. Chaldean is common in Indian name numerology and Pythagorean in Western apps. Pick the one your tradition uses and stick with it."
+  ],
+  [
+   "Can I check a baby's name with an app?",
+   "Numerology: Life Path &amp; Name has a baby name feature that uses coins, and Pocket Numerology lets you save baby name lists. Ank Numerology's name checker tests any name against a birth date."
+  ],
+  [
+   "Does a name number change if I add a letter?",
+   "Yes. Every added or removed letter changes the total, which is why apps show letter-by-letter values."
+  ],
+  [
+   "Should I change my name because of numerology?",
+   "Not for legal purposes. Treat the number as a reflective prompt. Ank Numerology's listing says it is for reflection and entertainment and not a substitute for professional advice."
+  ]
+ ],
+ "sources": [
+  [
+   "Ank: Numerology Calculator on the App Store",
+   "https://apps.apple.com/us/app/ank-numerology-calculator/id6835341528"
+  ],
+  [
+   "Numerology: Life Path & Name on the App Store",
+   "https://apps.apple.com/us/app/id6736972856"
+  ],
+  [
+   "Pocket Numerology on the App Store",
+   "https://apps.apple.com/us/app/id1084344273"
+  ],
+  [
+   "Numerology (Nic Kolbe) on the App Store",
+   "https://apps.apple.com/us/app/id1195301998"
+  ],
+  [
+   "CUE: Numerology & Astrology on the App Store",
+   "https://apps.apple.com/us/app/id6499107303"
+  ]
+ ],
+ "related": [
+  "review/ank-numerology-calculator",
+  "best/numerology-apps-iphone",
+  "best/lo-shu-grid-apps-iphone",
+  "usecase/mulank-bhagyank-calculator-app"
+ ],
+ "cta": {
+  "h": "Check a spelling in Ank Numerology",
+  "p": "See every letter's value against your birth numbers. Free to download."
+ }
+}
