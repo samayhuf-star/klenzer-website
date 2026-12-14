@@ -27,5 +27,9 @@
  "surefit": {
   "ios": "https://apps.apple.com/us/app/id6834676114",
   "storeName": "Surefit: Gym & Home Workouts"
+ },
+ "hisaab": {
+  "ios": "https://apps.apple.com/us/app/id6835238986",
+  "storeName": "Hisaab: GST Bill & Invoice"
  }
 }

@@ -1,0 +1,112 @@
+{
+ "type": "review",
+ "slug": "scanwise-qr-code-scanner",
+ "app": "scanwise",
+ "campaign": "scanwise-review",
+ "date": "2026-12-14",
+ "title": "Scanwise Review: QR Scanner With Link Checks, Free vs Pro",
+ "h1": "Scanwise review: a QR code scanner that checks links before they open",
+ "desc": "A plain review of Scanwise: QR Code Scanner for iPhone: Safe-Link Shield, code types, what is free, Scanwise Pro pricing, privacy and limits.",
+ "tldr": "Scanwise: QR Code Scanner is a free iPhone app that reads QR codes and 12 other code formats from the camera or a photo, then gives a Safe, Caution or Danger verdict with reasons before a link opens. Scanning, the link check, basic QR creation and the latest 20 history items are free, with no account and no ads. Scanwise Pro (7-day free trial) adds a barcode generator, UPI QR codes, colours, batch codes, unlimited history and CSV export; the store shows two different prices, so check the paywall. It is new and has <b>no App Store ratings yet</b>.",
+ "sections": [
+  {
+   "h": "What Scanwise is",
+   "html": "<p><a href=\"/scanwise/\">Scanwise</a> is a QR code and barcode scanner for iPhone. On the App Store it is listed as <a href=\"https://apps.apple.com/us/app/scanwise-qr-code-scanner/id6833134833?utm_source=klenzer.online&amp;utm_medium=organic&amp;utm_campaign=scanwise-review\" rel=\"noopener\">Scanwise: QR Code Scanner</a>, in the Utilities category with Productivity as a second category. It is free to download with in-app purchases, needs iOS 16.4 or later, is about 49.5 MB and lists English as its only language. The store page lists iPhone, plus Macs with an Apple M1 chip or later and Apple Vision.</p><p>We checked the listing on 14 December 2026. The current version is 1.0, released on 27 November 2026, which is also the day the app first appeared on the store, so it is a little over two weeks old. The store page shows an age rating of 16+ and lists \"Unrestricted Web Access\", which is what you would expect from an app that can open links. (Apple's lookup data for the same app still says 17+.)</p><p>Scanwise has <b>no App Store ratings yet</b>: the rating count is 0, so there is no star score to quote. This review is based on the store listing, the app's page and privacy policy, and the screenshots below. We publish Scanwise ourselves, so read it with that in mind; the disclosure is at the top of the page.</p><figure class=\"viz shot\"><img src=\"/scanwise/img/scan.webp\" alt=\"Scanwise camera screen with a scan frame, the line Checked on this device at the top and the hint Point at a QR code or barcode\" width=\"270\" loading=\"lazy\"><figcaption><span class=\"tag\">App screenshot</span> The scan screen. Point the camera at a code, or use the photo button to read a code from your library.</figcaption></figure>"
+  },
+  {
+   "h": "What it does",
+   "html": "<p>Everything in this list comes from the App Store description for version 1.0.</p><ul><li><b>Scan from the camera or a photo.</b> Point the camera at a code, or pick a photo or screenshot from your library.</li><li><b>Many code types.</b> The listing names QR, EAN-13, EAN-8, UPC-A, UPC-E, Code 128, Code 39, Code 93, ITF-14, Codabar, PDF417, Aztec and Data Matrix.</li><li><b>Open, copy or share</b> the result in one tap.</li><li><b>Safe-Link Shield.</b> Before a link opens, Scanwise shows a Safe, Caution or Danger verdict with the reasons. The listing says it warns about look-alike sites, shortened URLs and risky downloads, and that the check runs on your device.</li><li><b>Wi-Fi and payment codes are explained, not opened blindly</b>, so you see what a code will do before you act on it.</li><li><b>Create QR codes</b> for links, text, Wi-Fi, contacts, email, phone and SMS.</li><li><b>History</b> of your latest 20 scans and codes, plus anything you star, with search and filters.</li></ul><p>The listing also says there is no account and no ads, and that your history stays on your device.</p><figure class=\"viz shot\"><img src=\"/scanwise/img/shield.webp\" alt=\"Scanwise Safe-Link Shield result reading Danger, Do not open this link, for a link to a raw IP address login page, with reasons Not encrypted and Points to a raw IP address\" width=\"270\" loading=\"lazy\"><figcaption><span class=\"tag\">App screenshot</span> A Danger verdict. The reasons here are an unencrypted page and a raw IP address instead of a named website.</figcaption></figure>"
+  },
+  {
+   "h": "Your first scan, step by step",
+   "html": "<ol><li><b>Install and allow the camera.</b> The privacy policy says Scanwise uses the camera only to read codes and does not record or upload video. If you would rather not give camera access, you can still scan from a photo.</li><li><b>Scan something you trust first.</b> A product barcode or a code you made yourself is a good test. The result sheet shows the content and, for links, the Safe-Link Shield verdict.</li><li><b>Read the reasons, not just the colour.</b> A Caution or Danger verdict lists why, for example that a page is not encrypted or that the link points to a raw IP address. The screenshot of a Safe result also says the check was done on the device only and cannot see what the page does after it loads, so a green verdict is a hint, not a guarantee.</li><li><b>Open, copy or share.</b> If the link looks right, open it; if you are unsure, copy it and type the company's address yourself instead.</li><li><b>Make a code of your own.</b> In Create, pick Link, Text, Wi-Fi or Contact, fill in the fields and share the image. This is free.</li><li><b>Star anything you need again.</b> Only the latest 20 items are kept on the free tier, but starred items stay.</li></ol><figure class=\"viz shot\"><img src=\"/scanwise/img/result.webp\" alt=\"Scanwise result sheet showing a Safe verdict, No red flags found, for www.wikipedia.org with Open link, Copy and Share buttons\" width=\"270\" loading=\"lazy\"><figcaption><span class=\"tag\">App screenshot</span> A Safe result with the reasons listed, and Open link, Copy and Share buttons.</figcaption></figure>"
+  },
+  {
+   "h": "Free vs Scanwise Pro",
+   "html": "<p><b>Free:</b> scanning, Safe-Link Shield, basic QR creation and recent history (the latest 20 items plus starred ones). The listing says the paywall appears only when you use a Pro feature or tap Go Pro.</p><p><b>Scanwise Pro</b> adds:</p><ul><li>A barcode generator (Code 128, EAN-13, EAN-8, UPC-A, Code 39 and ITF-14)</li><li>UPI payment QR codes</li><li>Custom code colours (navy, green and purple)</li><li>Unlimited history and history export as CSV</li><li>Batch QR codes: one per line, up to 30, shared as one image</li></ul><p><b>Price: check the paywall.</b> On 14 December 2026 the App Store description said Pro costs <b>$2.99 a month or $19.99 a year</b>, each with a 7-day free trial, and the Pro screenshot shows the same figures. The in-app purchase list on the same store page showed <b>Scanwise Pro Monthly at $5.99 and Scanwise Pro Yearly at $29.99</b>. We can't tell from outside which figure you will be offered, so read the price on the Pro screen before you start a trial; Apple shows it again in the purchase sheet. After a trial, the subscription renews unless you cancel at least 24 hours before it ends, in your Apple ID subscription settings.</p><figure class=\"viz shot\"><img src=\"/scanwise/img/pro.webp\" alt=\"Scanwise Pro screen listing custom code colours, unlimited history, batch QR codes and history export, with yearly and monthly plans and a Try 7 days free button\" width=\"270\" loading=\"lazy\"><figcaption><span class=\"tag\">App screenshot</span> The Pro screen as shown in the app's screenshots. Prices in the store's purchase list differ; see above.</figcaption></figure>"
+  },
+  {
+   "h": "Privacy",
+   "html": "<p>Scanwise's App Store privacy label says <b>Data Not Collected</b>: the developer declares that it does not collect any data from this app. Apple notes that these labels are provided by the developer and are not verified by Apple.</p><p>The privacy policy (effective 13 December 2026) says nothing you scan is uploaded, there is no account, codes you create are made on your device, and the link check runs on your device; Scanwise does not visit a link on your behalf. History is on by default and can be turned off in Settings, items can be deleted one by one or cleared, and deleting the app removes them. Subscriptions are handled by Apple.</p><p>The same policy has a section on Google AdMob ads, Firebase Analytics and OneSignal notifications, but it says these apply to the Android version of Scanwise. We could not find a live Google Play listing for Scanwise on 14 December 2026, and the iPhone listing says no ads.</p>"
+  },
+  {
+   "h": "What it does not do",
+   "html": "<ul><li><b>It does not guarantee a link is safe.</b> Safe-Link Shield checks the address on your device. As the app itself says, it cannot see what a page does after it loads. A well-made fake page on an ordinary-looking https address could still pass.</li><li><b>No batch scanning.</b> Batch in Scanwise means creating up to 30 QR codes at once (Pro). If you need to scan dozens of barcodes in a row for stock-taking, apps such as QR Code Reader: Scanner App. list a Batch Scan mode; see our <a href=\"/best/qr-code-scanner-apps-iphone/\">QR scanner roundup</a>.</li><li><b>No product lookups.</b> Scanwise reads a barcode's number but the listing does not mention price comparison or ingredient lookups, which several older scanners offer.</li><li><b>No sync or iPad version listed.</b> History stays on the one device; the store page lists iPhone, Mac (M1 or later) and Apple Vision, not iPad.</li><li><b>English only</b>, and it is a version 1.0 app with no ratings yet.</li></ul>"
+  },
+  {
+   "h": "Scanwise vs the iPhone's built-in scanner",
+   "html": "<p>You do not need any app to scan a QR code on an iPhone. Apple's iPhone User Guide says you can open Camera in Photo mode, frame the code and tap the link that appears, or add the Scan Code control to Control Center. For a restaurant menu or a parking sign you trust, that is enough.</p><p>Scanwise is worth having when you want more than a link banner: a verdict with reasons before anything opens, a readable summary of Wi-Fi and payment codes, scanning from a screenshot or saved photo, a searchable history, and a way to make your own codes. If none of that matters to you, the built-in Camera is the simpler choice. Our page on <a href=\"/use-cases/qr-scanner-that-checks-links/\">QR scanners that check links before opening</a> goes into the safety side in more detail.</p><figure class=\"viz shot\"><img src=\"/scanwise/img/create.webp\" alt=\"Scanwise Create screen with QR code, Barcode and Batch tabs, Link, Text, Wi-Fi and Contact types, a website address field and a QR code preview\" width=\"270\" loading=\"lazy\"><figcaption><span class=\"tag\">App screenshot</span> Create: links, text, Wi-Fi and contacts are free. Barcode and Batch carry a Pro badge.</figcaption></figure>"
+  },
+  {
+   "h": "Who it suits",
+   "html": "<ul><li><b>Careful scanners.</b> People who scan codes from posters, parcels, emails or parking meters and want a second look at the address before opening it.</li><li><b>People who make the odd code.</b> A Wi-Fi code for guests, a contact card or a link for a flyer, without an account.</li><li><b>Privacy-minded users.</b> A Data Not Collected label and no ads, according to the listing.</li><li><b>Small sellers in India.</b> UPI payment QR codes are a Pro feature; none of the other scanners in our roundup list them.</li></ul><p>It suits you less if you need batch scanning for inventory, product price lookups, iPad support or a long track record of reviews.</p>"
+  },
+  {
+   "h": "Verdict",
+   "html": "<p>Scanwise is a tidy, focused scanner: it reads a wide range of codes, explains what a code will do, gives a reasoned Safe, Caution or Danger verdict before a link opens, and makes basic QR codes for free with no account and no ads. Its limits are the honest ones of a new app: no ratings yet, English only, no batch scanning or product lookups, and a Pro price that appears differently in the description and in the store's purchase list, so check the paywall before you subscribe. Try the free tier on a few codes; you will know within a day whether the link verdicts are worth it to you.</p>"
+  }
+ ],
+ "faq": [
+  [
+   "Is Scanwise free?",
+   "Yes. Scanning, Safe-Link Shield, basic QR creation (links, text, Wi-Fi, contacts, email, phone, SMS) and recent history are free. Scanwise Pro is optional."
+  ],
+  [
+   "How much is Scanwise Pro?",
+   "On 14 December 2026 the App Store description said $2.99 a month or $19.99 a year with a 7-day free trial, while the store's in-app purchase list showed $5.99 a month and $29.99 a year. Check the price on the Pro screen and in Apple's purchase sheet before you start."
+  ],
+  [
+   "Does Safe-Link Shield guarantee a link is safe?",
+   "No. It checks the address on your device for warning signs such as look-alike names, shortened links, raw IP addresses or unencrypted pages, and explains its verdict. It cannot see what a page does after it loads."
+  ],
+  [
+   "Does Scanwise collect my data?",
+   "Its App Store privacy label says Data Not Collected, and the privacy policy says nothing you scan is uploaded and there is no account."
+  ],
+  [
+   "Can Scanwise scan a QR code from a screenshot?",
+   "Yes. The listing says it reads codes from a photo in your library as well as from the camera."
+  ],
+  [
+   "Is Scanwise on Android?",
+   "We could not find a live Google Play listing for Scanwise on 14 December 2026. It is on the App Store for iPhone."
+  ]
+ ],
+ "sources": [
+  [
+   "App Store: Scanwise: QR Code Scanner (checked 2026-12-14)",
+   "https://apps.apple.com/us/app/scanwise-qr-code-scanner/id6833134833"
+  ],
+  [
+   "iTunes lookup data for id6833134833",
+   "https://itunes.apple.com/lookup?id=6833134833&country=us"
+  ],
+  [
+   "Scanwise privacy policy",
+   "https://samayhuf-star.github.io/app-legal/scanwise/privacy.html"
+  ],
+  [
+   "Scanwise terms of use",
+   "https://samayhuf-star.github.io/app-legal/scanwise/terms.html"
+  ],
+  [
+   "Apple iPhone User Guide: Scan a QR code with your iPhone camera",
+   "https://support.apple.com/guide/iphone/scan-a-qr-code-iphe8bda8762/ios"
+  ],
+  [
+   "Apple Support: cancel a subscription",
+   "https://support.apple.com/en-us/118428"
+  ]
+ ],
+ "related": [
+  "best/qr-code-scanner-apps-iphone",
+  "usecase/qr-scanner-that-checks-links",
+  "usecase/wifi-qr-code-generator-iphone",
+  "best/private-qr-scanner-apps-iphone",
+  "/scanwise/"
+ ],
+ "cta": {
+  "h": "Check a code before you open it",
+  "p": "Scanwise is free to download, with no account and no ads. Scanwise Pro starts with a 7-day free trial; the price is shown in the App Store before you buy."
+ }
+}

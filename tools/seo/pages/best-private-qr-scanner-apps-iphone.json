@@ -1,0 +1,112 @@
+{
+ "type": "best",
+ "slug": "private-qr-scanner-apps-iphone",
+ "app": "scanwise",
+ "campaign": "private-qr-scanner-apps-iphone",
+ "date": "2026-12-14",
+ "title": "Private QR Scanner Apps for iPhone: Privacy Labels Compared",
+ "h1": "Private QR scanner apps for iPhone: nine privacy labels compared",
+ "desc": "Which iPhone QR code scanners collect no data, which track you for ads, and which show ads, from each App Store privacy label on 14 December 2026.",
+ "tldr": "Of nine popular iPhone QR scanners, only two carry Apple's Data Not Collected privacy label: QR Pro - Code Reader &amp; Creator (free, no in-app purchases, well rated) and Scanwise (ours, new, no ratings yet). The other seven declare data used to track you, mostly identifiers and usage data for third-party advertising, and list ads. Labels are self-declared by developers and not verified by Apple.",
+ "sections": [
+  {
+   "h": "What an App Store privacy label tells you",
+   "html": "<p>Every App Store listing has an App Privacy section filled in by the developer. It sorts data into <b>Data Used to Track You</b> (data that may be linked with other companies' apps and websites, usually for advertising), <b>Data Linked to You</b>, <b>Data Not Linked to You</b>, or <b>Data Not Collected</b>. Apple shows a note on each label that the information has not been verified by Apple, so treat it as the developer's own statement, and read the privacy policy if it matters to you.</p><p>For a QR scanner this matters more than it seems. What you scan says a lot: the restaurants, shops, events, parking zones and websites you visit. A scanner that sends usage data to ad networks is, in principle, sharing a diary of where you point your camera.</p>"
+  },
+  {
+   "h": "The nine labels side by side",
+   "html": "<table class=\"tbl\"><tr><th>App</th><th>Privacy label</th><th>Data used to track you</th><th>Ads</th><th>Price (US)</th></tr><tr><td><a href=\"/scanwise/\">Scanwise: QR Code Scanner</a> (ours)</td><td>Data Not Collected</td><td>None (no tracking declared)</td><td>No ads (listing)</td><td>Free; Pro monthly or yearly (see note)</td></tr><tr><td>QR Reader for iPhone</td><td>Data Used to Track You</td><td>Identifiers</td><td>Contains ads</td><td>Free; PRO $4.99/month or $2.99 one-time</td></tr><tr><td>QR Code Reader: Quick Scan</td><td>Data Used to Track You</td><td>Identifiers, Usage Data</td><td>Contains ads</td><td>Free, no in-app purchases</td></tr><tr><td>QR Code Reader: Scanner App.</td><td>Data Used to Track You</td><td>Purchases, Identifiers, Usage Data, Diagnostics</td><td>Contains ads (Pro removes them)</td><td>Free; Pro plans $2.99 to $29.99</td></tr><tr><td>QR Code Reader, Barcode Scanner</td><td>Data Used to Track You</td><td>Purchases, Identifiers, Usage Data, Diagnostics</td><td>Contains ads</td><td>Free; Air Apps One from $9.99/week</td></tr><tr><td>QR Code Reader/QR Scanner App</td><td>Data Used to Track You</td><td>Identifiers</td><td>Contains ads</td><td>Free with ads; Remove Ads subscription</td></tr><tr><td>QR Pro - Code Reader &amp; Creator</td><td>Data Not Collected</td><td>None (no tracking declared)</td><td>No ads (listing)</td><td>Free, no in-app purchases</td></tr><tr><td>QR Code Reader &amp; Code Scanner</td><td>Data Used to Track You</td><td>Identifiers</td><td>Contains ads</td><td>Free; Pro $1.99 to $49.99</td></tr><tr><td>Scan QR Code Now</td><td>Data Used to Track You</td><td>Identifiers, Usage Data</td><td>Not listed under Contains</td><td>Free; premium about $6.99/week</td></tr></table><p>From each App Store listing on 14 December 2026. \"Ads\" is the \"Contains Advertising\" line on the store page or what the description says. The apps that track also list further data under Data Not Linked to You, mostly for analytics and app functionality.</p>"
+  },
+  {
+   "h": "The two with Data Not Collected",
+   "html": "<p><b>QR Pro - Code Reader &amp; Creator</b> is the more established of the two: on the store since 2019, rated 4.5 from 29,975 ratings, free with no ads, no subscriptions and no in-app purchases listed. It runs on iPhone, iPad, Mac, Apple Watch, Apple TV and Vision Pro, previews code contents before opening, and syncs through iCloud only if you turn it on. If you want the most private option with a track record, it is the honest first pick, and it beats Scanwise on device coverage, languages and reviews.</p><p><b>Scanwise: QR Code Scanner</b> (ours) also declares Data Not Collected and no ads. Its privacy policy says nothing you scan is uploaded, there is no account, history stays on the device (on by default, can be turned off), and the Safe-Link Shield check runs on the phone without visiting the link. What it adds is a Safe, Caution or Danger verdict with reasons before a link opens. It is iPhone-first, English only, version 1.0 and has no ratings yet. Its privacy policy also describes AdMob ads, Firebase Analytics and OneSignal for an Android version; we found no live Android listing, and those services are not described for iPhone.</p>"
+  },
+  {
+   "h": "What the other seven declare",
+   "html": "<p>QR Reader for iPhone, QR Code Reader: Quick Scan, QR Code Reader: Scanner App., Air Apps' QR Code Reader, MixerBox's QR Code Reader, ShopSavvy's QR Code Reader and Scan QR Code Now all list Data Used to Track You. The most common items are identifiers (such as a device ID) and usage data; App Lock LLC and Air Apps also list purchases and diagnostics. QR Reader for iPhone lists precise and coarse location under data not linked to you, used for third-party advertising among other purposes. Six of the seven show \"Contains Advertising\" on the store page.</p><p>None of this means these apps misuse what you scan. It means their business model includes advertising, and their labels say so. Several offer a paid tier that removes ads; the label does not say whether tracking stops when you pay.</p>"
+  },
+  {
+   "h": "Permissions: camera and photos",
+   "html": "<p>Every scanner needs the camera. Apps that read codes from screenshots need photo access too; on iOS you can give access to selected photos only, rather than your whole library. If you only ever scan from the camera, you can decline photo access. You can review both later in Settings &gt; Privacy &amp; Security &gt; Camera or Photos.</p>"
+  },
+  {
+   "h": "How to check a scanner's privacy yourself",
+   "html": "<ol><li>Open the app's App Store page and scroll to App Privacy. Tap \"See Details\" for the full list.</li><li>Look under Information for \"Contains\": it shows Advertising if the app has ads.</li><li>Open the developer's privacy policy from the same page and search for \"advertising\", \"analytics\" and \"third part\".</li><li>Re-check after big updates; labels can change with any version.</li></ol><p>More on QR scanners: <a href=\"/best/qr-code-scanner-apps-iphone/\">best QR scanner apps for iPhone</a>, <a href=\"/use-cases/qr-scanner-that-checks-links/\">QR scanners that check links before opening</a>, <a href=\"/use-cases/wifi-qr-code-generator-iphone/\">making a Wi-Fi QR code on iPhone</a> and our <a href=\"/reviews/scanwise-qr-code-scanner/\">Scanwise review</a>.</p>"
+  }
+ ],
+ "faq": [
+  [
+   "Which QR code scanner apps do not collect data?",
+   "Among the nine we compared on 14 December 2026, QR Pro - Code Reader &amp; Creator and Scanwise: QR Code Scanner carry the Data Not Collected label. The label is declared by the developer and not verified by Apple."
+  ],
+  [
+   "Is the iPhone Camera's QR scanner private?",
+   "It is part of iOS and covered by Apple's own privacy policy rather than a third-party app's. If you don't need history or extras, it avoids adding another app."
+  ],
+  [
+   "Does paying for Pro stop tracking in QR apps?",
+   "The App Store label does not say. Paid tiers often remove ads; check the developer's privacy policy for what changes."
+  ],
+  [
+   "Why does a QR scanner want my photos?",
+   "To read codes from screenshots or saved images. You can allow selected photos only, or decline and scan with the camera."
+  ]
+ ],
+ "sources": [
+  [
+   "Scanwise: QR Code Scanner on the App Store (checked 2026-12-14)",
+   "https://apps.apple.com/us/app/id6833134833"
+  ],
+  [
+   "QR Reader for iPhone on the App Store (checked 2026-12-14)",
+   "https://apps.apple.com/us/app/id368494609"
+  ],
+  [
+   "QR Code Reader: Quick Scan on the App Store (checked 2026-12-14)",
+   "https://apps.apple.com/us/app/id1080558159"
+  ],
+  [
+   "QR Code Reader: Scanner App. on the App Store (checked 2026-12-14)",
+   "https://apps.apple.com/us/app/id1200318119"
+  ],
+  [
+   "QR Code Reader, Barcode Scanner on the App Store (checked 2026-12-14)",
+   "https://apps.apple.com/us/app/id1226650677"
+  ],
+  [
+   "QR Code Reader/QR Scanner App on the App Store (checked 2026-12-14)",
+   "https://apps.apple.com/us/app/id903799541"
+  ],
+  [
+   "QR Pro - Code Reader & Creator on the App Store (checked 2026-12-14)",
+   "https://apps.apple.com/us/app/id1013912824"
+  ],
+  [
+   "QR Code Reader & Code Scanner on the App Store (checked 2026-12-14)",
+   "https://apps.apple.com/us/app/id388175979"
+  ],
+  [
+   "Scan QR Code Now on the App Store (checked 2026-12-14)",
+   "https://apps.apple.com/us/app/id6503708537"
+  ],
+  [
+   "Apple: App privacy details on the App Store",
+   "https://developer.apple.com/app-store/app-privacy-details/"
+  ],
+  [
+   "Scanwise privacy policy",
+   "https://samayhuf-star.github.io/app-legal/scanwise/privacy.html"
+  ]
+ ],
+ "related": [
+  "best/qr-code-scanner-apps-iphone",
+  "review/scanwise-qr-code-scanner",
+  "usecase/qr-scanner-that-checks-links",
+  "usecase/wifi-qr-code-generator-iphone",
+  "/scanwise/"
+ ],
+ "cta": {
+  "h": "A scanner with no data collected",
+  "p": "Scanwise's App Store label says Data Not Collected. Free to download, no account, no ads."
+ }
+}
