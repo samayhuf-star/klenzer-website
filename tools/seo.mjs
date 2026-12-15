@@ -9,10 +9,10 @@ const OUT=process.argv[2]||'.'
 const SITE='https://klenzer.online'
 const HERE=dirname(fileURLToPath(import.meta.url))
 const DIRS={review:'reviews',compare:'compare',best:'best',usecase:'use-cases',blog:'articles'}
-const HUBS={reviews:{h:'App reviews',desc:'Honest, fact-checked reviews of apps from Sunny Vashisht, with what each app does, what is free, what costs money, and who it suits.',lede:'Plain reviews of our own apps. Every fact comes from the App Store listing or the app itself, and we say what an app does not do.'},
+const HUBS={reviews:{h:'App reviews',desc:'Honest, fact-checked reviews of apps from Googlinks LLC, with what each app does, what is free, what costs money, and who it suits.',lede:'Plain reviews of our own apps. Every fact comes from the App Store listing or the app itself, and we say what an app does not do.'},
  compare:{h:'App comparisons',desc:'Side-by-side comparisons of our apps with real alternatives, using public App Store listing facts and clear disclosure.',lede:'Side-by-side comparisons with real alternatives. We publish the facts from each App Store listing, name the date we checked them, and say where the other app is the better pick.'},
  best:{h:'Best apps lists',desc:'Roundups of the best apps for a job, using public App Store listing facts and clear disclosure.',lede:'Roundups for one job at a time, built from public App Store listings.'},
- 'use-cases':{h:'Apps by use case',desc:'Which app fits which job: use-case pages for iPhone apps by Sunny Vashisht.',lede:'Pick the job you need done and see which app fits.'}}
+ 'use-cases':{h:'Apps by use case',desc:'Which app fits which job: use-case pages for iPhone apps by Googlinks LLC.',lede:'Pick the job you need done and see which app fits.'}}
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')
 const strip=h=>h.replace(/<[^>]*>/g,'').replace(/&amp;/g,'&')
 const w=(p,h)=>{const f=join(OUT,p);mkdirSync(dirname(f),{recursive:true});writeFileSync(f,h)}

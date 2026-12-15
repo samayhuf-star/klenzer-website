@@ -1,7 +1,7 @@
 // Game catalogue for klenzer.online/games and the per-game pages.
 // Edit this file, then run: node tools/games-build.mjs .
 export const SITE = 'https://klenzer.online';
-export const PUBLISHER = 'Sunny Vashisht';
+export const PUBLISHER = 'Googlinks LLC';
 
 const T = { 2: ['#e8ecff', '#20284d'], 4: ['#d3dbff', '#20284d'], 8: ['#ffb86b', '#2b1700'], 16: ['#ff9a5a', '#2b1000'], 32: ['#ff7a59', '#fff'], 64: ['#ff5d6c', '#fff'], 128: ['#c77dff', '#fff'], 256: ['#a96bff', '#fff'], 512: ['#8b6bff', '#fff'], 1024: ['#5b8cff', '#fff'], 2048: ['#22d3ee', '#06222b'] };
 export const TILE_CSS = Object.entries(T).map(([v, [bg, fg]]) => `.tile[data-v="${v}"]>div{background:${bg};color:${fg}}`).join('') + `.tile[data-v="big"]>div{background:#0f172a;color:#22d3ee;font-size:calc(var(--ts) * .3)}`;

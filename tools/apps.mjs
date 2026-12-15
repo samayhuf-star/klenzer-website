@@ -1,5 +1,5 @@
 export const SUPPORT_EMAIL='samayhuf@gmail.com'
-export const CO={name:'Sunny Vashisht',addr:'',phone:''}
+export const CO={name:'Googlinks LLC',addr:'',phone:''}
 export const STATUS={live:'Live on the App Store',approved:'Approved by Apple',review:'In App Review',soon:'iPhone & Android app',dev:'In development',test:'In testing'}
 const P='Pricing will be announced at launch.'
 export const APPS=[
