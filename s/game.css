@@ -40,3 +40,11 @@ footer.gf a{color:var(--muted);text-decoration:none}footer.gf a:hover{color:var(
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#fff;color:#111;padding:10px 16px;border-radius:12px;font-weight:700;opacity:0;pointer-events:none;transition:.2s;z-index:50}.toast.show{opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 :focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+/* First-visit tips */
+.tipsov{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));background:rgba(5,8,20,.78);backdrop-filter:blur(4px);animation:tipsin .2s ease}
+.tipscard{position:relative;width:min(380px,100%);background:linear-gradient(180deg,#1b2347,#141a37);border:1px solid var(--line);border-radius:22px;padding:30px 22px 20px;text-align:center;box-shadow:0 24px 70px rgba(0,0,0,.55)}
+.tipsx{position:absolute;top:6px;right:6px;width:44px;height:44px;border:0;border-radius:12px;background:transparent;color:var(--muted);font-size:30px;line-height:1;cursor:pointer;touch-action:manipulation}.tipsx:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+.tipsico{font-size:52px;line-height:1.1;margin-bottom:6px}.tipsh{font-size:22px;margin-bottom:8px}.tipsp{margin:0 auto;color:#c3cbee;min-height:4.6em;font-size:16px}
+.tipsdots{display:flex;gap:7px;justify-content:center;margin:12px 0 4px}.tipsdots i{width:8px;height:8px;border-radius:50%;background:#3a4270}.tipsdots i.on{background:var(--accent2);width:22px;border-radius:8px}
+.tipsrow{display:flex;gap:10px;justify-content:space-between;margin-top:14px}.tipsrow .btn{flex:1}.tipsskip{background:transparent}
+@keyframes tipsin{from{opacity:0}to{opacity:1}}

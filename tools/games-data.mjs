@@ -80,6 +80,62 @@ const art = {
     const card = (x, y, rot, fg, a, b) => `<g transform="rotate(${rot} ${x + 45} ${y + 65})"><rect x="${x}" y="${y}" width="90" height="130" rx="12" fill="#fffdf5" stroke="rgba(0,0,0,.18)"/><text x="${x + 12}" y="${y + 30}" font-family="Georgia,serif" font-weight="700" font-size="24" fill="${fg}">${a}</text><text x="${x + 45}" y="${y + 90}" text-anchor="middle" font-family="Georgia,serif" font-size="52" fill="${fg}">${b}</text></g>`;
     const chip = (x, y, c) => `<circle cx="${x}" cy="${y}" r="26" fill="${c}"/><circle cx="${x}" cy="${y}" r="19" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="7 6"/><circle cx="${x}" cy="${y}" r="9" fill="rgba(255,255,255,.35)"/>`;
     return sv(p, `<rect width="400" height="250" fill="url(#${p}g)"/>${card(80, 56, -10, '#dc2626', 'Q', '♦︎')}${card(150, 50, 9, '#111', 'K', '♣︎')}${chip(300, 150, '#dc2626')}${chip(326, 120, '#2563eb')}${chip(312, 182, '#16a34a')}`, grad(p + 'g', '#f6c453', '#8a2f10'));
+  },
+  'color-sort-game': (p) => {
+    const pal = ['#ff5d6c', '#ffd23f', '#34d399', '#5b8cff', '#a96bff'];
+    const rows = [[0, 1, 2, 0], [3, 3, 1, 4], [2, 4, 0, 3], [1, 2, 4, 1], [], []];
+    let t = '';
+    rows.forEach((tube, i) => {
+      const x = 56 + i * 55, y = 30;
+      t += `<rect x="${x}" y="${y}" width="44" height="196" rx="8" ry="8" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.35)" stroke-width="3"/>`;
+      tube.forEach((c, k) => { t += `<rect x="${x + 4}" y="${y + 196 - 8 - (k + 1) * 45}" width="36" height="41" rx="10" fill="${pal[c]}"/><rect x="${x + 8}" y="${y + 196 - 4 - (k + 1) * 45}" width="10" height="8" rx="4" fill="#fff" opacity=".35"/>`; });
+    });
+    return sv(p, `<rect width="400" height="250" fill="url(#${p}g)"/>${t}`, grad(p + 'g', '#0f766e', '#1d4ed8'));
+  },
+  'stack-tower-game': (p) => {
+    const blocks = [[70, 260, 210], [90, 220, 222], [86, 228, 234], [108, 190, 246], [112, 176, 258], [128, 150, 270], [128, 146, 282]];
+    let t = '';
+    blocks.forEach(([x, w, h], i) => {
+      const y = 214 - i * 28;
+      t += `<rect x="${x + 20}" y="${y}" width="${w}" height="26" fill="hsl(${h},78%,56%)"/><rect x="${x + 20}" y="${y}" width="${w}" height="6" fill="hsl(${h},78%,70%)"/>`;
+    });
+    t += `<rect x="256" y="40" width="70" height="26" fill="hsl(300,78%,56%)" transform="rotate(8 290 53)"/><rect x="30" y="220" width="340" height="6" rx="3" fill="rgba(255,255,255,.2)"/>`;
+    return sv(p, `<rect width="400" height="250" fill="url(#${p}g)"/>${t}`, grad(p + 'g', '#312e81', '#6d28d9'));
+  },
+  'flap-hop-game': (p) => {
+    return sv(p, `<rect width="400" height="250" fill="url(#${p}g)"/>
+      <circle cx="70" cy="50" r="16" fill="#fff" opacity=".8"/><circle cx="92" cy="56" r="13" fill="#fff" opacity=".8"/><circle cx="52" cy="58" r="11" fill="#fff" opacity=".8"/>
+      <rect x="236" y="-4" width="62" height="86" fill="#22b573"/><rect x="230" y="62" width="74" height="22" fill="#34d399"/>
+      <rect x="236" y="150" width="62" height="100" fill="#22b573"/><rect x="230" y="150" width="74" height="22" fill="#34d399"/>
+      <rect x="0" y="222" width="400" height="30" fill="#d6b27a"/><rect x="0" y="222" width="400" height="9" fill="#84cc16"/>
+      <g transform="rotate(-14 130 118)"><circle cx="130" cy="118" r="26" fill="#fbbf24"/><ellipse cx="122" cy="124" rx="13" ry="9" fill="#f59e0b"/><circle cx="141" cy="110" r="9" fill="#fff"/><circle cx="144" cy="110" r="4.4" fill="#111"/><path d="M152 118 l20 6 l-20 6 z" fill="#fb7185"/></g>`,
+      grad(p + 'g', '#38bdf8', '#bae6fd', 0, 1));
+  },
+  'beat-tiles-game': (p) => {
+    const cols = [[1, 3], [0, 2], [3], [1]]; let t = '';
+    const rows = [[0, 2], [1], [3], [0], [2]];
+    rows.forEach((r, i) => r.forEach((c) => { t += `<rect x="${100 + c * 50}" y="${14 + i * 46}" width="46" height="42" rx="6" fill="${i === 4 ? '#a78bfa' : '#141a37'}"/>`; }));
+    for (let c = 1; c < 4; c++) t += `<rect x="${98 + c * 50}" y="0" width="2" height="250" fill="rgba(20,26,55,.12)"/>`;
+    return sv(p, `<rect width="400" height="250" fill="#eef1ff"/><rect x="98" y="0" width="204" height="250" fill="#f8faff"/>${t}`, '');
+  },
+  'echo-memory-game': (p) => {
+    const q = (x, y, c, r) => `<rect x="${x}" y="${y}" width="92" height="92" rx="${r}" fill="${c}"/>`;
+    return sv(p, `<rect width="400" height="250" fill="url(#${p}g)"/>
+      <rect x="104" y="26" width="192" height="196" rx="30" fill="rgba(5,8,25,.5)"/>
+      ${q(108, 30, '#34d399', 26)}${q(200, 30, '#fb7185', 26)}${q(108, 126, '#fbbf24', 26)}${q(200, 126, '#5b8cff', 26)}
+      <rect x="200" y="30" width="92" height="92" rx="26" fill="#fff" opacity=".28"/>
+      <circle cx="200" cy="124" r="30" fill="#0b0f1d" stroke="#22d3ee" stroke-width="4"/><text x="200" y="135" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="800" font-size="30" fill="#fff">7</text>`,
+      grad(p + 'g', '#1e1b4b', '#4c1d95'));
+  },
+  'dodge-rush-game': (p) => {
+    let st = ''; for (let i = 0; i < 26; i++) st += `<rect x="${(i * 97) % 400}" y="${(i * 53) % 250}" width="2" height="2" fill="#fff" opacity=".55"/>`;
+    return sv(p, `<rect width="400" height="250" fill="url(#${p}g)"/>${st}
+      <polygon points="120,58 146,70 150,96 130,110 104,102 98,76" fill="#7c6f9c"/><circle cx="132" cy="90" r="7" fill="rgba(0,0,0,.2)"/>
+      <polygon points="290,30 308,38 312,58 296,68 276,60 274,42" fill="#8c7fb0"/>
+      <polygon points="230,128 244,134 246,150 234,158 220,152 218,138" fill="#6d628f"/>
+      <polygon points="272,124 280,142 296,142 283,152 288,168 272,158 256,168 261,152 248,142 264,142" fill="#fde047" transform="translate(48 -4)"/>
+      <path d="M190 232 l-8 -34 l8 6 l8 -6 z" fill="#fb923c"/><path d="M190 166 l26 58 l-26 -10 l-26 10 z" fill="#22d3ee"/><circle cx="190" cy="196" r="7" fill="#e0f2fe"/>`,
+      grad(p + 'g', '#0b1030', '#2a1458', 0, 1));
   }
 };
 
@@ -89,6 +145,12 @@ export const GAMES = [
   { slug: 'wordgrid-game', name: 'WordGrid', cat: 'puzzle', tags: ['Word', 'Daily'], isNew: true, feat: true, bg: ['#4338ca', '#7c3aed'], blurb: 'Guess the five-letter word in six tries. A new daily word, plus unlimited practice.', hero: 'Guess the word in six tries.', time: '3 min', how: 'Tap the keyboard' },
   { slug: 'snake-game', name: 'Snake', cat: 'arcade', tags: ['Arcade', 'Classic'], isNew: true, feat: true, bg: ['#15803d', '#064e3b'], blurb: 'Eat apples, grow longer and do not bite your tail. Three speeds and a wrap-around mode.', hero: 'Eat. Grow. Do not crash.', time: '3 min', how: 'Swipe or arrow keys' },
   { slug: 'minesweeper-game', name: 'Minesweeper', cat: 'puzzle', tags: ['Puzzle', 'Logic'], isNew: true, feat: false, bg: ['#1d4ed8', '#0e7490'], blurb: 'Clear the board without hitting a mine. Three sizes, flag mode for touch, best times saved.', hero: 'Clear the board. Avoid the mines.', time: '5 min', how: 'Tap, hold to flag' },
+  { slug: 'color-sort-game', name: 'Color Sort', cat: 'puzzle', tags: ['Puzzle', 'Relaxing'], isNew: true, feat: true, bg: ['#0f766e', '#1d4ed8'], blurb: 'Pour colours between tubes until every tube holds one colour. Endless levels that get trickier.', hero: 'Pour, sort, repeat.', time: '5 min', how: 'Tap to pick and pour' },
+  { slug: 'flap-hop-game', name: 'Flap Hop', cat: 'arcade', tags: ['Arcade', 'One tap'], isNew: true, feat: true, bg: ['#0ea5e9', '#6366f1'], blurb: 'Tap to flap through the gaps. One tap, one more try, a new best every time.', hero: 'One tap. One more try.', time: '2 min', how: 'Tap to flap' },
+  { slug: 'stack-tower-game', name: 'Stack Tower', cat: 'arcade', tags: ['Arcade', 'Timing'], isNew: true, feat: true, bg: ['#4338ca', '#9333ea'], blurb: 'Time your taps to stack blocks higher. Land them perfectly to keep the tower wide.', hero: 'Build it higher.', time: '3 min', how: 'Tap to drop' },
+  { slug: 'beat-tiles-game', name: 'Beat Tiles', cat: 'arcade', tags: ['Arcade', 'Reflex'], isNew: true, feat: false, bg: ['#4f46e5', '#0ea5e9'], blurb: 'Tap the dark tiles as they fall and never touch a white one. The speed keeps climbing.', hero: 'Tap fast. Never miss.', time: '2 min', how: 'Tap the dark tiles' },
+  { slug: 'echo-memory-game', name: 'Echo Memory', cat: 'puzzle', tags: ['Memory', 'Sound'], isNew: true, feat: false, bg: ['#5b21b6', '#2563eb'], blurb: 'Watch the pattern of lights, then repeat it. One more step every round.', hero: 'Watch. Remember. Repeat.', time: '3 min', how: 'Tap the pads' },
+  { slug: 'dodge-rush-game', name: 'Dodge Rush', cat: 'arcade', tags: ['Arcade', 'Drag'], isNew: true, feat: false, bg: ['#1e1b4b', '#7e22ce'], blurb: 'Drag your ship to dodge falling rocks and grab bonus stars. Three lives, one high score.', hero: 'Dodge the rocks.', time: '3 min', how: 'Drag to steer' },
   { slug: 'chess-game', media: true, name: 'Chezz', cat: 'board', tags: ['Chess', 'vs Bots'], isNew: false, feat: true, bg: ['#ffc247', '#b4561f'], blurb: 'Chess against 50 bot levels, from beginner to brutal. Online and ranked play are in the app.', hero: 'Chess against 50 bot levels.', time: '15 min', how: 'Tap to move' },
   { slug: 'ludo-game', media: true, name: 'Ludo Meets Snake', cat: 'board', tags: ['Board', 'Dice'], isNew: false, feat: false, bg: ['#6ee07a', '#17604a'], blurb: 'Classic Ludo with a snake twist. Roll the dice, race your tokens home and dodge the snakes.', hero: 'Ludo with a snake twist.', time: '10 min', how: 'Tap to roll and move' },
   { slug: 'twist-21-game', media: true, name: 'Twist 21', cat: 'cards', tags: ['Cards', 'Blackjack'], isNew: false, feat: true, bg: ['#ff6a45', '#7a1f2b'], blurb: 'Blackjack meets UNO-style action cards. Play chips only, no real money.', hero: 'Blackjack meets action cards.', time: '5 min', how: 'Tap to play' },

@@ -83,9 +83,15 @@
 
 ## Free browser games
 
-- [All games](https://klenzer.online/games/): 9 free games, no download or sign-up.
+- [All games](https://klenzer.online/games/): 15 free games, no download or sign-up.
 - [Merge 2048](https://klenzer.online/2048-game/): Free sliding-tile puzzle in your browser.
 - [Block Drop](https://klenzer.online/block-drop-game/): Free falling-block puzzle in your browser.
 - [WordGrid](https://klenzer.online/wordgrid-game/): Free daily five-letter word game in your browser.
 - [Snake](https://klenzer.online/snake-game/): Free classic snake in your browser.
 - [Minesweeper](https://klenzer.online/minesweeper-game/): Free classic minesweeper in your browser.
+- [Flap Hop](https://klenzer.online/flap-hop-game/): Free one-tap flying game in your browser.
+- [Color Sort](https://klenzer.online/color-sort-game/): Free colour sorting puzzle with endless levels.
+- [Stack Tower](https://klenzer.online/stack-tower-game/): Free block stacking timing game in your browser.
+- [Beat Tiles](https://klenzer.online/beat-tiles-game/): Free tap-the-tiles reflex game in your browser.
+- [Echo Memory](https://klenzer.online/echo-memory-game/): Free pattern memory game with lights and sounds.
+- [Dodge Rush](https://klenzer.online/dodge-rush-game/): Free space dodging game, drag to steer.
