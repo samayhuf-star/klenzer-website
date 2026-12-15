@@ -52,7 +52,6 @@
 
 ## Company and policies
 
-- [About](https://klenzer.online/about/): who publishes the apps
 - [Support](https://klenzer.online/legal/support/)
 - [Privacy Policy](https://klenzer.online/legal/privacy/)
 - [Terms of Use](https://klenzer.online/legal/terms/)
