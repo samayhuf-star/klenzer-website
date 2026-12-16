@@ -59,6 +59,8 @@
 <!-- seo:start -->
 ## Reviews, comparisons and articles
 
+- [CGST + SGST or IGST? How to know which GST to charge on a bill](https://klenzer.online/articles/cgst-sgst-or-igst-which-gst-to-charge/): Same state means CGST + SGST, another state means IGST. How to find the place of supply for goods and services, with examples and what to print on the bill.
+- [Hisaab review: GST bills, UPI QR and udhaar tracking on iPhone](https://klenzer.online/reviews/hisaab-gst-bill-invoice/): A plain review of Hisaab: GST Bill & Invoice for iPhone: voice billing, CGST/SGST/IGST, WhatsApp sharing, the 50-bill free plan, Premium prices and privacy.
 - [Surefit vs Fitbod: short guided sessions, or a full AI gym planner?](https://klenzer.online/compare/surefit-vs-fitbod/): Surefit and Fitbod compared from their App Store listings: features, prices, trials, ratings, size, iOS, languages and privacy, and when each is the better pick.
 - [Surefit review: short, guided strength sessions for home or gym](https://klenzer.online/reviews/surefit-gym-home-workouts/): A plain review of Surefit: Gym & Home Workouts for iPhone: how sessions are built, what is free, Surefit Pro prices, privacy and what it does not do.
 - [Private QR scanner apps for iPhone: nine privacy labels compared](https://klenzer.online/best/private-qr-scanner-apps-iphone/): Which iPhone QR code scanners collect no data, which track you for ads, and which show ads, from each App Store privacy label on 14 December 2026.
