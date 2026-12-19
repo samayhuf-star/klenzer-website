@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 20,
+  "count": 35,
   "categories": [
     "Arcade",
     "Board",
@@ -40,6 +40,17 @@
       "icon": "thumbs/block-drop-game.webp"
     },
     {
+      "slug": "brick-breaker",
+      "title": "Brick Breaker Neon",
+      "category": "Arcade",
+      "description": "Aim, bounce and smash through glowing neon brick grids with lasers, bombs and multi-ball streams.",
+      "badges": [
+        "New"
+      ],
+      "path": "./brick-breaker/",
+      "icon": "thumbs/brick-breaker.webp"
+    },
+    {
       "slug": "bubble-pop",
       "title": "Bubble Pop Blitz",
       "category": "Puzzle",
@@ -60,6 +71,17 @@
       ],
       "path": "./chess-game/",
       "icon": "thumbs/chess-game.webp"
+    },
+    {
+      "slug": "coin-drop-pusher",
+      "title": "Coin Drop Pusher",
+      "category": "Arcade",
+      "description": "Drop coins, push the pile over the lip, win gems and jackpots!",
+      "badges": [
+        "New"
+      ],
+      "path": "./coin-drop-pusher/",
+      "icon": "thumbs/coin-drop-pusher.webp"
     },
     {
       "slug": "color-sort-game",
@@ -111,6 +133,39 @@
       "icon": "thumbs/fruit-merge.webp"
     },
     {
+      "slug": "hexa-merge-blitz",
+      "title": "Hexa Merge Blitz",
+      "category": "Puzzle",
+      "description": "Drop number hexes, merge matches and trigger explosive chain combos.",
+      "badges": [
+        "New"
+      ],
+      "path": "./hexa-merge-blitz/",
+      "icon": "thumbs/hexa-merge-blitz.webp"
+    },
+    {
+      "slug": "idle-factory",
+      "title": "Idle Coin Factory",
+      "category": "Arcade",
+      "description": "Tap, upgrade machines and hire managers to build a coin factory that earns even while you are away.",
+      "badges": [
+        "New"
+      ],
+      "path": "./idle-factory/",
+      "icon": "thumbs/idle-factory.webp"
+    },
+    {
+      "slug": "knife-hit-master",
+      "title": "Knife Hit Master",
+      "category": "Arcade",
+      "description": "Throw knives into spinning targets, dodge your own blades and defeat bosses.",
+      "badges": [
+        "New"
+      ],
+      "path": "./knife-hit-master/",
+      "icon": "thumbs/knife-hit-master.webp"
+    },
+    {
       "slug": "ludo-game",
       "title": "Ludoo Skanely - Ludo Snake",
       "category": "Board",
@@ -142,6 +197,28 @@
       "icon": "thumbs/minesweeper-game.webp"
     },
     {
+      "slug": "lane-dash",
+      "title": "Neon Lane Dash",
+      "category": "Arcade",
+      "description": "Dash through neon lanes, dodge obstacles and chase your best distance at rising speed.",
+      "badges": [
+        "New"
+      ],
+      "path": "./lane-dash/",
+      "icon": "thumbs/lane-dash.webp"
+    },
+    {
+      "slug": "nut-bolt-sort",
+      "title": "Nut & Bolt Sort",
+      "category": "Puzzle",
+      "description": "Move colored nuts between bolts until every bolt holds nuts of a single color.",
+      "badges": [
+        "New"
+      ],
+      "path": "./nut-bolt-sort/",
+      "icon": "thumbs/nut-bolt-sort.webp"
+    },
+    {
       "slug": "parking-jam",
       "title": "Parking Jam Escape",
       "category": "Puzzle",
@@ -164,6 +241,17 @@
       "icon": "thumbs/snake-game.webp"
     },
     {
+      "slug": "snake-arena-rush",
+      "title": "Snake.io Arena Rush",
+      "category": "Arcade",
+      "description": "Outgrow neon bot snakes in a live arena. Boost, eat mass and top the leaderboard.",
+      "badges": [
+        "New"
+      ],
+      "path": "./snake-arena-rush/",
+      "icon": "thumbs/snake-arena-rush.webp"
+    },
+    {
       "slug": "solitaire",
       "title": "Solitaire Classic Pro",
       "category": "Cards",
@@ -175,6 +263,17 @@
       "icon": "thumbs/solitaire.webp"
     },
     {
+      "slug": "stack-ball-smash",
+      "title": "Stack Ball Smash",
+      "category": "Arcade",
+      "description": "Hold to smash through the helix tower, release to bounce, avoid black!",
+      "badges": [
+        "New"
+      ],
+      "path": "./stack-ball-smash/",
+      "icon": "thumbs/stack-ball-smash.webp"
+    },
+    {
       "slug": "stack-tower-game",
       "title": "Stack Tower",
       "category": "Arcade",
@@ -182,6 +281,17 @@
       "badges": [],
       "path": "./stack-tower-game/",
       "icon": "thumbs/stack-tower-game.webp"
+    },
+    {
+      "slug": "tower-guard",
+      "title": "Tower Guard TD",
+      "category": "Arcade",
+      "description": "Place and upgrade turrets to defend your base through 30 waves and tough boss battles.",
+      "badges": [
+        "New"
+      ],
+      "path": "./tower-guard/",
+      "icon": "thumbs/tower-guard.webp"
     },
     {
       "slug": "triple-tile",
@@ -195,6 +305,17 @@
       "icon": "thumbs/triple-tile.webp"
     },
     {
+      "slug": "trivia-duel-blitz",
+      "title": "Trivia Duel Blitz",
+      "category": "Arcade",
+      "description": "60-second rapid-fire trivia duel against a live rival. Challenge a friend!",
+      "badges": [
+        "New"
+      ],
+      "path": "./trivia-duel-blitz/",
+      "icon": "thumbs/trivia-duel-blitz.webp"
+    },
+    {
       "slug": "twist-21-game",
       "title": "Twist 21",
       "category": "Cards",
@@ -206,6 +327,39 @@
       "icon": "thumbs/twist-21-game.webp"
     },
     {
+      "slug": "water-sort-alchemy",
+      "title": "Water Sort Alchemy",
+      "category": "Puzzle",
+      "description": "Pour glowing alchemy potions until every tube holds a single color.",
+      "badges": [
+        "New"
+      ],
+      "path": "./water-sort-alchemy/",
+      "icon": "thumbs/water-sort-alchemy.webp"
+    },
+    {
+      "slug": "wood-block-1010-zen",
+      "title": "Wood Block 1010 Zen",
+      "category": "Puzzle",
+      "description": "Drag wooden blocks onto a 10x10 board, clear lines and find your zen.",
+      "badges": [
+        "New"
+      ],
+      "path": "./wood-block-1010-zen/",
+      "icon": "thumbs/wood-block-1010-zen.webp"
+    },
+    {
+      "slug": "word-link-cascade",
+      "title": "Word Link Cascade",
+      "category": "Word",
+      "description": "Swipe the letter wheel to fill the crossword. 30+ levels and bonus words.",
+      "badges": [
+        "New"
+      ],
+      "path": "./word-link-cascade/",
+      "icon": "thumbs/word-link-cascade.webp"
+    },
+    {
       "slug": "wordgrid-game",
       "title": "WordGrid",
       "category": "Word",
@@ -213,6 +367,17 @@
       "badges": [],
       "path": "./wordgrid-game/",
       "icon": "thumbs/wordgrid-game.webp"
+    },
+    {
+      "slug": "zigzag-neon",
+      "title": "ZigZag Neon",
+      "category": "Arcade",
+      "description": "Tap to turn! Ride the glowing neon zigzag, grab gems and chain PERFECT combos.",
+      "badges": [
+        "New"
+      ],
+      "path": "./zigzag-neon/",
+      "icon": "thumbs/zigzag-neon.webp"
     }
   ]
 }

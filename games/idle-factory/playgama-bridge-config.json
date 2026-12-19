@@ -1,0 +1,30 @@
+{
+  "advertisement": {
+    "interstitial": {
+      "placements": [
+        {
+          "id": "prestige"
+        },
+        {
+          "id": "restart"
+        },
+        {
+          "id": "milestone"
+        }
+      ]
+    },
+    "rewarded": {
+      "placements": [
+        {
+          "id": "boost_2x"
+        },
+        {
+          "id": "cash_drop"
+        },
+        {
+          "id": "offline_2x"
+        }
+      ]
+    }
+  }
+}

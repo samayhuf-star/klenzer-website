@@ -1,0 +1,41 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+html,body{margin:0;height:100%;overflow:hidden;background:#07071a;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overscroll-behavior:none;touch-action:none}
+#app{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;overflow:hidden}
+#game{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:pointer}
+.hidden{display:none!important}
+#hud{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);left:14px;pointer-events:none;text-shadow:0 0 14px var(--a),0 2px 4px #000}
+#score{font-size:44px;font-weight:900;line-height:1;letter-spacing:1px}
+#combo{font-size:15px;font-weight:800;color:#ffd84a;min-height:18px;margin-top:4px}
+#tgt{font-size:13px;font-weight:700;opacity:.85;margin-top:2px}
+#tgt.beat{color:#5dff9a;opacity:1}
+#mute-btn{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);right:12px;width:44px;height:44px;border-radius:50%;border:2px solid rgba(255,255,255,.3);background:rgba(10,10,30,.55);color:#fff;font-size:20px;cursor:pointer;z-index:5}
+.panel{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,400px);max-height:94dvh;overflow-y:auto;scrollbar-width:none;padding:22px 20px;text-align:center;border-radius:26px;background:rgba(8,8,28,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.16);box-shadow:0 0 50px color-mix(in srgb,var(--a) 35%,transparent);z-index:4}
+.panel::-webkit-scrollbar{display:none}
+.logo{font-size:clamp(30px,8vw,44px);font-weight:900;line-height:1.05;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 12px var(--a))}
+.logo.sm{font-size:32px}
+.tag{margin:8px 0 14px;font-size:14px;opacity:.8}
+.stats{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin:8px 0;font-size:15px}
+.stats b{color:#ffd84a}
+.target{font-size:14px;margin:6px 0 10px;color:#9fe8ff}
+.bigscore{font-size:64px;font-weight:900;text-shadow:0 0 20px var(--a)}
+#o-msg{min-height:22px;font-weight:700;margin:4px 0 8px;color:#5dff9a}
+button{font:inherit;color:#fff;cursor:pointer}
+.panel button{display:block;width:100%;margin:9px 0 0;padding:13px;border-radius:16px;border:0;font-weight:800;font-size:16px;background:rgba(255,255,255,.12)}
+.panel button.big{font-size:22px;padding:16px;background:linear-gradient(90deg,var(--a),var(--b));box-shadow:0 0 26px var(--a);animation:glow 1.6s ease-in-out infinite}
+.panel button.ad{background:linear-gradient(90deg,#ff9a3c,#ff4f7a)}
+.panel button.ghost{border:1.5px solid rgba(255,255,255,.35);background:transparent}
+.panel button:disabled{opacity:.4}
+.hint{margin-top:12px;font-size:12px;opacity:.6}
+@keyframes glow{50%{box-shadow:0 0 44px var(--b)}}
+.row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.chip{width:46px;height:46px;border-radius:12px;border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);position:relative;font-size:11px;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.panel .chip{width:46px;margin:0;padding:0;display:flex}
+.chip.sel{border-color:#ffd84a;box-shadow:0 0 12px #ffd84a}
+.chip.lock::after{content:attr(data-price);position:absolute;bottom:-9px;font-size:10px;background:#000;border-radius:8px;padding:1px 5px;color:#ffd84a}
+#toast,#tgfb-toast{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 70px);transform:translateX(-50%);background:rgba(0,0,0,.8);padding:10px 18px;border-radius:20px;font-weight:700;font-size:14px;max-width:90vw;text-align:center;z-index:9;pointer-events:none;opacity:0;transition:opacity .25s}
+#toast.show,#tgfb-toast.show{opacity:1}
+.adm{position:absolute;inset:0;background:rgba(0,0,0,.8);z-index:20;display:flex;align-items:center;justify-content:center}
+.adm>div{width:min(86vw,320px);background:#15152e;border-radius:20px;padding:22px;text-align:center;border:1px solid rgba(255,255,255,.2)}
+.adm .bar{height:8px;border-radius:4px;background:#333;margin:14px 0;overflow:hidden}
+.adm .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff9a3c,#ff4f7a);transition:width 1.3s linear}
+.adm button{margin-top:6px;padding:8px 18px;border-radius:12px;border:1px solid #666;background:transparent}

@@ -1,0 +1,27 @@
+{
+  "advertisement": {
+    "interstitial": {
+      "placements": [
+        {
+          "id": "game_over"
+        },
+        {
+          "id": "restart"
+        }
+      ]
+    },
+    "rewarded": {
+      "placements": [
+        {
+          "id": "revive"
+        },
+        {
+          "id": "double_coins"
+        },
+        {
+          "id": "headstart_shield"
+        }
+      ]
+    }
+  }
+}

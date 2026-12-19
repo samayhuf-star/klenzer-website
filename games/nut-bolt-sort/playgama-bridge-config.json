@@ -1,0 +1,17 @@
+{
+  "advertisement": {
+    "interstitial": {
+      "placements": [
+        { "id": "level_next" },
+        { "id": "restart" }
+      ]
+    },
+    "rewarded": {
+      "placements": [
+        { "id": "extra_bolt" },
+        { "id": "undo" },
+        { "id": "skip_level" }
+      ]
+    }
+  }
+}

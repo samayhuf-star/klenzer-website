@@ -1,0 +1,30 @@
+{
+  "advertisement": {
+    "interstitial": {
+      "placements": [
+        {
+          "id": "game_over"
+        },
+        {
+          "id": "victory"
+        },
+        {
+          "id": "restart"
+        }
+      ]
+    },
+    "rewarded": {
+      "placements": [
+        {
+          "id": "meteor_strike"
+        },
+        {
+          "id": "gold_supply"
+        },
+        {
+          "id": "revive_base"
+        }
+      ]
+    }
+  }
+}
