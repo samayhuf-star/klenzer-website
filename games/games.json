@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "count": 20,
+  "categories": [
+    "Arcade",
+    "Board",
+    "Cards",
+    "Puzzle",
+    "Word"
+  ],
+  "games": [
+    {
+      "slug": "2-patti-game",
+      "title": "2 Patti",
+      "category": "Cards",
+      "description": "Classic Indian three-card poker against the table. Bet, bluff and stack up chips.",
+      "badges": [
+        "Cards",
+        "Rewarded"
+      ],
+      "path": "./2-patti-game/",
+      "icon": "assets/icons/2-patti-game.svg"
+    },
+    {
+      "slug": "beat-tiles-game",
+      "title": "Beat Tiles",
+      "category": "Arcade",
+      "description": "Tap the tiles in rhythm and don't miss a beat.",
+      "badges": [],
+      "path": "./beat-tiles-game/",
+      "icon": "assets/icons/beat-tiles-game.svg"
+    },
+    {
+      "slug": "block-drop-game",
+      "title": "Block Drop",
+      "category": "Puzzle",
+      "description": "Drop and fit blocks to clear lines in this falling-block classic.",
+      "badges": [],
+      "path": "./block-drop-game/",
+      "icon": "assets/icons/block-drop-game.svg"
+    },
+    {
+      "slug": "bubble-pop",
+      "title": "Bubble Pop Blitz",
+      "category": "Puzzle",
+      "description": "Aim, shoot and pop clusters of matching bubbles before they reach the bottom.",
+      "badges": [
+        "New"
+      ],
+      "path": "./bubble-pop/",
+      "icon": "assets/icons/bubble-pop.png"
+    },
+    {
+      "slug": "chess-game",
+      "title": "Chesz",
+      "category": "Board",
+      "description": "Full chess against the computer with a clean board and move hints.",
+      "badges": [
+        "Featured"
+      ],
+      "path": "./chess-game/",
+      "icon": "assets/icons/chess-game.svg"
+    },
+    {
+      "slug": "color-sort-game",
+      "title": "Color Sort",
+      "category": "Puzzle",
+      "description": "Pour and sort colored liquids until every tube is one color.",
+      "badges": [],
+      "path": "./color-sort-game/",
+      "icon": "assets/icons/color-sort-game.svg"
+    },
+    {
+      "slug": "dodge-rush-game",
+      "title": "Dodge Rush",
+      "category": "Arcade",
+      "description": "Weave through obstacles at rising speed. How long can you survive?",
+      "badges": [],
+      "path": "./dodge-rush-game/",
+      "icon": "assets/icons/dodge-rush-game.svg"
+    },
+    {
+      "slug": "echo-memory-game",
+      "title": "Echo Memory",
+      "category": "Puzzle",
+      "description": "Watch the pattern, then repeat it. Each round gets longer.",
+      "badges": [],
+      "path": "./echo-memory-game/",
+      "icon": "assets/icons/echo-memory-game.svg"
+    },
+    {
+      "slug": "flap-hop-game",
+      "title": "Flap Hop",
+      "category": "Arcade",
+      "description": "Tap to hop through gaps. Simple to learn, hard to put down.",
+      "badges": [
+        "Popular"
+      ],
+      "path": "./flap-hop-game/",
+      "icon": "assets/icons/flap-hop-game.svg"
+    },
+    {
+      "slug": "fruit-merge",
+      "title": "Fruit Merge Drop",
+      "category": "Puzzle",
+      "description": "Drop fruits, merge matching pairs and grow the biggest fruit without overflowing the jar.",
+      "badges": [
+        "New"
+      ],
+      "path": "./fruit-merge/",
+      "icon": "assets/icons/fruit-merge.png"
+    },
+    {
+      "slug": "ludo-game",
+      "title": "Ludoo Skanely - Ludo Snake",
+      "category": "Board",
+      "description": "Ludo meets Snakes & Ladders: roll the dice, race your tokens home.",
+      "badges": [
+        "Featured"
+      ],
+      "path": "./ludo-game/",
+      "icon": "assets/icons/ludo-game.svg"
+    },
+    {
+      "slug": "2048-game",
+      "title": "Merge 2048",
+      "category": "Puzzle",
+      "description": "Slide and merge tiles to reach 2048 and beyond.",
+      "badges": [
+        "Popular"
+      ],
+      "path": "./2048-game/",
+      "icon": "assets/icons/2048-game.svg"
+    },
+    {
+      "slug": "minesweeper-game",
+      "title": "Minesweeper",
+      "category": "Puzzle",
+      "description": "Clear the field without hitting a mine. The logic classic.",
+      "badges": [],
+      "path": "./minesweeper-game/",
+      "icon": "assets/icons/minesweeper-game.svg"
+    },
+    {
+      "slug": "parking-jam",
+      "title": "Parking Jam Escape",
+      "category": "Puzzle",
+      "description": "Slide the jammed cars out of the way and clear a path to the exit.",
+      "badges": [
+        "New"
+      ],
+      "path": "./parking-jam/",
+      "icon": "assets/icons/parking-jam.png"
+    },
+    {
+      "slug": "snake-game",
+      "title": "Snake",
+      "category": "Arcade",
+      "description": "Eat, grow and don't hit the walls or yourself.",
+      "badges": [
+        "Popular"
+      ],
+      "path": "./snake-game/",
+      "icon": "assets/icons/snake-game.svg"
+    },
+    {
+      "slug": "solitaire",
+      "title": "Solitaire Classic Pro",
+      "category": "Cards",
+      "description": "Classic Klondike solitaire with undo, hints and smooth drag-and-drop.",
+      "badges": [
+        "New"
+      ],
+      "path": "./solitaire/",
+      "icon": "assets/icons/solitaire.png"
+    },
+    {
+      "slug": "stack-tower-game",
+      "title": "Stack Tower",
+      "category": "Arcade",
+      "description": "Time your taps to stack blocks into the tallest tower.",
+      "badges": [],
+      "path": "./stack-tower-game/",
+      "icon": "assets/icons/stack-tower-game.svg"
+    },
+    {
+      "slug": "triple-tile",
+      "title": "Triple Tile Zen",
+      "category": "Puzzle",
+      "description": "Pick tiles from the pile and match three of a kind to clear the board in a calm tile puzzle.",
+      "badges": [
+        "New"
+      ],
+      "path": "./triple-tile/",
+      "icon": "assets/icons/triple-tile.png"
+    },
+    {
+      "slug": "twist-21-game",
+      "title": "Twist 21",
+      "category": "Cards",
+      "description": "A twist on blackjack: get to 21 without going bust.",
+      "badges": [
+        "Cards"
+      ],
+      "path": "./twist-21-game/",
+      "icon": "assets/icons/twist-21-game.svg"
+    },
+    {
+      "slug": "wordgrid-game",
+      "title": "WordGrid",
+      "category": "Word",
+      "description": "Find words in the grid and beat your best score.",
+      "badges": [],
+      "path": "./wordgrid-game/",
+      "icon": "assets/icons/wordgrid-game.svg"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Triple Tile Zen</title>
+<link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="data:,">
+</head><body>
+<div id="app">
+  <div id="hud">
+    <div class="stat"><span class="lbl">LEVEL</span><b id="lvl">1</b></div>
+    <div class="stat"><span class="lbl">SCORE</span><b id="score">0</b></div>
+    <div class="stat"><span class="lbl">TILES</span><b id="left">0</b></div>
+    <div class="stat"><span class="lbl">BEST LVL</span><b id="bestl">1</b></div>
+    <button id="mute" class="icon" aria-label="Mute">&#9835;</button>
+  </div>
+  <div id="stage"><canvas id="c"></canvas></div>
+  <div id="bar">
+    <button class="rw" data-reward="undo"><i>AD</i>Undo</button>
+    <button class="rw" data-reward="shuffle"><i>AD</i>Shuffle</button>
+    <button class="rw" data-reward="clear_tray"><i>AD</i>Extra Slot</button>
+  </div>
+</div>
+<div id="start" class="modal show"><div class="card">
+  <h1>Triple Tile<br>Zen</h1>
+  <p>Tap free tiles to fill the tray.<br>Match 3 identical tiles to clear them.</p>
+  <canvas id="demo" width="360" height="60"></canvas>
+  <button class="big" data-action="start">PLAY</button>
+  <small>Bright tiles are free. Dimmed tiles are covered. Don't fill all 7 slots!</small>
+</div></div>
+<div id="end" class="modal"><div class="card">
+  <h2 id="etitle">Level Complete!</h2>
+  <p id="etext"></p>
+  <button class="rw big alt" id="reviveBtn" data-reward="clear_tray"><i>AD</i>Revive (extra slot)</button>
+  <button class="big" id="primary" data-action="next">NEXT LEVEL</button>
+  <button class="big sec" id="retry" data-action="retry">RETRY</button>
+</div></div>
+<div id="toast"></div>
+<script src="./playgama-bridge.js"></script>
+<script src="./playgama-bridge-wrapper.js"></script>
+<script type="application/x-krosz-game" src="./game.js"></script>
+</body></html>

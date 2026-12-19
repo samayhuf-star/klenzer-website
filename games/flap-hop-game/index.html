@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#0b0f1d"><title>Flap Hop</title>
+    <!-- Playgama Bridge SDK v2 (bundled locally, no external resources) -->
+    <script src="./playgama-bridge.js"></script>
+    <script>window.KROSZ_PG_CONFIG = {"profile": "kz", "game": "flap-hop-game", "interstitialCooldownSec": 0};</script>
+    <script src="./playgama-bridge-wrapper.js"></script>
+<style>:root{--bg:#0b0f1d;--bg2:#121830;--card:#171e3a;--line:#262f55;--ink:#eef1ff;--muted:#9aa4cf;--accent:#7c5cff;--accent2:#22d3ee;--ok:#34d399;--warn:#fbbf24;--bad:#fb7185;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:radial-gradient(900px 500px at 85% -10%,rgba(124,92,255,.22),transparent 60%),radial-gradient(700px 420px at -10% 0,rgba(34,211,238,.14),transparent 55%),var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;-webkit-tap-highlight-color:transparent}
+a{color:inherit}h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance}p{text-wrap:pretty}
+.wrap{width:min(1100px,100% - 28px);margin-inline:auto}
+.gbar{position:sticky;top:0;z-index:30;background:rgba(11,15,29,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.gbar .in{display:flex;align-items:center;justify-content:space-between;height:56px;gap:10px}
+.gbrand{display:flex;align-items:center;gap:9px;font-weight:700;text-decoration:none;min-height:44px}
+.gbrand i{width:22px;height:22px;border-radius:7px;background:conic-gradient(from 200deg,#7c5cff,#22d3ee,#fbbf24,#7c5cff);display:block}
+.gnav{display:flex;gap:4px;align-items:center}.gnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;border-radius:10px}.gnav a:hover,.gnav a.on{color:var(--ink);background:rgba(255,255,255,.06)}
+.gtitle{font-weight:700;font-size:15px;color:var(--ink);text-align:center;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:520px){.gbrand span{display:none}.gnav a.hide-s{display:none}}
+.gmain{width:min(560px,100% - 20px);margin:18px auto 8px}
+.hud{display:flex;gap:8px;align-items:stretch;margin-bottom:12px}
+.stat{flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 10px;text-align:center;min-width:0}
+.stat small{display:block;color:var(--muted);font-size:11px;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+.stat b{font-size:22px;font-variant-numeric:tabular-nums;line-height:1.2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;text-decoration:none;touch-action:manipulation;transition:transform .12s,background .15s}
+.btn:hover{background:#1e2748}.btn:active{transform:scale(.97)}
+.btn.pri{background:linear-gradient(135deg,var(--accent),#5b8cff);border-color:transparent;color:#fff}.btn.pri:hover{filter:brightness(1.1)}
+.btn[aria-pressed=true]{background:var(--accent);border-color:transparent;color:#fff}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center;margin:12px 0}
+.seg{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px;gap:3px}
+.seg button{min-height:38px;padding:0 14px;border:0;background:transparent;color:var(--muted);font:inherit;font-weight:700;border-radius:9px;cursor:pointer;touch-action:manipulation}
+.seg button.on{background:var(--accent);color:#fff}
+.board-wrap{position:relative;touch-action:none;user-select:none;-webkit-user-select:none}
+.overlay{position:absolute;inset:0;background:rgba(8,11,24,.82);backdrop-filter:blur(3px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;border-radius:16px;padding:20px;z-index:5;opacity:0;pointer-events:none;transition:opacity .2s}
+.overlay.show{opacity:1;pointer-events:auto}.overlay h2{font-size:28px}.overlay p{margin:0;color:var(--muted)}
+.hint{text-align:center;color:var(--muted);font-size:14px;margin:8px 0 0}
+.info{width:min(760px,100% - 28px);margin:36px auto 0;color:#cdd4f5}
+.info h2{font-size:24px;margin:30px 0 10px;color:var(--ink)}.info h3{font-size:17px;margin:18px 0 6px;color:var(--ink)}
+.info p,.info li{color:#b4bde6}.info ul,.info ol{padding-left:22px}
+.info details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:8px 0}.info summary{padding:13px 16px;font-weight:700;cursor:pointer;color:var(--ink)}.info details p{margin:0;padding:0 16px 14px}
+.more{width:min(1100px,100% - 28px);margin:44px auto 0}.more h2{font-size:22px;margin-bottom:14px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.mcard{display:block;text-decoration:none;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card);transition:transform .18s}
+.mcard:hover{transform:translateY(-3px)}.mcard svg{display:block;width:100%;height:auto}.mcard span{display:block;padding:10px 12px;font-weight:700;font-size:15px}
+footer.gf{margin-top:56px;border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer.gf a{color:var(--muted);text-decoration:none}footer.gf a:hover{color:var(--ink)}footer.gf p{margin:6px 0}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#fff;color:#111;padding:10px 16px;border-radius:12px;font-weight:700;opacity:0;pointer-events:none;transition:.2s;z-index:50}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+/* First-visit tips */
+.tipsov{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));background:rgba(5,8,20,.78);backdrop-filter:blur(4px);animation:tipsin .2s ease}
+.tipscard{position:relative;width:min(380px,100%);background:linear-gradient(180deg,#1b2347,#141a37);border:1px solid var(--line);border-radius:22px;padding:30px 22px 20px;text-align:center;box-shadow:0 24px 70px rgba(0,0,0,.55)}
+.tipsx{position:absolute;top:6px;right:6px;width:44px;height:44px;border:0;border-radius:12px;background:transparent;color:var(--muted);font-size:30px;line-height:1;cursor:pointer;touch-action:manipulation}.tipsx:hover{color:var(--ink);background:rgba(255,255,255,.06)}
+.tipsico{font-size:52px;line-height:1.1;margin-bottom:6px}.tipsh{font-size:22px;margin-bottom:8px}.tipsp{margin:0 auto;color:#c3cbee;min-height:4.6em;font-size:16px}
+.tipsdots{display:flex;gap:7px;justify-content:center;margin:12px 0 4px}.tipsdots i{width:8px;height:8px;border-radius:50%;background:#3a4270}.tipsdots i.on{background:var(--accent2);width:22px;border-radius:8px}
+.tipsrow{display:flex;gap:10px;justify-content:space-between;margin-top:14px}.tipsrow .btn{flex:1}.tipsskip{background:transparent}
+@keyframes tipsin{from{opacity:0}to{opacity:1}}
+</style><style>#bw{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#38bdf8}#cv{display:block;touch-action:none}</style><style id="krosz-portal-layout">html,body{height:100%;overflow:hidden;overscroll-behavior:none}body{position:fixed;width:100%;display:flex;align-items:center;justify-content:center;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}#main{width:100%;max-height:100%;overflow:auto}.gmain{margin:8px auto}canvas{-webkit-user-select:none;user-select:none}</style></head><body><main id="main"><div class="gmain"><div class="hud"><div class="stat"><small>Score</small><b id="score">0</b></div><div class="stat"><small>Best</small><b id="best">0</b></div></div>
+<div class="board-wrap" id="bw"><canvas id="cv" aria-label="Flap Hop board"></canvas><div class="overlay" id="ov"><h2 id="ovt"></h2><p id="ovp"></p><div class="row"><button class="btn pri" id="ovb" type="button">Play</button></div></div></div>
+<p class="hint">Tap the board, or press Space or the Up arrow, to flap.</p></div>
+
+</main><div class="toast" id="toast" role="status"></div><script type="application/x-krosz-game" src="./game-common.js"></script><script type="application/x-krosz-game" src="./g-flap.js"></script><script type="application/x-krosz-game">G.tips("flap-hop-game",[["👆","Tap to flap","Each tap makes the bird hop up. If you do not tap, it falls."],["🟢","Glide through the gaps","Fly between the green pillars. Touching a pillar or the ground ends the run."],["🏅","Beat your best","Every pillar you pass is one point. It gets a little faster as you go."]]);</script><script type="application/x-krosz-game" src="./krosz-playgama-hooks.js"></script></body></html>

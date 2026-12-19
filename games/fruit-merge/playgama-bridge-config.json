@@ -1,0 +1,27 @@
+{
+  "advertisement": {
+    "interstitial": {
+      "placements": [
+        {
+          "id": "game_over"
+        },
+        {
+          "id": "restart"
+        }
+      ]
+    },
+    "rewarded": {
+      "placements": [
+        {
+          "id": "shake_box"
+        },
+        {
+          "id": "remove_smallest"
+        },
+        {
+          "id": "continue_overflow"
+        }
+      ]
+    }
+  }
+}

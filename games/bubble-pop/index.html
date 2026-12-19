@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Bubble Pop Blitz</title>
+<link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="data:,">
+</head><body>
+<div id="app">
+  <div id="hud">
+    <button id="menuBtn" class="icon" aria-label="Levels">&#9776;</button>
+    <div class="stat"><span class="lbl">LEVEL</span><b id="lvl">1</b></div>
+    <div class="stat"><span class="lbl">SCORE</span><b id="score">0</b></div>
+    <div class="stat"><span class="lbl">SHOTS</span><b id="shots">0</b></div>
+    <div class="stat" id="stars"><span class="lbl">STARS</span><b id="starv">&#9734;&#9734;&#9734;</b></div>
+    <button id="mute" class="icon" aria-label="Mute">&#9835;</button>
+  </div>
+  <div id="stage"><canvas id="c"></canvas></div>
+  <div id="bar">
+    <button class="rw" data-reward="plus_5_bubbles"><i>AD</i>+5 Bubbles</button>
+    <button class="rw" data-reward="rainbow_fireball"><i>AD</i>Rainbow Fireball</button>
+    <button class="rw" data-reward="revive"><i>AD</i>Revive</button>
+  </div>
+</div>
+<div id="start" class="modal show"><div class="card">
+  <h1>Bubble Pop<br>Blitz</h1>
+  <p>Aim, bounce, match 3+ bubbles!<br>60 levels of popping fun.</p>
+  <div class="chain"><span class="dot" style="background:#ff4d6d"></span><span class="dot" style="background:#4dabff"></span><span class="dot" style="background:#4dff88"></span><span class="dot" style="background:#ffd93d"></span><span class="dot" style="background:#b36bff"></span></div>
+  <button class="big" data-action="start">PLAY</button>
+  <button class="big sec" data-action="levels">LEVELS</button>
+  <small>Aim with mouse / touch, release or click to shoot. Tap the small bubble or press Space to swap.</small>
+</div></div>
+<div id="levels" class="modal"><div class="card wide">
+  <h2>Select Level</h2>
+  <div id="grid"></div>
+  <button class="big sec" data-action="closelevels">BACK</button>
+</div></div>
+<div id="end" class="modal"><div class="card">
+  <h2 id="etitle">Level Complete!</h2>
+  <div id="estars" class="bigstars"></div>
+  <p id="etext"></p>
+  <button class="rw big alt" id="reviveBtn" data-reward="revive"><i>AD</i>Revive (+6 bubbles)</button>
+  <button class="big" id="primary" data-action="next">NEXT LEVEL</button>
+  <button class="big sec" data-action="retry">RETRY</button>
+  <button class="big sec" data-action="levels">LEVELS</button>
+</div></div>
+<div id="toast"></div>
+<script src="./playgama-bridge.js"></script>
+<script src="./playgama-bridge-wrapper.js"></script>
+<script type="application/x-krosz-game" src="./game.js"></script>
+</body></html>

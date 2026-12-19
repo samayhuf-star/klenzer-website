@@ -1,0 +1,30 @@
+{
+  "advertisement": {
+    "interstitial": {
+      "placements": [
+        {
+          "id": "level_complete"
+        },
+        {
+          "id": "game_over"
+        },
+        {
+          "id": "restart"
+        }
+      ]
+    },
+    "rewarded": {
+      "placements": [
+        {
+          "id": "undo"
+        },
+        {
+          "id": "shuffle"
+        },
+        {
+          "id": "clear_tray"
+        }
+      ]
+    }
+  }
+}
