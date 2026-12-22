@@ -1,15 +1,29 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Playgama Bridge SDK v2 (bundled locally, no external resources) -->
-    <script src="./playgama-bridge.js"></script>
-    <script>window.KROSZ_PG_CONFIG = {"profile": "chess-klenzer", "game": "chess-game", "interstitialCooldownSec": 0};</script>
-    <script src="./playgama-bridge-wrapper.js"></script>
+<script>
+/* No-SDK shim: silent local stand-in for the removed Playgama wrapper. No network calls, no console output. */
+(function () {
+  var W = window, noop = function () {};
+  if (!W.KroszPlaygama) {
+    W.KroszPlaygama = {
+      ready: noop, gameplayStart: noop, gameplayStop: noop,
+      showInterstitial: function () { return Promise.resolve(false); },
+      showRewarded: function () { return Promise.resolve(true); },
+      rewardedAvailable: function () { return false; },
+      isPaused: function () { return false; }, isReady: function () { return true; }, isPlaying: function () { return false; },
+      bridge: function () { return null; }, version: 'nosdk-shim'
+    };
+  }
+  if (!W.__portal) { W.__portal = { adBreak: function () { return Promise.resolve(false); } }; }
+})();
+</script>
 
     <meta charset="utf-8" />
     <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
     <title>Chesz</title>
+<link rel="icon" href="data:,">
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
       /* These styles make the body full-height */
@@ -35,7 +49,7 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script type="application/x-krosz-game" src="./_expo/static/js/web/index-602637e5a36b2aa324302198ba349349.js"></script>
-<script type="application/x-krosz-game" src="./krosz-playgama-hooks.js"></script>
+  <script src="./_expo/static/js/web/index-602637e5a36b2aa324302198ba349349.js"></script>
+<script src="./game-beacon.js" data-game="chess-game"></script>
 </body>
 </html>

@@ -1,8 +1,22 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#0b0f1d"><title>Snake</title>
-    <!-- Playgama Bridge SDK v2 (bundled locally, no external resources) -->
-    <script src="./playgama-bridge.js"></script>
-    <script>window.KROSZ_PG_CONFIG = {"profile": "kz", "game": "snake-game", "interstitialCooldownSec": 0};</script>
-    <script src="./playgama-bridge-wrapper.js"></script>
+<!DOCTYPE html><html lang="en"><head>
+<script>
+/* No-SDK shim: silent local stand-in for the removed Playgama wrapper. No network calls, no console output. */
+(function () {
+  var W = window, noop = function () {};
+  if (!W.KroszPlaygama) {
+    W.KroszPlaygama = {
+      ready: noop, gameplayStart: noop, gameplayStop: noop,
+      showInterstitial: function () { return Promise.resolve(false); },
+      showRewarded: function () { return Promise.resolve(true); },
+      rewardedAvailable: function () { return false; },
+      isPaused: function () { return false; }, isReady: function () { return true; }, isPlaying: function () { return false; },
+      bridge: function () { return null; }, version: 'nosdk-shim'
+    };
+  }
+  if (!W.__portal) { W.__portal = { adBreak: function () { return Promise.resolve(false); } }; }
+})();
+</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#0b0f1d"><title>Snake</title>
+<link rel="icon" href="data:,">
 <style>:root{--bg:#0b0f1d;--bg2:#121830;--card:#171e3a;--line:#262f55;--ink:#eef1ff;--muted:#9aa4cf;--accent:#7c5cff;--accent2:#22d3ee;--ok:#34d399;--warn:#fbbf24;--bad:#fb7185;color-scheme:dark}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:radial-gradient(900px 500px at 85% -10%,rgba(124,92,255,.22),transparent 60%),radial-gradient(700px 420px at -10% 0,rgba(34,211,238,.14),transparent 55%),var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;-webkit-tap-highlight-color:transparent}
@@ -60,4 +74,5 @@ footer.gf a{color:var(--muted);text-decoration:none}footer.gf a:hover{color:var(
 <div class="pad"><button class="u" data-d="up" aria-label="Up" type="button">&#9650;</button><button class="l" data-d="left" aria-label="Left" type="button">&#9664;</button><button class="d" data-d="down" aria-label="Down" type="button">&#9660;</button><button class="r" data-d="right" aria-label="Right" type="button">&#9654;</button></div>
 <div class="row"><button class="btn" id="pause" type="button">Pause</button></div><p class="hint">Arrow keys or WASD to steer. Space to pause.</p></div>
 
-</main><div class="toast" id="toast" role="status"></div><script type="application/x-krosz-game" src="./game-common.js"></script><script type="application/x-krosz-game" src="./g-snake.js"></script><script type="application/x-krosz-game">G.tips("snake-game",[["🐍","Steer the snake","Swipe on the board, tap the arrow pad, or use the arrow keys."],["🍎","Eat to grow","Every apple makes the snake longer and scores a point."],["⚠️","Stay alive","Do not hit a wall or your own tail. Choose Easy, Normal or Fast above the board."]]);</script><script type="application/x-krosz-game" src="./krosz-playgama-hooks.js"></script></body></html>
+</main><div class="toast" id="toast" role="status"></div><script src="./game-common.js"></script><script src="./g-snake.js"></script><script type="application/x-krosz-game">G.tips("snake-game",[["🐍","Steer the snake","Swipe on the board, tap the arrow pad, or use the arrow keys."],["🍎","Eat to grow","Every apple makes the snake longer and scores a point."],["⚠️","Stay alive","Do not hit a wall or your own tail. Choose Easy, Normal or Fast above the board."]]);</script><script src="./game-beacon.js" data-game="snake-game"></script>
+</body></html>
