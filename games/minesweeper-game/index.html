@@ -1,8 +1,22 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#0b0f1d"><title>Minesweeper</title>
-    <!-- Playgama Bridge SDK v2 (bundled locally, no external resources) -->
-    <script src="./playgama-bridge.js"></script>
-    <script>window.KROSZ_PG_CONFIG = {"profile": "kz", "game": "minesweeper-game", "interstitialCooldownSec": 0};</script>
-    <script src="./playgama-bridge-wrapper.js"></script>
+<!DOCTYPE html><html lang="en"><head>
+<script>
+/* No-SDK shim: silent local stand-in for the removed Playgama wrapper. No network calls, no console output. */
+(function () {
+  var W = window, noop = function () {};
+  if (!W.KroszPlaygama) {
+    W.KroszPlaygama = {
+      ready: noop, gameplayStart: noop, gameplayStop: noop,
+      showInterstitial: function () { return Promise.resolve(false); },
+      showRewarded: function () { return Promise.resolve(true); },
+      rewardedAvailable: function () { return false; },
+      isPaused: function () { return false; }, isReady: function () { return true; }, isPlaying: function () { return false; },
+      bridge: function () { return null; }, version: 'nosdk-shim'
+    };
+  }
+  if (!W.__portal) { W.__portal = { adBreak: function () { return Promise.resolve(false); } }; }
+})();
+</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#0b0f1d"><title>Minesweeper</title>
+<link rel="icon" href="data:,">
 <style>:root{--bg:#0b0f1d;--bg2:#121830;--card:#171e3a;--line:#262f55;--ink:#eef1ff;--muted:#9aa4cf;--accent:#7c5cff;--accent2:#22d3ee;--ok:#34d399;--warn:#fbbf24;--bad:#fb7185;color-scheme:dark}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:radial-gradient(900px 500px at 85% -10%,rgba(124,92,255,.22),transparent 60%),radial-gradient(700px 420px at -10% 0,rgba(34,211,238,.14),transparent 55%),var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;min-height:100vh;-webkit-tap-highlight-color:transparent}
@@ -62,4 +76,5 @@ footer.gf a{color:var(--muted);text-decoration:none}footer.gf a:hover{color:var(
 <div class="mwrap"><div id="mb" role="grid" aria-label="Minefield"></div><div class="overlay" id="ov"><h2 id="ovt"></h2><p id="ovp"></p><div class="row"><button class="btn pri" id="ovb" type="button">Play again</button></div></div></div>
 <div class="row"><button class="btn" id="flagmode" type="button" aria-pressed="false">&#128681; Flag mode: off</button></div><p class="hint">Tap to open. Long-press (or right-click) to flag. Tap a number to open its neighbours once you have flagged enough mines.</p></div>
 
-</main><div class="toast" id="toast" role="status"></div><script type="application/x-krosz-game" src="./game-common.js"></script><script type="application/x-krosz-game" src="./g-minesweeper.js"></script><script type="application/x-krosz-game">G.tips("minesweeper-game",[["👆","Tap to open","Tap a square to open it. Your first tap is always safe."],["🔢","Read the numbers","A number tells you how many of the squares around it hold mines."],["🚩","Flag the mines","Press and hold a square to flag it, or switch on Flag mode. Open every safe square to win."]]);</script><script type="application/x-krosz-game" src="./krosz-playgama-hooks.js"></script></body></html>
+</main><div class="toast" id="toast" role="status"></div><script src="./game-common.js"></script><script src="./g-minesweeper.js"></script><script type="application/x-krosz-game">G.tips("minesweeper-game",[["👆","Tap to open","Tap a square to open it. Your first tap is always safe."],["🔢","Read the numbers","A number tells you how many of the squares around it hold mines."],["🚩","Flag the mines","Press and hold a square to flag it, or switch on Flag mode. Open every safe square to win."]]);</script><script src="./game-beacon.js" data-game="minesweeper-game"></script>
+</body></html>
