@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#070c18">
+<meta name="robots" content="noindex,follow"><title>Tower Guard TD</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b132b%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2718%27 fill=%27none%27 stroke=%27%2322d3ee%27 stroke-width=%276%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%277%27 fill=%27%23fbbf24%27/%3E%3C/svg%3E">
+<!-- Playgama Bridge SDK v2.5.3 (bundled locally, zero external resources) -->
+<script src="./playgama-bridge.js"></script>
+<script>window.KROSZ_PG_CONFIG = {"profile": "kz", "game": "krosz-game-tower-guard", "interstitialCooldownSec": 90};</script>
+<script src="./playgama-bridge-wrapper.js"></script>
+<style>
+:root {
+  --bg: #070c18;
+  --panel: #0f172a;
+  --panel2: #162038;
+  --line: #243252;
+  --ink: #f1f5ff;
+  --muted: #8ea0c6;
+  --cyan: #22d3ee;
+  --amber: #f59e0b;
+  --orange: #f97316;
+  --ice: #60a5fa;
+  --violet: #a855f7;
+  --green: #34d399;
+  --red: #fb7185;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  position: fixed;
+  inset: 0;
+  overscroll-behavior: none;
+  background: radial-gradient(1200px 700px at 50% -10%, rgba(34,211,238,.12), transparent 60%), var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  touch-action: none;
+}
+#app {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: env(safe-area-inset-top, 4px) env(safe-area-inset-right, 6px) env(safe-area-inset-bottom, 6px) env(safe-area-inset-left, 6px);
+  gap: 6px;
+  overflow: hidden;
+}
+/* TOP HUD */
+.hud {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  background: rgba(15, 23, 42, .92);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 6px 10px;
+  min-height: 46px;
+}
+.hud-stats {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+  min-width: 0;
+}
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: rgba(22, 32, 56, .9);
+  border: 1px solid rgba(56, 78, 122, .55);
+  border-radius: 9px;
+  padding: 4px 8px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.stat small {
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+}
+.stat b {
+  font-size: 14px;
+  font-weight: 800;
+}
+.stat.gold b { color: #fbbf24; }
+.stat.lives b { color: #fb7185; }
+.stat.wave b { color: #22d3ee; }
+.stat.score b { color: #a5b4fc; }
+.hud-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 34px;
+  min-width: 36px;
+  padding: 0 9px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: var(--panel2);
+  color: var(--ink);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform .1s, background .15s, border-color .15s;
+}
+.icon-btn:hover { background: #1e2d4f; }
+.icon-btn:active { transform: scale(.95); }
+.icon-btn.active {
+  background: linear-gradient(135deg, #0891b2, #2563eb);
+  border-color: #38bdf8;
+  color: #fff;
+}
+
+/* ARENA */
+.arena-wrap {
+  flex: 1 1 auto;
+  min-height: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(9, 14, 28, .78);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+#gameCanvas {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+/* UPGRADE POPOVER */
+#upgradePanel {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  display: none;
+  align-items: center;
+  gap: 8px;
+  background: rgba(11, 18, 36, .96);
+  border: 1px solid #38bdf8;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .65);
+  border-radius: 12px;
+  padding: 8px 10px;
+  max-width: calc(100% - 16px);
+}
+#upgradePanel.open { display: flex; }
+.upg-info { min-width: 0; }
+#upgTitle { font-size: 13px; font-weight: 800; color: #fff; white-space: nowrap; }
+#upgStats { font-size: 11px; color: var(--muted); white-space: nowrap; }
+.upg-btns { display: flex; gap: 6px; flex-shrink: 0; }
+
+/* BOTTOM DOCK */
+.dock {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  background: rgba(15, 23, 42, .94);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 6px 8px;
+}
+.towers {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.tbtn {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 5px 6px;
+  min-height: 50px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--panel2);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  position: relative;
+  transition: transform .1s, border-color .15s, background .15s;
+}
+.tbtn:hover { background: #1e2d4f; }
+.tbtn:active { transform: scale(.96); }
+.tbtn.selected {
+  border-color: var(--cyan);
+  background: rgba(34, 211, 238, .15);
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, .4) inset;
+}
+.tbtn.cant-afford { opacity: .55; }
+.tbtn .tname { font-size: 12px; font-weight: 800; line-height: 1.1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.tbtn .tcost { font-size: 11px; font-weight: 800; color: #fbbf24; }
+.tbtn .tkey {
+  position: absolute;
+  top: 3px;
+  left: 5px;
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--muted);
+}
+.tbtn .tdot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 3px;
+  vertical-align: middle;
+}
+.dock-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--panel2);
+  color: var(--ink);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  touch-action: manipulation;
+  white-space: nowrap;
+  transition: transform .1s, filter .15s;
+}
+.btn:hover { filter: brightness(1.12); }
+.btn:active { transform: scale(.96); }
+.btn:disabled { opacity: .45; cursor: default; filter: none; }
+.btn.wave-go {
+  background: linear-gradient(135deg, #06b6d4, #2563eb);
+  border-color: #38bdf8;
+  color: #fff;
+  min-height: 50px;
+  padding: 0 14px;
+}
+.btn.ad-meteor {
+  background: linear-gradient(135deg, #ea580c, #dc2626);
+  border-color: #fb923c;
+  color: #fff;
+  min-height: 50px;
+  padding: 0 10px;
+}
+.btn.ad-gold {
+  background: linear-gradient(135deg, #d97706, #eab308);
+  border-color: #fde047;
+  color: #1c1000;
+  min-height: 50px;
+  padding: 0 10px;
+}
+.btn.ad-revive {
+  background: linear-gradient(135deg, #059669, #10b981);
+  border-color: #6ee7b7;
+  color: #022c22;
+  font-size: 14px;
+  padding: 0 18px;
+}
+.btn.upg-go {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  border-color: #818cf8;
+  color: #fff;
+  min-height: 36px;
+  padding: 0 10px;
+}
+.btn.sell-go {
+  background: rgba(251, 113, 133, .18);
+  border-color: #fb7185;
+  color: #fecdd3;
+  min-height: 36px;
+  padding: 0 10px;
+}
+.btn.close-go {
+  min-height: 36px;
+  padding: 0 8px;
+}
+
+/* OVERLAYS */
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(4, 8, 18, .82);
+  backdrop-filter: blur(4px);
+  padding: 14px;
+}
+.overlay.open { display: flex; }
+.modal {
+  width: min(420px, 100%);
+  background: linear-gradient(180deg, #131e38, #0c1326);
+  border: 1px solid #334873;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .7);
+}
+.modal h1, .modal h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  letter-spacing: .02em;
+  background: linear-gradient(90deg, #22d3ee, #818cf8, #fbbf24);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.modal p {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+.legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 14px;
+  text-align: left;
+}
+.leg-item {
+  background: rgba(22, 32, 56, .8);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 6px 8px;
+  font-size: 11px;
+  color: #cbd5e1;
+}
+.leg-item b { display: block; font-size: 12px; color: #fff; margin-bottom: 2px; }
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: stretch;
+}
+.modal-actions .btn { min-height: 46px; font-size: 14px; }
+
+/* TOAST */
+#toast {
+  position: fixed;
+  top: 58px;
+  left: 50%;
+  transform: translateX(-50%) translateY(-10px);
+  z-index: 50;
+  background: rgba(15, 23, 42, .95);
+  border: 1px solid var(--cyan);
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .2s, transform .2s;
+  white-space: nowrap;
+}
+#toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* MOBILE COMPACT (390x844 and narrow viewports) */
+@media (max-width: 720px) {
+  #app { gap: 5px; padding: 4px; }
+  .hud { padding: 5px 6px; min-height: 40px; gap: 4px; }
+  .hud-stats { gap: 4px; }
+  .stat { padding: 3px 6px; gap: 3px; border-radius: 7px; }
+  .stat small { display: none; }
+  .stat b { font-size: 12px; }
+  .stat.best { display: none; }
+  .icon-btn { height: 30px; min-width: 30px; padding: 0 7px; font-size: 11px; }
+  .dock { flex-direction: column; align-items: stretch; gap: 5px; padding: 5px; }
+  .towers { gap: 4px; }
+  .tbtn { min-height: 44px; padding: 4px 3px; }
+  .tbtn .tkey { display: none; }
+  .tbtn .tname { font-size: 11px; }
+  .tbtn .tcost { font-size: 10px; }
+  .dock-right { width: 100%; display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 5px; }
+  .btn.wave-go, .btn.ad-meteor, .btn.ad-gold { min-height: 42px; padding: 0 6px; font-size: 11px; }
+  #upgradePanel { flex-direction: column; align-items: stretch; text-align: center; bottom: 6px; padding: 7px 8px; }
+  .upg-btns { justify-content: center; }
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="hud">
+    <div class="hud-stats">
+      <div class="stat wave" title="Wave"><small>Wave</small><b id="hudWave">1/30</b></div>
+      <div class="stat gold" title="Gold"><small>Gold</small><b id="hudGold">180</b></div>
+      <div class="stat lives" title="Lives"><small>Lives</small><b id="hudLives">20</b></div>
+      <div class="stat score" title="Score"><small>Score</small><b id="hudScore">0</b></div>
+      <div class="stat best" title="Best Wave"><small>Best</small><b id="hudBest">0</b></div>
+    </div>
+    <div class="hud-actions">
+      <button id="btnSpeed" class="icon-btn" type="button" title="Toggle Speed (F)">1x</button>
+      <button id="btnMute" class="icon-btn" type="button" title="Mute Audio">🔊</button>
+      <button id="btnPause" class="icon-btn" type="button" title="Pause (P)">⏸</button>
+    </div>
+  </header>
+
+  <main class="arena-wrap" id="arenaWrap">
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="upgradePanel" role="dialog" aria-label="Tower Controls">
+      <div class="upg-info">
+        <div id="upgTitle">Pulse Turret Lv 1</div>
+        <div id="upgStats">DMG 16 · RNG 2.8</div>
+      </div>
+      <div class="upg-btns">
+        <button id="btnUpgrade" class="btn upg-go" type="button">Upgrade</button>
+        <button id="btnSell" class="btn sell-go" type="button">Sell</button>
+        <button id="btnUpgClose" class="btn close-go" type="button">✕</button>
+      </div>
+    </div>
+
+    <div id="startOverlay" class="overlay open">
+      <div class="modal">
+        <h1>TOWER GUARD TD</h1>
+        <p>Defend the Nexus Core across 30 tactical waves with Bosses every 5th wave. Tap any glowing pad to build or upgrade turrets.</p>
+        <div class="legend">
+          <div class="leg-item"><b style="color:#22d3ee">1 · Pulse ($50)</b>Fast single-target energy bolts</div>
+          <div class="leg-item"><b style="color:#f97316">2 · Cannon ($85)</b>Heavy AoE splash mortar</div>
+          <div class="leg-item"><b style="color:#60a5fa">3 · Cryo ($75)</b>Slows & chills enemies in area</div>
+          <div class="leg-item"><b style="color:#a855f7">4 · Tesla ($120)</b>High-DPS chain lightning</div>
+        </div>
+        <div class="modal-actions">
+          <button id="btnPlay" class="btn wave-go" type="button">▶ DEPLOY DEFENSES</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="pauseOverlay" class="overlay">
+      <div class="modal">
+        <h2>PAUSED</h2>
+        <p>Tactical command suspended. Resume battle or restart from Wave 1.</p>
+        <div class="modal-actions">
+          <button id="btnResume" class="btn wave-go" type="button">▶ RESUME</button>
+          <button id="btnRestartPause" class="btn" type="button">↻ RESTART MISSION</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="endOverlay" class="overlay">
+      <div class="modal">
+        <h2 id="endTitle">BASE BREACHED</h2>
+        <p id="endStats">Reached Wave 1 · Score 0</p>
+        <div class="modal-actions">
+          <button id="btnRevive" class="btn ad-revive" type="button">🛡️ REVIVE BASE (+10 Lives · Ad)</button>
+          <button id="btnPlayAgain" class="btn wave-go" type="button">↻ PLAY AGAIN</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="dock">
+    <div class="towers">
+      <button id="btnTowerPulse" class="tbtn selected" data-tower="pulse" type="button">
+        <span class="tkey">1</span>
+        <span class="tname"><i class="tdot" style="background:#22d3ee"></i>Pulse</span>
+        <span class="tcost">$50</span>
+      </button>
+      <button id="btnTowerCannon" class="tbtn" data-tower="cannon" type="button">
+        <span class="tkey">2</span>
+        <span class="tname"><i class="tdot" style="background:#f97316"></i>Cannon</span>
+        <span class="tcost">$85</span>
+      </button>
+      <button id="btnTowerCryo" class="tbtn" data-tower="cryo" type="button">
+        <span class="tkey">3</span>
+        <span class="tname"><i class="tdot" style="background:#60a5fa"></i>Cryo</span>
+        <span class="tcost">$75</span>
+      </button>
+      <button id="btnTowerTesla" class="tbtn" data-tower="tesla" type="button">
+        <span class="tkey">4</span>
+        <span class="tname"><i class="tdot" style="background:#a855f7"></i>Tesla</span>
+        <span class="tcost">$120</span>
+      </button>
+    </div>
+    <div class="dock-right">
+      <button id="btnStartWave" class="btn wave-go" type="button">▶ Wave 1</button>
+      <button id="btnMeteor" class="btn ad-meteor" type="button" title="Watch Ad for Meteor Strike">☄️ Meteor</button>
+      <button id="btnGoldDrop" class="btn ad-gold" type="button" title="Watch Ad for +150 Gold">💰 +150g</button>
+    </div>
+  </footer>
+</div>
+<div id="toast" role="status"></div>
+
+<script type="application/x-krosz-game" src="./game.js"></script>
+</body>
+</html>

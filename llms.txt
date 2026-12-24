@@ -97,3 +97,8 @@
 - [Beat Tiles](https://klenzer.online/beat-tiles-game/): Free tap-the-tiles reflex game in your browser.
 - [Echo Memory](https://klenzer.online/echo-memory-game/): Free pattern memory game with lights and sounds.
 - [Dodge Rush](https://klenzer.online/dodge-rush-game/): Free space dodging game, drag to steer.
+
+## Free tools
+
+- [Life Path calculator](https://klenzer.online/life-path-calculator/): Works out a Life Path number from a birth date and shows each step.
+- [Lo Shu grid calculator](https://klenzer.online/lo-shu-grid-calculator/): Places the digits of a birth date on the 3x3 Lo Shu grid and lists missing and repeated numbers.

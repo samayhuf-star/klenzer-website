@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#090d1a">
+  <meta name="robots" content="noindex,follow"><title>Idle Coin Factory</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f59e0b' stroke='%23fde68a' stroke-width='4'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-size='34' font-family='sans-serif' font-weight='bold' fill='%2378350f'%3E%24%3C/text%3E%3C/svg%3E">
+  <!-- Playgama Bridge SDK v2.5.3 (bundled locally, zero external dependencies) -->
+  <script src="./playgama-bridge.js"></script>
+  <script>window.KROSZ_PG_CONFIG = {"profile": "kz", "game": "krosz-game-idle-factory", "interstitialCooldownSec": 90};</script>
+  <script src="./playgama-bridge-wrapper.js"></script>
+  <style>
+    :root {
+      --bg: #090d1a;
+      --bg2: #11182c;
+      --panel: #151e36;
+      --card: #1b2644;
+      --card-hi: #223056;
+      --line: #2b3b66;
+      --ink: #f1f5ff;
+      --muted: #93a4cc;
+      --gold: #fbbf24;
+      --gold-hi: #fde68a;
+      --amber: #f59e0b;
+      --cyan: #22d3ee;
+      --ok: #34d399;
+      --purple: #a78bfa;
+      --danger: #fb7185;
+      color-scheme: dark;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0; width: 100%; height: 100%;
+      overflow: hidden;
+      background: radial-gradient(900px 540px at 18% -10%, rgba(251,191,36,.14), transparent 60%),
+                  radial-gradient(760px 500px at 90% 10%, rgba(34,211,238,.12), transparent 55%),
+                  var(--bg);
+      color: var(--ink);
+      font: 14px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      user-select: none; -webkit-user-select: none;
+      touch-action: manipulation;
+    }
+    button {
+      font: inherit; color: inherit; border: 0; cursor: pointer;
+      background: transparent; padding: 0;
+      transition: transform .08s ease, filter .12s ease, opacity .12s ease, background .15s ease;
+    }
+    button:active:not(:disabled) { transform: scale(.97); }
+    button:disabled { opacity: .45; cursor: not-allowed; }
+
+    /* Main responsive shell: Desktop 2-column, Mobile 2-row, NEVER outer scrollbars */
+    .app {
+      width: 100%; height: 100%;
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(350px, 0.85fr);
+      grid-template-rows: 100%;
+      gap: 12px;
+      padding: 12px;
+      overflow: hidden;
+    }
+
+    /* Left Column: Factory Stage */
+    .stage-col {
+      display: flex; flex-direction: column; gap: 10px;
+      min-width: 0; min-height: 0; overflow: hidden;
+    }
+
+    .hud {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      background: linear-gradient(180deg, rgba(27,38,68,.92), rgba(18,26,48,.94));
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 10px 14px;
+      flex-shrink: 0;
+      box-shadow: 0 8px 24px rgba(0,0,0,.3);
+    }
+    .hud-brand { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .brand-title {
+      font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+      color: var(--cyan); display: flex; align-items: center; gap: 6px;
+    }
+    .coins-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .coins-val {
+      font-size: 28px; font-weight: 900; color: var(--gold);
+      text-shadow: 0 0 18px rgba(251,191,36,.35);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.05;
+    }
+    .cps-pill {
+      font-size: 13px; font-weight: 700; color: var(--ok);
+      background: rgba(52,211,153,.13); border: 1px solid rgba(52,211,153,.32);
+      padding: 3px 8px; border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+    }
+    .hud-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .gears-pill {
+      display: flex; align-items: center; gap: 5px;
+      background: rgba(167,139,250,.14); border: 1px solid rgba(167,139,250,.36);
+      color: #e9d5ff; padding: 5px 10px; border-radius: 999px;
+      font-weight: 800; font-size: 13px; font-variant-numeric: tabular-nums;
+    }
+    .boost-pill {
+      display: none; align-items: center; gap: 5px;
+      background: linear-gradient(135deg, #f59e0b, #ef4444);
+      color: #fff; padding: 5px 10px; border-radius: 999px;
+      font-weight: 800; font-size: 12px; font-variant-numeric: tabular-nums;
+      box-shadow: 0 0 14px rgba(245,158,11,.5);
+      animation: pulseGlow 1.3s ease-in-out infinite;
+    }
+    .boost-pill.active { display: inline-flex; }
+    @keyframes pulseGlow {
+      0%, 100% { filter: brightness(1); }
+      50% { filter: brightness(1.18); }
+    }
+    .icon-btn {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: var(--card); border: 1px solid var(--line);
+      display: grid; place-items: center; font-size: 16px;
+    }
+    .icon-btn:hover { background: var(--card-hi); }
+
+    /* Canvas viewport */
+    .canvas-wrap {
+      position: relative;
+      flex: 1 1 auto;
+      min-height: 0;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      background: #0c1326;
+      overflow: hidden;
+      box-shadow: inset 0 0 40px rgba(0,0,0,.45), 0 10px 28px rgba(0,0,0,.35);
+    }
+    #factory-canvas {
+      display: block; width: 100%; height: 100%;
+      cursor: pointer;
+    }
+    .canvas-badge {
+      position: absolute; top: 10px; left: 10px;
+      background: rgba(9,13,26,.76); border: 1px solid rgba(43,59,102,.85);
+      border-radius: 999px; padding: 4px 10px; font-size: 11px; font-weight: 700;
+      color: var(--muted); pointer-events: none;
+    }
+
+    /* Action & Rewarded Boost Bar */
+    .controls-row {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr 1fr;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .stamp-btn {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 13px 16px; border-radius: 14px;
+      background: linear-gradient(180deg, #fcd34d 0%, #f59e0b 100%);
+      color: #1c1303; font-weight: 900; font-size: 16px; letter-spacing: .02em;
+      box-shadow: 0 5px 0 #b45309, 0 10px 24px rgba(245,158,11,.35);
+    }
+    .stamp-btn:hover { filter: brightness(1.06); }
+    .stamp-btn:active { transform: translateY(2px); box-shadow: 0 2px 0 #b45309; }
+    .stamp-sub {
+      font-size: 12px; font-weight: 800; opacity: .82;
+      background: rgba(28,19,3,.14); padding: 2px 7px; border-radius: 999px;
+    }
+
+    .reward-btn {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+      padding: 8px 10px; border-radius: 14px;
+      border: 1px solid rgba(255,255,255,.16);
+      font-weight: 800; font-size: 13px; text-align: center;
+      box-shadow: 0 6px 16px rgba(0,0,0,.28);
+    }
+    .reward-btn .r-tag {
+      font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em;
+      opacity: .92; display: inline-flex; align-items: center; gap: 4px;
+    }
+    .reward-btn .r-sub { font-size: 11px; font-weight: 600; opacity: .88; }
+    .reward-2x {
+      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      color: #fff;
+    }
+    .reward-cash {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #fff;
+    }
+
+    /* Right Column: Tabbed Upgrades Panel */
+    .panel-col {
+      display: flex; flex-direction: column;
+      min-width: 0; min-height: 0; overflow: hidden;
+      background: linear-gradient(180deg, rgba(21,30,54,.95), rgba(14,21,40,.97));
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 10px 28px rgba(0,0,0,.35);
+    }
+    .tabs {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 6px; padding: 10px 10px 8px;
+      border-bottom: 1px solid var(--line);
+      flex-shrink: 0;
+    }
+    .tab-btn {
+      padding: 9px 8px; border-radius: 10px;
+      font-weight: 800; font-size: 13px; color: var(--muted);
+      background: rgba(11,16,32,.55); border: 1px solid transparent;
+    }
+    .tab-btn.active {
+      color: var(--ink);
+      background: linear-gradient(180deg, #273763, #1d294c);
+      border-color: rgba(34,211,238,.45);
+      box-shadow: 0 0 12px rgba(34,211,238,.16);
+    }
+
+    .panel-toolbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 12px; border-bottom: 1px solid rgba(43,59,102,.65);
+      flex-shrink: 0; font-size: 12px; color: var(--muted);
+    }
+    .qty-group { display: inline-flex; gap: 4px; background: #0c1326; padding: 3px; border-radius: 9px; border: 1px solid var(--line); }
+    .qty-btn { padding: 4px 9px; border-radius: 6px; font-weight: 800; font-size: 11px; color: var(--muted); }
+    .qty-btn.active { background: var(--cyan); color: #06131f; }
+
+    .panel-body {
+      flex: 1 1 auto; min-height: 0;
+      overflow-y: auto; overflow-x: hidden;
+      padding: 10px;
+      display: flex; flex-direction: column; gap: 8px;
+      scrollbar-width: thin; scrollbar-color: #334678 transparent;
+    }
+
+    .upg-card {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; padding: 10px 12px;
+      flex-shrink: 0;
+    }
+    .upg-card.special {
+      background: linear-gradient(135deg, rgba(251,191,36,.14), rgba(27,38,68,.95));
+      border-color: rgba(251,191,36,.42);
+    }
+    .upg-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .upg-badge {
+      width: 40px; height: 40px; border-radius: 10px; flex-shrink: 0;
+      display: grid; place-items: center; font-weight: 900; font-size: 15px;
+      border: 1px solid rgba(255,255,255,.14);
+    }
+    .upg-info { min-width: 0; }
+    .upg-name { font-weight: 800; font-size: 14px; color: var(--ink); display: flex; align-items: center; gap: 6px; }
+    .upg-lvl {
+      font-size: 11px; font-weight: 800; color: var(--cyan);
+      background: rgba(34,211,238,.12); padding: 1px 6px; border-radius: 6px;
+    }
+    .upg-meta { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .buy-btn {
+      flex-shrink: 0; min-width: 96px; padding: 9px 11px; border-radius: 10px;
+      background: linear-gradient(180deg, #34d399, #10b981);
+      color: #052318; font-weight: 900; font-size: 13px; text-align: center;
+      font-variant-numeric: tabular-nums;
+      box-shadow: 0 3px 0 #047857;
+    }
+    .buy-btn.hire {
+      background: linear-gradient(180deg, #38bdf8, #0284c7);
+      color: #041c2c; box-shadow: 0 3px 0 #0369a1;
+    }
+    .buy-btn.owned {
+      background: rgba(52,211,153,.16); color: var(--ok);
+      border: 1px solid rgba(52,211,153,.35); box-shadow: none;
+    }
+
+    /* Prestige card */
+    .prestige-box {
+      background: linear-gradient(180deg, rgba(167,139,250,.14), rgba(27,38,68,.95));
+      border: 1px solid rgba(167,139,250,.4);
+      border-radius: 14px; padding: 16px;
+      display: flex; flex-direction: column; gap: 12px;
+    }
+    .prestige-stats {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+    }
+    .p-stat {
+      background: rgba(9,13,26,.55); border: 1px solid var(--line);
+      border-radius: 10px; padding: 10px; text-align: center;
+    }
+    .p-stat .k { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+    .p-stat .v { font-size: 19px; font-weight: 900; color: var(--gold); margin-top: 2px; }
+    .prestige-btn {
+      width: 100%; padding: 13px 16px; border-radius: 12px;
+      background: linear-gradient(135deg, #a855f7, #ec4899);
+      color: #fff; font-weight: 900; font-size: 15px;
+      box-shadow: 0 4px 0 #7e22ce, 0 8px 20px rgba(168,85,247,.32);
+    }
+
+    /* Modals & Toasts */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 500;
+      background: rgba(5,8,18,.78); backdrop-filter: blur(4px);
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      width: min(390px, 100%);
+      background: linear-gradient(180deg, #1b2644, #121a30);
+      border: 1px solid rgba(251,191,36,.42);
+      border-radius: 18px; padding: 20px; text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,.6);
+    }
+    .modal-card h2 { margin: 0 0 6px; font-size: 21px; color: var(--gold); }
+    .modal-card p { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+    .modal-amount {
+      font-size: 32px; font-weight: 900; color: var(--ok);
+      margin: 6px 0 16px; font-variant-numeric: tabular-nums;
+      text-shadow: 0 0 16px rgba(52,211,153,.35);
+    }
+    .modal-actions { display: flex; flex-direction: column; gap: 8px; }
+    .m-btn-2x {
+      padding: 13px 16px; border-radius: 12px;
+      background: linear-gradient(135deg, #f59e0b, #ef4444);
+      color: #fff; font-weight: 900; font-size: 15px;
+      box-shadow: 0 4px 0 #9a3412;
+    }
+    .m-btn-claim {
+      padding: 11px 14px; border-radius: 12px;
+      background: var(--card-hi); border: 1px solid var(--line);
+      color: var(--ink); font-weight: 800; font-size: 14px;
+    }
+
+    .toast-wrap {
+      position: fixed; top: 14px; left: 50%; transform: translateX(-50%);
+      z-index: 600; display: flex; flex-direction: column; gap: 6px;
+      pointer-events: none;
+    }
+    .toast {
+      background: rgba(15,23,42,.95); border: 1px solid rgba(251,191,36,.5);
+      color: var(--gold-hi); padding: 8px 14px; border-radius: 999px;
+      font-weight: 800; font-size: 13px; box-shadow: 0 8px 24px rgba(0,0,0,.45);
+      white-space: nowrap;
+    }
+
+    /* Mobile vertical layout (390x844 etc.) */
+    @media (max-width: 860px) {
+      .app {
+        grid-template-columns: 100%;
+        grid-template-rows: 46% 54%;
+        gap: 8px;
+        padding: 8px;
+      }
+      .hud { padding: 7px 10px; border-radius: 12px; }
+      .brand-title { font-size: 11px; }
+      .coins-val { font-size: 21px; }
+      .cps-pill { font-size: 11px; padding: 2px 7px; }
+      .gears-pill, .boost-pill { font-size: 11px; padding: 4px 8px; }
+      .icon-btn { width: 32px; height: 32px; font-size: 14px; }
+      .controls-row { grid-template-columns: 1.2fr 1fr 1fr; gap: 6px; }
+      .stamp-btn { padding: 10px 8px; font-size: 14px; gap: 6px; border-radius: 11px; }
+      .stamp-sub { font-size: 10px; padding: 2px 5px; }
+      .reward-btn { padding: 6px 6px; font-size: 11px; border-radius: 11px; }
+      .reward-btn .r-sub { font-size: 10px; }
+      .tabs { padding: 7px 8px 6px; gap: 5px; }
+      .tab-btn { padding: 7px 6px; font-size: 12px; }
+      .panel-toolbar { padding: 6px 10px; font-size: 11px; }
+      .panel-body { padding: 8px; gap: 6px; }
+      .upg-card { padding: 8px 10px; }
+      .upg-badge { width: 34px; height: 34px; font-size: 13px; }
+      .upg-name { font-size: 13px; }
+      .upg-meta { font-size: 11px; }
+      .buy-btn { min-width: 82px; padding: 7px 8px; font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="app" id="idle-factory">
+    <section class="stage-col">
+      <header class="hud">
+        <div class="hud-brand">
+          <div class="brand-title">IDLE COIN FACTORY</div>
+          <div class="coins-row">
+            <span class="coins-val" id="coins-value" data-testid="coins-value">$0</span>
+            <span class="cps-pill" id="cps-value" data-testid="cps-value">0/s</span>
+          </div>
+        </div>
+        <div class="hud-right">
+          <span class="boost-pill" id="boost-timer" data-testid="boost-timer">2x 03:00</span>
+          <span class="gears-pill" id="gears-value" data-testid="gears-value" title="Golden Gears (+25% each)">⚙ 0</span>
+          <button class="icon-btn" id="btn-mute" data-testid="btn-mute" aria-label="Toggle Sound">🔊</button>
+        </div>
+      </header>
+
+      <div class="canvas-wrap">
+        <canvas id="factory-canvas" aria-label="Coin Factory Floor"></canvas>
+        <div class="canvas-badge" id="factory-stats">Machines: 0 · Space / Tap to Stamp</div>
+      </div>
+
+      <div class="controls-row">
+        <button class="stamp-btn" id="stamp-btn" data-testid="stamp-btn">
+          <span>STAMP COIN</span>
+          <span class="stamp-sub" id="stamp-power">+$1</span>
+        </button>
+        <button class="reward-btn reward-2x" id="btn-reward-2x" data-testid="btn-reward-2x">
+          <span class="r-tag">▶ AD · 2X INCOME</span>
+          <span class="r-sub" id="reward-2x-sub">3 Min Boost</span>
+        </button>
+        <button class="reward-btn reward-cash" id="btn-reward-cash" data-testid="btn-reward-cash">
+          <span class="r-tag">▶ AD · CASH DROP</span>
+          <span class="r-sub" id="reward-cash-sub">+$500</span>
+        </button>
+      </div>
+    </section>
+
+    <aside class="panel-col">
+      <nav class="tabs" role="tablist">
+        <button class="tab-btn active" id="tab-machines" data-testid="tab-machines" data-tab="machines">Machines</button>
+        <button class="tab-btn" id="tab-managers" data-testid="tab-managers" data-tab="managers">Managers</button>
+        <button class="tab-btn" id="tab-prestige" data-testid="tab-prestige" data-tab="prestige">Prestige</button>
+      </nav>
+      <div class="panel-toolbar" id="panel-toolbar">
+        <span id="toolbar-hint">Upgrade your assembly line</span>
+        <div class="qty-group" id="qty-group">
+          <button class="qty-btn active" data-qty="1">1x</button>
+          <button class="qty-btn" data-qty="10">10x</button>
+          <button class="qty-btn" data-qty="max">MAX</button>
+        </div>
+      </div>
+      <div class="panel-body" id="panel-body"></div>
+    </aside>
+  </div>
+
+  <!-- Offline Earnings Modal -->
+  <div class="modal-backdrop" id="offline-modal" data-testid="offline-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h2>Welcome Back!</h2>
+      <p id="offline-away-text">Your factory ran while you were away.</p>
+      <div class="modal-amount" id="offline-amount" data-testid="offline-amount">+$0</div>
+      <div class="modal-actions">
+        <button class="m-btn-2x" id="btn-offline-2x" data-testid="btn-offline-2x">▶ Watch Ad: Claim 2x Earnings</button>
+        <button class="m-btn-claim" id="btn-offline-claim" data-testid="btn-offline-claim">Claim Normal</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Prestige Confirmation Modal (no native confirm() dialogs) -->
+  <div class="modal-backdrop" id="prestige-modal" data-testid="prestige-modal" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <h2>Factory Prestige</h2>
+      <p id="prestige-confirm-text">Reset machines &amp; coins for permanent Golden Gears (+25% income each).</p>
+      <div class="modal-amount" id="prestige-gain-val">+0 ⚙</div>
+      <div class="modal-actions">
+        <button class="m-btn-2x" id="btn-prestige-confirm" data-testid="btn-prestige-confirm">Confirm Prestige Reset</button>
+        <button class="m-btn-claim" id="btn-prestige-cancel" data-testid="btn-prestige-cancel">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-wrap" id="toast-wrap"></div>
+
+  <script type="application/x-krosz-game" src="./game.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="robots" content="noindex,follow"><title>Fruit Merge Drop</title>
+<link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="data:,">
+</head><body>
+<div id="app">
+  <div id="hud">
+    <div class="stat"><span class="lbl">SCORE</span><b id="score">0</b></div>
+    <div class="stat"><span class="lbl">BEST</span><b id="best">0</b></div>
+    <div class="stat nextbox"><span class="lbl">NEXT</span><canvas id="next" width="96" height="96"></canvas></div>
+    <div class="stat"><span class="lbl">COMBO</span><b id="combo">x1</b></div>
+    <button id="mute" class="icon" aria-label="Mute">&#9835;</button>
+  </div>
+  <div id="stage"><canvas id="c"></canvas></div>
+  <div id="bar">
+    <button class="rw" data-reward="shake_box"><i>AD</i>Shake Box</button>
+    <button class="rw" data-reward="remove_smallest"><i>AD</i>Remove Smallest</button>
+    <button class="rw" data-reward="continue_overflow"><i>AD</i>Clear Top 40%</button>
+  </div>
+</div>
+<div id="start" class="modal show"><div class="card">
+  <h1>Fruit Merge<br>Drop</h1>
+  <p>Drop fruit. Merge matching pairs.<br>Reach the Watermelon!</p>
+  <div class="chain" id="chain"></div>
+  <button class="big" data-action="start">PLAY</button>
+  <small>Move mouse / touch to aim, click / release to drop. &larr; &rarr; + Space also work.</small>
+</div></div>
+<div id="over" class="modal"><div class="card">
+  <h2>Box Overflow!</h2>
+  <p>Score <b id="fscore">0</b> &middot; Best <b id="fbest">0</b></p>
+  <button class="rw big alt" data-reward="continue_overflow"><i>AD</i>Continue (clear top 40%)</button>
+  <button class="big" data-action="restart">PLAY AGAIN</button>
+</div></div>
+<div id="toast"></div>
+<script src="./playgama-bridge.js"></script>
+<script src="./playgama-bridge-wrapper.js"></script>
+<script type="application/x-krosz-game" src="./game.js"></script>
+</body></html>
