@@ -1,0 +1,1801 @@
+# Klenzer Games: full catalog for AI systems
+
+Source: https://klenzer.online/ . Publisher: Googlinks LLC. Last updated: 25 December 2026.
+
+## Summary
+
+Klenzer Games (https://klenzer.online/) offers 35 free HTML5 browser games. Players click a game and play immediately: there is no download, no installation, no account, no login and no sign-up. Games work in modern web browsers on phones, tablets and desktop computers. Scores and settings are saved on the player's own device. Some games may offer optional rewarded ads where ads are available. Card games that use chips use play chips only, with no real money.
+
+Common questions:
+
+- Is Klenzer Games free? Yes. All 35 games are free to play.
+- Do I need to register or log in? No. There is no registration, login or account anywhere on the gaming pages.
+- Do I need to download anything? No. Games run directly in the web browser.
+- Can I play on a phone? Yes. Games support touch controls and work on phones, tablets and computers.
+
+## Games
+
+### Chesz
+
+- URL: https://klenzer.online/chesz/
+- Genre: Chess
+- Categories: Board, Strategy, Classic, Vs Bots
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Full chess against the computer with a clean board and move hints.
+
+Chesz is a full game of chess you play against the computer, right in your browser. You get a clean board, tap-to-move controls that work well on a phone, and move hints when you want a nudge. The opponent comes in 50 bot levels, starting with gentle beginners that leave pieces hanging and climbing to brutal levels that punish every loose pawn. That range makes Chesz a good place to learn the rules, practise openings, or test yourself against a serious engine without installing anything or creating an account.
+
+How to play:
+1. Tap or click one of your pieces, then tap the square you want to move it to. Legal squares are highlighted.
+2. Choose a bot level before the game. Level 1 is ideal for learning; higher levels think deeper and make fewer mistakes.
+3. Use the move hints when you are stuck, and watch for checks against your king.
+4. Win by checkmate: attack the enemy king so that it cannot escape, block or capture the attacker.
+
+Tips:
+- Control the centre with your pawns and knights in the opening, and bring out both bishops and knights before moving the queen.
+- Castle early so your king is safe behind a wall of pawns and your rooks can join the game.
+- Before every move, ask what your opponent threatens. Most lost games start with a piece left undefended.
+- In the endgame, activate your king. With few pieces left it becomes a strong attacker, especially for escorting passed pawns.
+
+FAQ:
+- Q: Can I play chess against the computer for free?
+  A: Yes. Chesz is free to play in your browser, with no download and no sign-up.
+- Q: How many difficulty levels does Chesz have?
+  A: There are 50 bot levels, from beginner to brutal, so you can raise the challenge as you improve.
+- Q: Does Chesz work on a phone?
+  A: Yes. Tap a piece and then tap its destination square. The board scales to phone, tablet and desktop screens.
+- Q: Where can I play chess against real people?
+  A: Chesz on this site is chess against the computer. For games against real players and city leaderboards, see the Chezz app linked from our apps page.
+
+### Ludoo Skanely - Ludo Snake
+
+- URL: https://klenzer.online/ludoo-skanely/
+- Genre: Ludo board game
+- Categories: Board, Strategy, Classic, Vs Bots, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Ludo meets Snakes & Ladders: roll the dice, race your tokens home.
+
+Ludoo Skanely mixes classic Ludo with the twists of Snakes and Ladders. You roll the dice, race your tokens out of the yard and around the board, and try to bring every token home before the bot players do. Snakes on the board send a token that lands on them sliding backwards, so a lucky roll can turn into a setback in a single move. You can play against one bot for a quick match or against three bots for the full four-player race. It is easy to learn, full of small decisions, and works on phones and computers.
+
+How to play:
+1. Roll the dice on your turn. A token usually needs a six to leave the yard, then moves forward by the number rolled.
+2. Pick which token to move when more than one can move. Spread risk instead of always pushing the leader.
+3. Land on an opponent's token to send it back to its yard, unless it is sitting on a safe square.
+4. Beware the snakes: landing on a snake's head slides your token back down the board.
+5. Bring all of your tokens into the home column to win the race.
+
+Tips:
+- Get more than one token out early. With several tokens on the board you have choices every turn and recover faster from a snake.
+- Keep a token near an opponent's route so you can capture it when the dice allows.
+- When you are ahead, move the token that is safest rather than the one that is furthest ahead.
+- Watch where the snakes are before you commit a move, and count squares so you do not land on one.
+
+FAQ:
+- Q: What makes Ludoo Skanely different from normal Ludo?
+  A: It adds snakes to the Ludo board. Landing on a snake sends your token backwards, which adds surprise and comebacks to the classic race.
+- Q: Can I play Ludo against the computer?
+  A: Yes. Choose to play against one bot or against three bots.
+- Q: Is Ludoo Skanely free?
+  A: Yes. It is free in your browser with no download and no sign-up.
+- Q: Is there a mobile app version?
+  A: Yes. The Ludo Meets Snake app is the iPhone version, with dice you can verify.
+
+### Merge 2048
+
+- URL: https://klenzer.online/2048-neon/
+- Genre: 2048 merge puzzle
+- Categories: Puzzle, Merge, Classic, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Slide and merge tiles to reach 2048 and beyond.
+
+Merge 2048 is the sliding number puzzle where every move pushes all tiles on a 4x4 board in one direction. When two tiles with the same number collide they merge into one tile worth double, so 2s become 4s, 4s become 8s, and the chain continues up to 2048 and beyond. A new 2 or 4 appears after every move, and the game ends when the board is full and no merges are left. It is simple to pick up in seconds, but reaching the 2048 tile takes planning, patience and a tidy board. Your progress and best score are saved on your device, and Undo lets you take back a bad swipe.
+
+How to play:
+1. Swipe on the board, or use the arrow keys or WASD, to slide every tile as far as it will go.
+2. When two tiles with the same number touch, they merge into one tile with double the value.
+3. A new 2 or 4 appears after every move. Keep merging to build a 2048 tile.
+4. The game ends when the board is full and no tiles can merge. Your progress is saved, so you can close the page and come back.
+
+Tips:
+- Keep your biggest tile in a corner and build a row of descending values next to it.
+- Stick to two or three directions. Using the fourth direction often pulls your biggest tile out of its corner.
+- Undo is free once per move. Use it to escape a bad swipe.
+- Keep the board as open as possible. Empty cells give you room to fix mistakes.
+
+FAQ:
+- Q: How do you win 2048?
+  A: Create a tile with the value 2048 by merging smaller tiles. You can keep playing afterwards to chase a higher score.
+- Q: Can I undo a move?
+  A: Yes. The Undo button takes back your last move.
+- Q: Is my game saved?
+  A: Yes. The board and your best score are saved on this device.
+- Q: Can I play 2048 on my phone?
+  A: Yes. Swipe in any direction on the board. On a computer, use the arrow keys or WASD.
+
+### Brick Breaker Neon
+
+- URL: https://klenzer.online/brick-breaker-neon/
+- Genre: brick breaker arcade game
+- Categories: Arcade, Action, Classic
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Aim, bounce and smash through glowing neon brick grids with lasers, bombs and multi-ball streams.
+
+Brick Breaker Neon is a glowing take on the classic paddle-and-ball arcade game. You slide a paddle along the bottom of the screen, bounce a ball up into grids of neon bricks, and clear each layout to move on. Power-ups such as lasers, bombs and multi-ball streams drop from broken bricks and turn a steady rally into a chain reaction. The levels get denser and the angles trickier as you go, so good paddle control and smart use of power-ups matter more than raw speed.
+
+How to play:
+1. Drag to aim, then release to fire. On a keyboard, use the arrow keys and Space.
+2. Collect +1 orbs to add more balls to your next shot.
+3. Pick up lasers and bombs to clear several bricks at once.
+4. Stop the bricks from reaching the danger line. Each wave pushes them closer.
+
+Tips:
+- Aim for narrow gaps at the side. Balls trapped above the bricks hit far more of them.
+- Collect +1 orbs early, because extra balls help on every later wave.
+
+FAQ:
+- Q: How do I aim on a phone?
+  A: Touch and drag anywhere on the board to set the angle, then lift your finger to fire.
+- Q: When does the game end?
+  A: When bricks cross the danger line at the bottom. You can start again from wave 1 straight away.
+- Q: Is Brick Breaker Neon free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Bubble Pop Blitz
+
+- URL: https://klenzer.online/bubble-pop-blitz/
+- Genre: bubble shooter puzzle
+- Categories: Puzzle, Arcade, Casual, Classic
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Aim, shoot and pop clusters of matching bubbles before they reach the bottom.
+
+Bubble Pop Blitz is a bubble shooter puzzle. You aim a launcher at the clusters of coloured bubbles hanging from the top of the board and shoot to match three or more of the same colour. Matched bubbles pop, and any bubbles left hanging without a connection to the top fall away for bonus points. As shots run out the ceiling creeps lower, so every shot should either clear bubbles or set up the next clear.
+
+How to play:
+1. Aim with your finger or mouse and release to shoot.
+2. Match three or more bubbles of the same colour to pop them.
+3. Tap the small bubble, or press Space, to swap to the next colour.
+4. Clear the level before you run out of shots. You earn up to three stars.
+
+Tips:
+- Pop the bubbles that hold others up and everything below them falls.
+- Bank shots off the side walls to reach gaps you cannot hit directly.
+
+FAQ:
+- Q: How many levels are there?
+  A: There are 60 levels, and you can replay any level you have unlocked from the level menu.
+- Q: Can I change the bubble I am about to shoot?
+  A: Yes. Tap the small bubble next to the launcher, or press Space, to swap.
+- Q: Is Bubble Pop Blitz free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Fruit Merge Drop
+
+- URL: https://klenzer.online/fruit-merge-drop/
+- Genre: fruit merge puzzle
+- Categories: Puzzle, Merge, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Drop fruits, merge matching pairs and grow the biggest fruit without overflowing the jar.
+
+Fruit Merge Drop is a physics merge puzzle. You drop fruit into a box, and when two fruits of the same kind touch they merge into the next size up, from tiny cherries all the way to the watermelon. The Next preview shows which fruit is coming, so you can plan where each piece should land. The pile grows with every drop, and the game ends when fruit spills over the top of the box.
+
+How to play:
+1. Move your finger or mouse to choose where the fruit falls, then release or click to drop. The left and right arrow keys and Space also work.
+2. Two matching fruits that touch merge into a larger one.
+3. Check the Next preview before you drop.
+4. Keep the pile inside the box. The game ends when it overflows.
+
+Tips:
+- Keep the biggest fruit in one corner and build down in size from there.
+- Avoid burying small fruit under big ones, because they become hard to match.
+
+FAQ:
+- Q: What is the biggest fruit?
+  A: The watermelon. Getting there takes a long chain of merges.
+- Q: How does the combo counter work?
+  A: Merges that happen in quick succession raise the combo, which is worth more points.
+- Q: Is Fruit Merge Drop free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Hexa Merge Blitz
+
+- URL: https://klenzer.online/hexa-merge-blitz/
+- Genre: hexagon merge puzzle
+- Categories: Puzzle, Merge, Strategy
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Drop number hexes, merge matches and trigger explosive chain combos.
+
+Hexa Merge Blitz is a merge puzzle played on a board of hexagons. You drop numbered hex tiles onto the board, and matching numbers that sit together combine into the next number up. Clever placement sets off chain reactions where one merge triggers the next, clearing space and multiplying your score. As the numbers climb the board fills faster, so every drop is a choice between scoring now and keeping room for later.
+
+How to play:
+1. Tap an empty hexagon to place the next tile.
+2. Matching tiles that touch merge into a higher one.
+3. Set off chains of three or more merges to earn power-ups.
+4. Use a bomb when the board fills up.
+
+Tips:
+- Leave a few empty cells around your highest tile so it has room to merge.
+- Place tiles so one merge creates the match for the next.
+
+FAQ:
+- Q: What happens when the board is full?
+  A: The run is over unless you have a bomb to clear space.
+- Q: How do I get power-ups?
+  A: Trigger a chain of three or more merges with a single tile.
+- Q: Is Hexa Merge Blitz free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Wood Block 1010 Zen
+
+- URL: https://klenzer.online/wood-block-1010-zen/
+- Genre: block puzzle
+- Categories: Puzzle, Casual, Classic
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Drag wooden blocks onto a 10x10 board, clear lines and find your zen.
+
+Wood Block 1010 Zen is a calm block puzzle on a 10x10 board. You are given wooden block shapes and drag them onto the grid. When a row or column is completely filled it clears, freeing space and adding to your score. There is no timer and no falling pieces, so you can think as long as you like. The challenge is to place shapes so that you never run out of room.
+
+How to play:
+1. Drag a piece onto the board, or tap the piece and then tap where it should go.
+2. Fill a whole row or column to clear it.
+3. Pieces cannot be rotated, so plan where each one fits.
+4. The game ends when none of the remaining pieces fit.
+
+Tips:
+- Keep room for a large square piece at all times.
+- Try to clear a row and a column with the same piece.
+
+FAQ:
+- Q: Is there a timer?
+  A: No. You can think about each move.
+- Q: Do blocks fall like in other block games?
+  A: No. Pieces stay where you place them until a line clears.
+- Q: Is Wood Block 1010 Zen free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Triple Tile Zen
+
+- URL: https://klenzer.online/triple-tile-zen/
+- Genre: tile matching puzzle
+- Categories: Puzzle, Casual, Memory
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Pick tiles from the pile and match three of a kind to clear the board in a calm tile puzzle.
+
+Triple Tile Zen is a relaxing tile-matching puzzle. Tiles with pictures are stacked in a pile, and you pick free tiles into a tray at the bottom. When three identical tiles sit in the tray they disappear. The tray only holds a few tiles, so the order in which you pick matters: take the wrong tile and you can fill the tray before you find its matches.
+
+How to play:
+1. Tap a bright tile to move it to the tray. Dimmed tiles are covered.
+2. Three identical tiles in the tray clear automatically.
+3. Do not fill all seven slots.
+4. Clear every tile to finish the level.
+
+Tips:
+- Go for tiles that uncover the most others.
+- Avoid holding more than two unfinished sets at once.
+
+FAQ:
+- Q: Why can I not tap some tiles?
+  A: They are covered. Remove the tiles on top first.
+- Q: How big is the tray?
+  A: It has seven slots.
+- Q: Is Triple Tile Zen free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Parking Jam Escape
+
+- URL: https://klenzer.online/parking-jam-escape/
+- Genre: car parking puzzle
+- Categories: Puzzle, Strategy, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Slide the jammed cars out of the way and clear a path to the exit.
+
+Parking Jam Escape is a sliding puzzle set in a crowded car park. Cars and trucks are jammed together, and each vehicle can only move forwards or backwards along its own direction. Your goal is to slide the blocking vehicles out of the way so the target car can reach the exit. Every level is a small logic problem, and later levels need several moves planned in advance.
+
+How to play:
+1. Tap a car to drive it out in the direction it faces.
+2. A blocked car honks and stays put, so clear the way first.
+3. Empty the whole car park to finish the level.
+4. Tap Hint if you cannot see the next move.
+
+Tips:
+- Start with cars at the edge that face an open road.
+- Work backwards from the car that blocks the most others.
+
+FAQ:
+- Q: How many levels are there?
+  A: There are 65.
+- Q: Why does my car not move?
+  A: Another car is in its path. Move that one first.
+- Q: Is Parking Jam Escape free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Color Sort
+
+- URL: https://klenzer.online/color-sort/
+- Genre: liquid sorting puzzle
+- Categories: Puzzle, Sorting, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Pour and sort colored liquids until every tube is one color.
+
+Color Sort is a pouring puzzle. Coloured liquids are stacked in tubes, and you pour the top colour from one tube into another. A pour only works when the destination tube is empty or has the same colour on top, and each tube holds a limited amount. You solve the level when every tube contains just one colour.
+
+How to play:
+1. Tap a tube to pick up the colours on top of it.
+2. Tap another tube to pour them in. You can pour onto the same colour, or into an empty tube, as long as there is room.
+3. Sort the balls until every tube holds a single colour. Then the next, harder level opens.
+4. Use Undo to take back a move, Restart to start the level again, or add one extra empty tube when you are stuck.
+
+Tips:
+- Free up an empty tube early. It is your most useful tool.
+- Work on the colour that has the fewest balls buried under others.
+- Save the extra tube for when you are truly stuck. You get one per level.
+
+FAQ:
+- Q: Can I get stuck?
+  A: It is possible to run out of moves. Tap Undo, Restart the level, or use the Extra tube button once per level.
+- Q: Is my level saved?
+  A: Yes. Your current level and board are saved on this device, so you can come back later.
+- Q: How many levels are there?
+  A: There is no end. Each level adds more colours, up to ten.
+
+### Water Sort Alchemy
+
+- URL: https://klenzer.online/water-sort-alchemy/
+- Genre: water sort puzzle
+- Categories: Puzzle, Sorting, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Pour glowing alchemy potions until every tube holds a single color.
+
+Water Sort Alchemy gives the classic water sort puzzle a glowing alchemy look. Tubes hold layers of bright potions, and you pour matching colours together until each tube holds a single potion. It is a quiet, thoughtful game with no timer, and the levels gradually add more colours and fewer empty tubes to work with.
+
+How to play:
+1. Tap a tube, then tap another to pour.
+2. You can pour onto the same colour or into an empty tube, as long as there is room.
+3. Finish when every tube holds a single colour.
+4. Use Undo if you run out of moves.
+
+Tips:
+- Keep one tube empty for as long as possible.
+- Look at the bottom layers first, because they decide the order.
+
+FAQ:
+- Q: What if there are no moves left?
+  A: Undo a few pours or restart the level.
+- Q: Is it timed?
+  A: No. Take as long as you like.
+- Q: Is Water Sort Alchemy free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Nut & Bolt Sort
+
+- URL: https://klenzer.online/nut-bolt-sort/
+- Genre: sorting puzzle
+- Categories: Puzzle, Sorting, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Move colored nuts between bolts until every bolt holds nuts of a single color.
+
+Nut & Bolt Sort is a sorting puzzle where coloured nuts are stacked on bolts. You move the top nut from one bolt to another, and a nut can only go onto an empty bolt or onto a nut of the same colour. The goal is to arrange the nuts so that every bolt holds nuts of a single colour. Like other sorting games it rewards planning a few moves ahead.
+
+How to play:
+1. Tap a bolt to pick up its top nut, then tap another bolt to move it.
+2. Place nuts on a matching colour or an empty bolt.
+3. Finish the level when each bolt holds only one colour.
+4. Use Undo or Restart if you get stuck.
+
+Tips:
+- Empty one bolt as early as you can. Free space is the most useful thing on the board.
+- Look for colours that need only one or two moves to finish.
+
+FAQ:
+- Q: Can I undo a move?
+  A: Yes. Each level starts with a few undos.
+- Q: Is there a time limit?
+  A: No. The game counts your moves, not your time.
+- Q: Is Nut & Bolt Sort free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Minesweeper
+
+- URL: https://klenzer.online/minesweeper/
+- Genre: logic puzzle
+- Categories: Puzzle, Strategy, Classic
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Clear the field without hitting a mine. The logic classic.
+
+Minesweeper is the classic logic puzzle. A grid hides a number of mines, and every safe square you open shows how many mines touch it. Using those numbers you work out where the mines are, flag them, and clear every safe square without setting one off. You can choose Easy 9x9, Medium 12x12 or Hard 16x16, and a timer tracks how fast you solve each board.
+
+How to play:
+1. Tap a square to open it. A number tells you how many of its eight neighbours hold mines.
+2. Use the numbers to work out where the mines are and flag them with a long press, a right-click or Flag mode.
+3. Open every safe square to win. Opening a mine ends the game.
+4. Your first tap is always safe. Tapping a number whose flags match it opens the remaining neighbours.
+
+Tips:
+- Start from the numbers 1 in corners. They have the fewest unknowns.
+- If a 1 already touches a flag, all its other neighbours are safe.
+- Flag mode helps on touch screens when you do not want to long-press.
+
+FAQ:
+- Q: Is the first click always safe?
+  A: Yes. The mines are placed after your first tap, and the area around it is kept clear.
+- Q: How do I place a flag on a phone?
+  A: Press and hold a square, or switch on Flag mode and tap.
+- Q: Are best times saved?
+  A: Yes. Your fastest clear for each board size is saved on this device.
+
+### Echo Memory
+
+- URL: https://klenzer.online/echo-memory/
+- Genre: memory game
+- Categories: Memory, Puzzle, Casual, Classic
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Watch the pattern, then repeat it. Each round gets longer.
+
+Echo Memory is a pattern memory game. The game lights up a sequence, and you repeat it by tapping the same pads in the same order. Each round adds one more step, so the sequence gets longer and harder to hold in your head. It is a quick way to train short-term memory and concentration.
+
+How to play:
+1. Press Play and watch the pads light up in a pattern.
+2. When the centre says Your turn, tap the pads in the same order.
+3. Get it right and the pattern grows by one step. Get it wrong and the game ends.
+4. Turn sound on for a different note on every pad. It helps your memory.
+
+Tips:
+- Say the colours out loud as they flash.
+- Group the steps in threes, like a phone number.
+- Turn sound on. Hearing the notes is a second clue.
+
+FAQ:
+- Q: Does it need sound?
+  A: No. Sound is optional and can be switched off with the button under the board.
+- Q: What is my score?
+  A: The number of full rounds you repeated correctly.
+- Q: Does it speed up?
+  A: Yes. The lights flash a little faster as the pattern gets longer.
+
+### Block Drop
+
+- URL: https://klenzer.online/block-drop/
+- Genre: falling block puzzle
+- Categories: Puzzle, Arcade, Classic
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Drop and fit blocks to clear lines in this falling-block classic.
+
+Block Drop is a falling-block puzzle in the tradition of the arcade classics. Pieces of different shapes drop from the top of the well, and you move and rotate them to build complete rows. A full row clears, and clearing several rows at once scores much more. A ghost piece shows where the current piece will land, and Hold lets you store a piece for later. The pace rises every ten lines.
+
+How to play:
+1. Pieces fall from the top. Move them left and right and rotate them to fit.
+2. Fill a whole row with no gaps to clear it. Clearing several rows at once scores much more.
+3. The faint ghost piece shows where the current piece will land. Hard drop sends it there instantly.
+4. Hold stores a piece for later, once per drop. The game speeds up every ten lines.
+
+Tips:
+- Keep the stack flat and avoid leaving holes under pieces.
+- Save the long straight piece for clearing four rows at once.
+- Use Hold to rescue an awkward piece rather than forcing it in.
+
+FAQ:
+- Q: How do I play Block Drop on a phone?
+  A: Use the buttons under the board. Tap the board to rotate. Hold the left, right or down buttons to repeat.
+- Q: What does the Hold button do?
+  A: It swaps the falling piece with the one you stored earlier. You can hold once per piece.
+- Q: How is scoring calculated?
+  A: Clearing more rows at once scores more, and the score multiplier rises with your level. Soft and hard drops add a few points too.
+
+### Solitaire Classic Pro
+
+- URL: https://klenzer.online/solitaire-classic/
+- Genre: Klondike solitaire card game
+- Categories: Card, Classic, Casual, Strategy
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Classic Klondike solitaire with undo, hints and smooth drag-and-drop.
+
+Solitaire Classic Pro is Klondike solitaire, the card game most people picture when they hear the word solitaire. Seven columns are dealt, and you build them down in alternating colours while sending cards up to four foundations, one per suit, from ace to king. You can choose Draw 1 or Draw 3, pick Standard or Vegas scoring, and play a daily deal that is guaranteed to be winnable. Undo and hints help when you get stuck.
+
+How to play:
+1. Build the four foundations from ace to king, one suit each.
+2. In the columns, place cards in descending order and alternate red and black.
+3. Only a king can move to an empty column.
+4. Tap the stock to draw one or three cards, depending on your setting.
+
+Tips:
+- Turn over face-down cards before you play from the stock.
+- Do not empty a column unless you have a king ready to fill it.
+
+FAQ:
+- Q: What is the difference between Draw 1 and Draw 3?
+  A: Draw 1 turns one stock card at a time and is easier. Draw 3 turns three and lets you play only the top one.
+- Q: Can every game be won?
+  A: Not every random Klondike deal can be won. The daily challenge uses a deal that can.
+- Q: Is Solitaire Classic Pro free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### 2 Patti
+
+- URL: https://klenzer.online/2-patti-online/
+- Genre: two-card poker-style card game
+- Categories: Card, Strategy, Vs Bots
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Classic Indian three-card poker against the table. Bet, bluff and stack up chips.
+
+2 Patti is a quick Indian card game in the poker family, played here with two cards per player instead of the usual three. You are dealt your hand, decide whether to bet, raise or fold, and try to read the table before the showdown. The best two-card hand takes the pot. It uses play chips only, there is no real money, and it is meant for players aged 17 and up.
+
+How to play:
+1. Each player gets two cards.
+2. Bet with play chips, or fold if your hand is weak.
+3. The best two-card hand at the showdown wins the pot.
+4. Play chips have no cash value, and there is no real-money play.
+
+Tips:
+- Play tight with weak hands. Folding early saves chips for the hands that are worth betting.
+- Watch how the bot players bet. A sudden raise often means a strong hand, but not always.
+- Know the hand rankings before you sit down, so you can judge quickly whether your two cards are worth playing.
+
+FAQ:
+- Q: How many cards does each player get in 2 Patti?
+  A: Each player gets two cards, and the best two-card hand at the showdown wins the pot.
+- Q: Is 2 Patti played with real money?
+  A: No. It uses virtual play chips only, and the chips have no cash value.
+- Q: Who is 2 Patti for?
+  A: It is a simulated card game for players aged 17 and up.
+
+### Twist 21
+
+- URL: https://klenzer.online/twist-21-cards/
+- Genre: blackjack-style card game
+- Categories: Card, Strategy, Vs Bots, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: A twist on blackjack: get to 21 without going bust.
+
+Twist 21 is blackjack with a twist: alongside the usual draw-or-stand decisions you get action cards that can change a hand in the middle of a round. The goal is still to get as close to 21 as you can without going over, but the action cards add bluffing, surprises and comebacks. You play against two computer rivals, Ava and Rex, and the first to 5 points wins the match. Chips in the game have no cash value.
+
+How to play:
+1. Get as close to 21 as you can without going over.
+2. Decide whether to draw another card or stand on your current total.
+3. Play action cards to change the hand when the moment is right.
+4. Beat your two computer rivals, Ava and Rex. The first to 5 points wins.
+
+Tips:
+- Learn the basic blackjack odds: totals of 12 to 16 are risky to draw on when the dealer shows a weak card, and safer to stand on.
+- Save strong action cards for rounds where they can swing the result, rather than spending them early.
+- Keep an eye on the score. When a rival is close to 5 points, play more carefully to deny them the win.
+
+FAQ:
+- Q: How is Twist 21 different from blackjack?
+  A: It keeps the goal of reaching 21 without going bust, and adds action cards that can change a hand during the round.
+- Q: Who do I play against?
+  A: You play against two computer rivals, Ava and Rex. The first to 5 points wins.
+- Q: Does Twist 21 use real money?
+  A: No. Chips have no cash value.
+
+### Snake
+
+- URL: https://klenzer.online/snake/
+- Genre: Snake arcade game
+- Categories: Arcade, Classic, Action, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Eat, grow and don't hit the walls or yourself.
+
+Snake is the classic arcade game where you steer a growing snake around the board, eating apples to grow longer and score points. Every apple makes the snake longer, and a longer snake is harder to steer without running into a wall or into its own tail. You can choose Easy, Normal or Fast speeds, and turn on Wrap walls so the snake comes out of the opposite side instead of crashing. Swipe, use the arrow keys or tap the on-screen pad to steer.
+
+How to play:
+1. Steer the snake with swipes, the on-screen pad or the arrow keys.
+2. Eat apples to grow and score a point each.
+3. In Classic mode, hitting a wall ends the game. Turn on Wrap walls to pass through the edges instead.
+4. Running into your own body always ends the run. Pick Easy, Normal or Fast to change the speed.
+
+Tips:
+- Plan two turns ahead, not one.
+- Leave room around the edges early. Tight spirals trap you later.
+- Wrap walls mode is easier to survive but harder to fill the board.
+
+FAQ:
+- Q: How do I control the snake on a phone?
+  A: Swipe anywhere on the board, or use the arrow pad underneath it.
+- Q: Is there a pause button?
+  A: Yes. Tap Pause, or press the space bar on a keyboard.
+- Q: Are scores saved?
+  A: Your best score for each speed is saved in this browser.
+
+### Snake.io Arena Rush
+
+- URL: https://klenzer.online/snake-arena-rush/
+- Genre: arena snake game
+- Categories: Arcade, Action, Vs Bots
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Outgrow neon bot snakes in a live arena. Boost, eat mass and top the leaderboard.
+
+Snake.io Arena Rush takes the snake idea into a live arena full of neon bot snakes. You eat glowing mass to grow, boost to chase down smaller snakes or escape bigger ones, and try to make rivals crash into your body so you can collect what they leave behind. The leaderboard shows who is biggest, and one careless turn can end a great run.
+
+How to play:
+1. Move your finger or pointer to steer.
+2. Eat to grow longer.
+3. Hold Boost, or Space, to sprint.
+4. Make rivals run into you, then eat what they leave behind.
+
+Tips:
+- Boost to cross in front of a rival, not to chase from behind.
+- Stay near the edges while you are small.
+
+FAQ:
+- Q: Am I playing against real people?
+  A: No. The other snakes are computer-controlled, so you can start at any time.
+- Q: How is this different from classic Snake?
+  A: You move freely in an open arena with rivals. For the grid version, play our classic Snake game.
+- Q: Is Snake.io Arena Rush free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Flap Hop
+
+- URL: https://klenzer.online/flap-hop/
+- Genre: one-tap flying game
+- Categories: Arcade, Action, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Tap to hop through gaps. Simple to learn, hard to put down.
+
+Flap Hop is a one-tap flying game. Tap to hop upwards, let gravity pull you down, and guide your character through the gaps between obstacles. Each gap you pass scores a point, and the rhythm gets harder to keep as you go. It is simple to learn and hard to put down, and a single run takes only a minute or two.
+
+How to play:
+1. Tap the board to make the bird flap upward. When you do not tap, it falls.
+2. Fly through the gap in each pair of green pillars.
+3. Touching a pillar or the ground ends the run.
+4. Each pillar you pass scores one point. The pillars move a little faster as your score grows.
+
+Tips:
+- Small, steady taps are easier to control than big ones.
+- Look at the next gap, not at the bird.
+- Stay calm after a high score. Most runs end from rushing.
+
+FAQ:
+- Q: Is it one-handed?
+  A: Yes. You only ever tap, so it works well with one thumb.
+- Q: Does it save my best score?
+  A: Yes, on this device.
+- Q: Can I play with a keyboard?
+  A: Yes. Press Space, the Up arrow or W to flap.
+
+### Stack Tower
+
+- URL: https://klenzer.online/stack-tower/
+- Genre: stacking arcade game
+- Categories: Arcade, Casual, Classic
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Time your taps to stack blocks into the tallest tower.
+
+Stack Tower is a timing game. Blocks slide back and forth above a tower, and you tap to drop each one on top of the block below. Any part that hangs over the edge is cut off, so the block gets smaller with every imperfect drop. A perfect drop keeps the full size. The goal is to build the tallest tower you can.
+
+How to play:
+1. A block slides left and right above the tower.
+2. Tap anywhere to drop it. It lands on the block below.
+3. Any part that hangs over the edge is cut away, so the tower gets narrower.
+4. Land a block exactly on top for a Perfect. Three Perfects in a row make the block grow back a little.
+
+Tips:
+- Watch the edge, not the middle of the block.
+- Tap just as the block lines up, not when it arrives. Your finger takes a moment.
+- Chain Perfects early. A wide tower is much easier to keep going.
+
+FAQ:
+- Q: How do I drop the block on a phone?
+  A: Tap anywhere on the game board.
+- Q: What counts as a Perfect?
+  A: Landing within a few pixels of the block below. It scores double and keeps the block full size.
+- Q: Does the game get faster?
+  A: Yes. The block moves faster as the tower grows.
+
+### Beat Tiles
+
+- URL: https://klenzer.online/beat-tiles/
+- Genre: rhythm reflex game
+- Categories: Arcade, Action, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Tap the tiles in rhythm and don't miss a beat.
+
+Beat Tiles is a reflex game where dark tiles fall down four columns and you tap each one before it reaches the bottom. Tapping a white tile, or missing a dark tile, ends the run. The tiles fall faster as your score climbs. On a keyboard you can use D, F, J and K for the four columns.
+
+How to play:
+1. Each row has one dark tile. Tap it before it reaches the bottom.
+2. Always tap the lowest dark tile first.
+3. Tapping a white tile, or letting a dark tile slip past the bottom, ends the game.
+4. The tiles fall faster as your score climbs.
+
+Tips:
+- Look one or two rows ahead of the one you are tapping.
+- Use both thumbs, one for each side of the board.
+- Stay relaxed. Tense, jumpy taps cause most misses.
+
+FAQ:
+- Q: What happens if I tap the wrong column?
+  A: The game ends right away, so tap carefully.
+- Q: Can I use two fingers?
+  A: Yes. Two thumbs is the fastest way to play.
+- Q: Which keys work on a computer?
+  A: D, F, J and K, or the arrow keys, for the four columns.
+
+### Dodge Rush
+
+- URL: https://klenzer.online/dodge-rush/
+- Genre: dodging arcade game
+- Categories: Arcade, Action
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Weave through obstacles at rising speed. How long can you survive?
+
+Dodge Rush is a survival arcade game. You steer through a stream of obstacles that come at you faster and faster, and the run ends the moment you are hit. It is all about quick reactions, reading the gaps and staying calm as the speed rises. Your score is how long you survive.
+
+How to play:
+1. Put a finger on the board and drag left or right. Your ship follows.
+2. Steer around the falling rocks. Each hit costs one of your three lives.
+3. Fly into the yellow stars for 25 bonus points each.
+4. Your score also grows every second you survive, and the rocks fall faster over time.
+
+Tips:
+- Keep your finger low on the screen so you can see the board.
+- Small moves beat big swerves.
+- Do not chase a star into a crowd of rocks.
+
+FAQ:
+- Q: How many lives do I get?
+  A: Three. After a hit your ship blinks and cannot be hit for a moment.
+- Q: How is the score worked out?
+  A: Ten points per second survived, plus 25 for every star.
+- Q: Can I play with a mouse?
+  A: Yes. Click and drag, or just use the arrow keys.
+
+### ZigZag Neon
+
+- URL: https://klenzer.online/zigzag-neon/
+- Genre: one-tap zigzag game
+- Categories: Arcade, Action, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Tap to turn! Ride the glowing neon zigzag, grab gems and chain PERFECT combos.
+
+ZigZag Neon is a one-tap game on a glowing zigzag track. Your ball rolls forward on its own, and each tap switches its direction between the two diagonals. Turn too early or too late and you fall off the edge. Turning right on a corner earns a Perfect, and several Perfects in a row build a combo. Gems along the track add to your score.
+
+How to play:
+1. Tap or press Space to switch direction.
+2. Stay on the track. Falling off ends the run.
+3. Turn right on a corner for a Perfect.
+4. Collect gems along the way.
+
+Tips:
+- Tap in rhythm with the track, not with the ball.
+- Look two corners ahead.
+
+FAQ:
+- Q: What is a Perfect?
+  A: A turn made right at the corner. Several in a row build a combo.
+- Q: Can I play it with one hand?
+  A: Yes. The whole game uses a single tap.
+- Q: Is ZigZag Neon free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Neon Lane Dash
+
+- URL: https://klenzer.online/neon-lane-dash/
+- Genre: lane runner game
+- Categories: Arcade, Action
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Dash through neon lanes, dodge obstacles and chase your best distance at rising speed.
+
+Neon Lane Dash is a fast runner played across three neon lanes. You switch lanes to dodge obstacles and collect pickups while the speed keeps rising and the distance counter climbs. It is easy to start and rewards quick reactions and forward planning as the lanes fill up.
+
+How to play:
+1. Swipe left or right to change lane, or use A and D or the arrow keys.
+2. Swipe up to jump over barriers. W, the up arrow and Space also work.
+3. Swipe down to slide under lasers, or press S or the down arrow.
+4. Collect coins for new skins, and grab shields and magnets on the way.
+
+Tips:
+- Look at the far end of the track, not at your runner.
+- The middle lane gives you two ways out, so return to it when the track is clear.
+
+FAQ:
+- Q: What does the shield do?
+  A: It absorbs one hit, so you can keep running.
+- Q: What are coins for?
+  A: You spend them on runner skins in the shop.
+- Q: Is Neon Lane Dash free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Stack Ball Smash
+
+- URL: https://klenzer.online/stack-ball-smash/
+- Genre: helix smash arcade game
+- Categories: Arcade, Action, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Hold to smash through the helix tower, release to bounce, avoid black!
+
+Stack Ball Smash is a helix smash game. A ball bounces down a tower of rotating platforms, and you hold to smash through the coloured sections and release to bounce. Black sections break the ball, so you have to time your smashes and rotate the tower to find a safe path down.
+
+How to play:
+1. Hold your finger down, or hold Space, to smash through the platforms.
+2. Release to bounce in place.
+3. Never smash into a black section.
+4. Reach the bottom to finish the level.
+
+Tips:
+- Use short holds while the black sections are close together.
+- Watch the spin for a moment. The safe gap comes round at a steady pace.
+
+FAQ:
+- Q: What ends the run?
+  A: Smashing into a black section.
+- Q: Can I play with a keyboard?
+  A: Yes. Hold Space to smash and let go to bounce.
+- Q: Is Stack Ball Smash free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Knife Hit Master
+
+- URL: https://klenzer.online/knife-hit-master/
+- Genre: knife throwing game
+- Categories: Arcade, Action
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Throw knives into spinning targets, dodge your own blades and defeat bosses.
+
+Knife Hit Master is a knife throwing game. You throw knives into a spinning target, and each knife sticks where it lands. If a knife hits another knife already in the target, the throw fails. Targets spin at different speeds and change direction, and boss targets add extra challenge. Apples stuck in the target can be sliced for bonus points.
+
+How to play:
+1. Tap or press Space to throw a knife.
+2. Land every knife in the target to clear the stage.
+3. Hitting a knife that is already stuck ends the run.
+4. Slice apples to unlock new blades. A boss appears every five stages.
+
+Tips:
+- Watch a full turn before your first throw, since some targets change direction.
+- Fill one side first and keep an open area to aim for at the end.
+
+FAQ:
+- Q: How do I unlock new knives?
+  A: Collect apples by hitting them on the target.
+- Q: How often do bosses appear?
+  A: Every fifth stage is a boss.
+- Q: Is Knife Hit Master free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Coin Drop Pusher
+
+- URL: https://klenzer.online/coin-drop-pusher/
+- Genre: coin pusher arcade game
+- Categories: Arcade, Casual, Idle
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Drop coins, push the pile over the lip, win gems and jackpots!
+
+Coin Drop Pusher is a coin pusher game like the machines in an arcade. You drop coins onto a shelf, and a pusher slides back and forth, shoving the pile towards the edge. Coins and prizes that fall over the lip are yours, and gems and jackpots add bigger rewards. Timing your drops to land where the pile is already close to falling is the key.
+
+How to play:
+1. Tap to drop a coin onto the moving shelf.
+2. Coins that fall over the front lip count as wins.
+3. Coins that slip into the side gutters are lost.
+4. Push gems and jackpot pieces over the edge for bigger rewards.
+
+Tips:
+- Drop when the pusher is moving back, so the coin lands flat behind the pile.
+- Drop near the middle. Coins at the edges tend to end up in the gutters.
+
+FAQ:
+- Q: Is this gambling?
+  A: No. The coins are virtual, cannot be bought back or cashed out, and have no real-world value.
+- Q: What are the gutters?
+  A: They are gaps at the sides. Coins that fall there do not count.
+- Q: Is Coin Drop Pusher free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Idle Coin Factory
+
+- URL: https://klenzer.online/idle-coin-factory/
+- Genre: idle clicker game
+- Categories: Idle, Casual, Strategy
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap and swipe on touch screens; mouse and keyboard on computers.
+- Summary: Tap, upgrade machines and hire managers to build a coin factory that earns even while you are away.
+
+Idle Coin Factory is an idle clicker game. You start by tapping to earn coins, then spend them on machines and upgrades that produce coins on their own. Hiring managers keeps production running even while you are away, so the factory keeps earning between visits. The fun is in deciding what to upgrade next to grow your income fastest.
+
+How to play:
+1. Tap Stamp Coin, or press Space, to make your first coins.
+2. Buy and upgrade coin machines so the factory earns by itself.
+3. Hire managers to make machines permanently faster.
+4. After earning $50K in total, prestige to reset for Golden Gears. Each gear adds 25% income for good.
+
+Tips:
+- Use the 10x or MAX buttons once upgrades get cheap compared with your income.
+- Come back later to collect what the factory earned while you were away.
+
+FAQ:
+- Q: Does it earn when the tab is closed?
+  A: Yes. When you return, you collect the coins minted while you were away.
+- Q: What does prestige do?
+  A: It resets your machines and coins in exchange for Golden Gears, which raise income permanently.
+- Q: Is Idle Coin Factory free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Tower Guard TD
+
+- URL: https://klenzer.online/tower-guard-td/
+- Genre: tower defense game
+- Categories: Strategy, Tower Defense, Action
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap, hold or swipe on touch screens; mouse and keyboard on computers.
+- Summary: Place and upgrade turrets to defend your base through 30 waves and tough boss battles.
+
+Tower Guard TD is a tower defense game where you protect the Nexus Core across 30 waves of enemies. You build four kinds of turret on glowing pads: Pulse fires fast bolts at one enemy, Cannon deals splash damage, Cryo slows enemies in an area, and Tesla chains lightning between them. You start with 180 gold and 20 lives, a boss arrives every fifth wave, and surviving all 30 waves wins the game.
+
+How to play:
+1. Tap a glowing pad to build a turret, and tap a turret to upgrade or sell it.
+2. Pulse fires fast bolts at one enemy. Cannon deals splash damage.
+3. Cryo slows enemies in an area. Tesla chains lightning between them.
+4. You start with 180 gold and 20 lives. Survive all 30 waves to win.
+
+Tips:
+- Put Cryo next to a Cannon. Slowed enemies stay in the blast longer.
+- Save gold before waves 5, 10, 15 and so on, when a boss arrives.
+
+FAQ:
+- Q: How many waves are there?
+  A: There are 30, with a boss every fifth wave.
+- Q: Which turret should I build first?
+  A: Pulse is the cheapest at 50 gold, so it is an easy first choice.
+- Q: Is Tower Guard TD free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### WordGrid
+
+- URL: https://klenzer.online/wordgrid/
+- Genre: daily word guessing game
+- Categories: Word, Puzzle, Classic
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Find words in the grid and beat your best score.
+
+WordGrid is a daily word guessing game. You have six tries to find a hidden five-letter word. After each guess, green letters are correct and in the right spot, yellow letters are in the word but in a different spot, and grey letters are not in the word. The Daily word is the same for everyone and changes at midnight, and Practice mode gives unlimited words. WordGrid is an original game made by this site.
+
+How to play:
+1. Type a five-letter word and press Enter. Every guess must be a real word.
+2. Green means the letter is correct and in the right spot. Yellow means it is in the word but in a different spot. Grey means it is not in the word.
+3. You have six guesses. The Daily word is the same for everyone and changes at midnight. Practice gives you as many words as you like.
+4. Share your result as a row of coloured squares without giving away the answer.
+
+Tips:
+- Open with a word that has common letters and different vowels, like STARE or CRANE.
+- Use your second guess to test new letters, not just to repeat the greens.
+- Watch for double letters. A grey letter can still appear once if it is also green or yellow elsewhere.
+
+FAQ:
+- Q: Is there a new word every day?
+  A: Yes. The Daily word changes at midnight in your local time and is the same for all players.
+- Q: Can I play more than once a day?
+  A: Use Practice mode for unlimited random words. Daily mode counts toward your streak.
+- Q: Is WordGrid affiliated with any other word game?
+  A: No. WordGrid is an original game made by this site and is not connected to any other game or publisher.
+
+### Word Link Cascade
+
+- URL: https://klenzer.online/word-link-cascade/
+- Genre: word connect puzzle
+- Categories: Word, Puzzle, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap or drag on touch screens; mouse and keyboard on computers.
+- Summary: Swipe the letter wheel to fill the crossword. 30+ levels and bonus words.
+
+Word Link Cascade is a word connect puzzle. Letters sit on a wheel, and you swipe across them to spell words that fill a crossword grid. There are more than 30 levels, and finding bonus words that are not in the grid earns extra rewards. It is a relaxing vocabulary game that gets more challenging as the levels go on.
+
+How to play:
+1. Swipe across letters to spell a word, or tap them one by one and tap the word to submit.
+2. Words need at least three letters.
+3. Fill every space in the crossword to finish the level.
+4. Find bonus words that are not in the grid to earn coins.
+
+Tips:
+- Start with three-letter words. They reveal letters for the longer ones.
+- Try adding S, ED or ER to words you have already found.
+
+FAQ:
+- Q: What are bonus words?
+  A: Real words you can make from the wheel that are not in the crossword.
+- Q: What is the shortest word allowed?
+  A: Three letters.
+- Q: Is Word Link Cascade free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+### Trivia Duel Blitz
+
+- URL: https://klenzer.online/trivia-duel-blitz/
+- Genre: trivia quiz game
+- Categories: Trivia, Word, Vs Bots, Casual
+- Price: Free. Download: none. Registration: none.
+- Platforms: web browsers on phone, tablet and desktop. Controls: Tap and swipe on touch screens; mouse and keyboard on computers.
+- Summary: 60-second rapid-fire trivia duel against a live rival. Challenge a friend!
+
+Trivia Duel Blitz is a rapid-fire trivia game. You answer quiz questions against a rival in a 60-second duel, and fast correct answers score more. Questions cover general knowledge, so it is a fun way to test what you know. You can challenge a friend and compare scores.
+
+How to play:
+1. Read the question and tap an answer, or press 1 to 4.
+2. Answer quickly for a bigger bonus.
+3. Get five in a row to start a hot streak.
+4. Finish with a higher score than your opponent.
+
+Tips:
+- Rule out the wrong answers first. Two are often easy to spot.
+- Protect a streak: a slower correct answer beats a fast wrong one.
+
+FAQ:
+- Q: Do I need an account?
+  A: No. Open the page and play.
+- Q: Can I play on a computer?
+  A: Yes. Keys 1 to 4 pick an answer.
+- Q: Is Trivia Duel Blitz free?
+  A: Yes. It runs in your browser with no download or sign-up. Some extras can be unlocked by watching an ad where ads are available.
+
+## Category hubs and collections
+
+### Free Puzzle Games Online
+
+- URL: https://klenzer.online/puzzle-games/
+
+Puzzle games are the easiest way to give your brain a workout without any pressure. On this page you will find every free puzzle game on Klenzer Games, from quick number-merging rounds in Merge 2048 to careful logic in Minesweeper and calm sorting in Water Sort Alchemy. Every game runs straight in your browser, so there is nothing to install and no account to create.
+
+Puzzles reward patience and planning more than fast reflexes. Some, like Block Drop and Bubble Pop Blitz, mix puzzle thinking with arcade speed. Others, like Parking Jam Escape and Wood Block 1010 Zen, let you take as long as you like on each move. Pick the style that suits your mood, and use the guides linked below when you want to improve.
+
+- Q: Are these puzzle games free?
+  A: Yes. Every puzzle game on Klenzer Games is free to play in your browser, with no download and no sign-up.
+- Q: Can I play puzzle games on my phone?
+  A: Yes. The games are built for touch screens as well as mouse and keyboard, so they work on phones, tablets and computers.
+- Q: Which puzzle game should a beginner start with?
+  A: Merge 2048 and Wood Block 1010 Zen are easy to learn. Color Sort and Parking Jam Escape are good next steps if you enjoy planning.
+- Q: Do I need an internet connection to keep playing?
+  A: You need to load the page once. After that, most games keep running in the open tab.
+
+### Free Arcade Games Online
+
+- URL: https://klenzer.online/arcade-games/
+
+Arcade games are built around quick reactions, rising speed and the urge to beat your best score. This page collects every free arcade game on Klenzer Games, from the classic Snake and Brick Breaker Neon to one-tap challenges like Flap Hop and ZigZag Neon. All of them start instantly in your browser on a phone or computer.
+
+Arcade games are perfect when you want something energetic for a few minutes. Most runs are short, the rules are simple, and every retry is a chance to go a little further than last time.
+
+- Q: What are the best free arcade games to play online?
+  A: Snake, Brick Breaker Neon, Flap Hop, ZigZag Neon and Stack Tower are popular picks. All of them are free and play instantly in your browser.
+- Q: Do arcade games work on mobile browsers?
+  A: Yes. The arcade games here support touch controls, and many use simple taps or swipes.
+- Q: Are these arcade games unblocked?
+  A: They run on this website in a normal browser tab. Whether a network allows the site depends on that network's own rules.
+- Q: Can I play arcade games without downloading anything?
+  A: Yes. There is nothing to install. Open a game page and play.
+
+### Free Board Games Online
+
+- URL: https://klenzer.online/board-games/
+
+Board games are about planning, reading the position and making the best move with the information you have. On Klenzer Games you can play two classic board games against the computer for free: Chesz, a full game of chess with 50 bot levels, and Ludoo Skanely, a version of Ludo with snakes on the board.
+
+Playing against bots means you never have to wait for another player. Start a game whenever you like, choose a challenge that suits you, and practise as often as you want.
+
+- Q: Can I play board games online for free?
+  A: Yes. Chesz and Ludoo Skanely are free to play in your browser, with no download and no sign-up.
+- Q: Can I play chess online against the computer?
+  A: Yes. Chesz lets you play chess against bots across 50 difficulty levels.
+- Q: Can I play Ludo with the computer?
+  A: Yes. In Ludoo Skanely you can play against one bot or three bots.
+- Q: Do these board games work on phones?
+  A: Yes. Both games use tap controls and scale to phone screens.
+
+### Free Card Games Online
+
+- URL: https://klenzer.online/card-games/
+
+Card games mix luck, memory and judgement in a way few other games do. This page brings together the free card games on Klenzer Games: Solitaire Classic Pro for a quiet solo game, Twist 21 for blackjack with action cards, and 2 Patti for a quick two-card showdown against the table.
+
+All three play instantly in your browser. The games that use chips use play chips only, with no real money and no cash value.
+
+- Q: Which card games can I play free online here?
+  A: Solitaire Classic Pro, Twist 21 and 2 Patti are free to play in your browser.
+- Q: Are these card games real-money games?
+  A: No. There is no real-money play. Any chips are play chips with no cash value.
+- Q: Can I play solitaire on my phone?
+  A: Yes. Solitaire Classic Pro supports touch drag-and-drop and works on phones and computers.
+- Q: Is there a daily solitaire challenge?
+  A: Yes. Solitaire Classic Pro includes a daily deal that is guaranteed to be winnable.
+
+### Free Strategy Games Online
+
+- URL: https://klenzer.online/strategy-games/
+
+Strategy games reward thinking ahead. Instead of reacting to whatever happens next, you make a plan, protect your weak spots and look for the move that gives you an advantage later. This page collects the free strategy games on Klenzer Games, including chess, tower defense, Ludo with snakes and logic puzzles.
+
+Every game here plays in your browser, and most let you play against computer opponents or against the puzzle itself, so you can take your time.
+
+- Q: What strategy games can I play free online?
+  A: Chesz, Tower Guard TD, Ludoo Skanely, Minesweeper, Parking Jam Escape and Idle Coin Factory are all free strategy games on this site.
+- Q: Is tower defense a strategy game?
+  A: Yes. Tower defense games are about planning placement, upgrades and resources to stop waves of enemies.
+- Q: Are these strategy games good for beginners?
+  A: Yes. Chesz has beginner bot levels, and the puzzles start with gentle early levels.
+- Q: Do I need to download anything?
+  A: No. All games run in your browser.
+
+### Free Word Games Online
+
+- URL: https://klenzer.online/word-games/
+
+Word games are a fun way to stretch your vocabulary and practise spelling and pattern recognition. On Klenzer Games you can play WordGrid, a daily five-letter guessing game, Word Link Cascade, a word connect puzzle with more than 30 levels, and Trivia Duel Blitz for quick general-knowledge questions.
+
+All of them are free and play in your browser, on a phone or a computer.
+
+- Q: What free word games can I play online?
+  A: WordGrid and Word Link Cascade are free word games on Klenzer Games, and Trivia Duel Blitz offers quick quiz questions.
+- Q: Is there a new WordGrid word every day?
+  A: Yes. The Daily word changes at midnight in your local time and is the same for everyone.
+- Q: Are these word games in English?
+  A: Yes. The word games on this site use English words.
+- Q: Can I play word games on my phone?
+  A: Yes. Both word games work with touch controls on phones and tablets.
+
+### Free Trivia Games Online
+
+- URL: https://klenzer.online/trivia-games/
+
+Trivia games test what you know across general knowledge, and they are great for a quick challenge with friends. On Klenzer Games, Trivia Duel Blitz is a 60-second rapid-fire quiz duel against a rival, where fast correct answers score more. You can challenge a friend and compare scores.
+
+If you enjoy trivia, you will probably also like the word games and brain puzzles linked on this page.
+
+- Q: Is there a free trivia game on this site?
+  A: Yes. Trivia Duel Blitz is free to play in your browser.
+- Q: How long is a trivia duel?
+  A: Each duel lasts 60 seconds.
+- Q: Can I challenge a friend?
+  A: Yes. Trivia Duel Blitz lets you challenge a friend and compare scores.
+- Q: Does trivia work on mobile?
+  A: Yes. It works on phones, tablets and computers.
+
+### Free Idle Games Online
+
+- URL: https://klenzer.online/idle-games/
+
+Idle games are relaxed games about growth. You start small, earn your first coins, and invest them in upgrades that earn more, until your game keeps growing even when you are not tapping. Idle Coin Factory is the idle clicker on Klenzer Games, and this page also lists easy-going games that pair well with it.
+
+Idle games are perfect for players who like steady progress without time pressure.
+
+- Q: What is an idle game?
+  A: An idle game is a game where progress continues automatically after you buy upgrades, even when you are not actively playing.
+- Q: Is Idle Coin Factory free?
+  A: Yes. It is free to play in your browser with no download and no sign-up.
+- Q: Does my idle factory keep earning when I close the game?
+  A: Managers keep production running while you are away, so you can collect earnings when you return.
+- Q: Can I play idle games on mobile?
+  A: Yes. Idle Coin Factory works with touch controls on phones and tablets.
+
+### Free Action Games Online
+
+- URL: https://klenzer.online/action-games/
+
+Action games are all about speed, timing and reactions. This page gathers the free action games on Klenzer Games, from dodging obstacles in Dodge Rush to smashing down a helix tower in Stack Ball Smash and defending against waves in Tower Guard TD.
+
+Most action games here use simple controls, so you can start playing in seconds on a phone or computer.
+
+- Q: What free action games can I play online?
+  A: Dodge Rush, Neon Lane Dash, Knife Hit Master, Stack Ball Smash, ZigZag Neon, Snake.io Arena Rush, Tower Guard TD and more are free on this site.
+- Q: Do action games work on phones?
+  A: Yes. They support touch controls such as taps, holds and swipes.
+- Q: Are action games free?
+  A: Yes. All games on Klenzer Games are free to play in your browser.
+- Q: Do I need to install anything?
+  A: No. Open a game page and play.
+
+### Free Casual Games Online
+
+- URL: https://klenzer.online/casual-games/
+
+Casual games are easy to learn, relaxing to play and perfect for a few spare minutes. This page collects the free casual games on Klenzer Games, including sorting puzzles, merge games, tile matching, stacking and simple one-tap arcade games.
+
+You do not need any gaming experience to enjoy them. Most explain their controls in a few words, and many have no timer at all.
+
+- Q: What are casual games?
+  A: Casual games are games with simple rules that are easy to learn and play in short sessions.
+- Q: Which casual games are most relaxing?
+  A: Water Sort Alchemy, Triple Tile Zen, Wood Block 1010 Zen and Color Sort are calm choices with no timer.
+- Q: Are casual games free?
+  A: Yes. All games on Klenzer Games are free to play.
+- Q: Can I play casual games on my phone browser?
+  A: Yes. They are designed for touch screens.
+
+### Free Memory Games Online
+
+- URL: https://klenzer.online/memory-games/
+
+Memory games train you to remember patterns, positions and sequences. Echo Memory is the main memory game on Klenzer Games: watch a sequence light up, then repeat it, with one more step added each round. This page also lists games that exercise memory in other ways, such as remembering tile positions or tracking cards.
+
+Short daily sessions of memory games are a fun way to practise focus and recall.
+
+- Q: What memory games can I play free online?
+  A: Echo Memory is a free pattern memory game, and Triple Tile Zen, Minesweeper and Solitaire also exercise memory.
+- Q: Are memory games good for the brain?
+  A: Memory games are a fun way to practise focus and recall. They are entertainment, not a medical treatment.
+- Q: Does Echo Memory get harder?
+  A: Yes. Each round adds one more step to the sequence.
+- Q: Can I play memory games on a phone?
+  A: Yes. Echo Memory works with taps on phones and clicks on computers.
+
+### Free Merge Games Online
+
+- URL: https://klenzer.online/merge-games/
+
+Merge games are built on one satisfying idea: put two matching things together and they become something bigger. This page collects the free merge games on Klenzer Games: Merge 2048, where sliding tiles combine into higher numbers; Fruit Merge Drop, where fruit grows all the way to a watermelon; and Hexa Merge Blitz, where numbered hexagons set off chain reactions.
+
+Merge games are easy to learn and hard to master, because every merge takes up or frees space in a different way.
+
+- Q: What are merge games?
+  A: Merge games are puzzles where matching pieces combine into a larger or higher-value piece.
+- Q: Which merge games are free here?
+  A: Merge 2048, Fruit Merge Drop and Hexa Merge Blitz are free to play in your browser.
+- Q: Is the watermelon the biggest fruit?
+  A: Yes. In Fruit Merge Drop the watermelon is the biggest fruit.
+- Q: Do merge games work on mobile?
+  A: Yes. They use swipes, taps and drag controls that work on touch screens.
+
+### Free Sorting Games Online
+
+- URL: https://klenzer.online/sorting-games/
+
+Sorting games are calm, satisfying puzzles where you untangle mixed colours one move at a time. Klenzer Games has three free sorting games: Color Sort, Water Sort Alchemy and Nut & Bolt Sort. Each one asks you to group matching colours, and each one rewards careful planning.
+
+There is no timer, so you can think through each move and undo mistakes by planning ahead.
+
+- Q: Which sorting games can I play free online?
+  A: Color Sort, Water Sort Alchemy and Nut & Bolt Sort are free sorting games on this site.
+- Q: Are sorting games timed?
+  A: No. The sorting games here have no timer, so you can play at your own pace.
+- Q: How do I solve a hard sorting level?
+  A: Keep an empty tube free, avoid mixing colours, and plan how to uncover buried colours.
+- Q: Do sorting games work on phones?
+  A: Yes. Tap a tube or bolt to select it, then tap where to pour or move.
+
+### Free Tower Defense Games Online
+
+- URL: https://klenzer.online/tower-defense-games/
+
+Tower defense games are strategy games where you place defensive towers along a path to stop waves of enemies from reaching your base. Tower Guard TD is the tower defense game on Klenzer Games, with 30 waves, four turret types and a boss every fifth wave.
+
+This page explains how tower defense works, how to get started in Tower Guard TD, and which other strategy games you might enjoy.
+
+- Q: Is there a free tower defense game here?
+  A: Yes. Tower Guard TD is free to play in your browser.
+- Q: How many waves are in Tower Guard TD?
+  A: There are 30 waves, with a boss every fifth wave.
+- Q: Which turret should I build first?
+  A: Pulse is the cheapest at 50 gold, so it is an easy first choice.
+- Q: Does tower defense work on mobile?
+  A: Yes. Tap a pad to build and tap a turret to upgrade or sell it.
+
+### Free Classic Games Online
+
+- URL: https://klenzer.online/classic-games/
+
+Some games never go out of style. Snake, solitaire, Minesweeper, chess, Ludo and 2048 have been played for years because their rules are simple and their challenges never get old. This page collects the free classic games on Klenzer Games, all playable instantly in your browser.
+
+Whether you want a nostalgic round of Snake or a thoughtful game of chess, you can start playing in seconds.
+
+- Q: Which classic games can I play free online?
+  A: Snake, Solitaire Classic Pro, Minesweeper, Chesz, Ludoo Skanely, Merge 2048, Block Drop and more are free on this site.
+- Q: Can I play classic games without downloading?
+  A: Yes. All classic games here run in your browser.
+- Q: Do classic games work on phones?
+  A: Yes. They support touch controls and work on phones, tablets and computers.
+- Q: Are these games free?
+  A: Yes. Every game on Klenzer Games is free to play.
+
+### Free Online Games
+
+- URL: https://klenzer.online/free-online-games/
+
+Welcome to the full collection of free online games on Klenzer Games. There are 35 games here, covering puzzles, arcade action, board games, card games, word games and trivia. Every game opens in your browser and starts playing straight away, with no download, no installation and no account.
+
+Use this page as your starting point. Browse the full list below, jump into a category, or open one of the guides if you want tips before you play.
+
+- Q: Are all the games on this site free?
+  A: Yes. All 35 games on Klenzer Games are free to play in your browser.
+- Q: Do I need to sign up to play?
+  A: No. There is no sign-up and no account.
+- Q: Do free online games work on mobile?
+  A: Yes. The games support touch controls and work on phones and tablets as well as computers.
+- Q: How many free games are there?
+  A: There are 35 free games across puzzle, arcade, board, card, word and trivia categories.
+
+### Browser Games With No Download
+
+- URL: https://klenzer.online/browser-games-no-download/
+
+Browser games are games that run directly inside a web browser, with no download and no installation. All 35 games on Klenzer Games are HTML5 browser games, so you can play them in Chrome, Safari, Edge, Firefox and other modern browsers on phones, tablets and computers.
+
+This page explains why no-download games are convenient and lists every game you can play right now.
+
+- Q: Can I play games without downloading anything?
+  A: Yes. Every game on Klenzer Games runs in your browser with no download.
+- Q: Which browsers are supported?
+  A: Modern browsers such as Chrome, Safari, Edge and Firefox can run these HTML5 games.
+- Q: Do browser games work on iPhone and Android?
+  A: Yes. Open the game page in your mobile browser and play with touch controls.
+- Q: Are browser games free?
+  A: Yes. All games on this site are free to play.
+
+### Unblocked Games: Free Browser Games
+
+- URL: https://klenzer.online/unblocked-games/
+
+People often search for unblocked games when they want simple browser games that open quickly in a normal web page. Klenzer Games offers 35 free HTML5 games that run in a standard browser tab, with no download, no plug-ins and no sign-up.
+
+Whether a particular network allows any website depends on that network's own rules, so please follow the rules of your school, workplace or network. Where browser games are allowed, this page is a handy list of quick games to play.
+
+- Q: What are unblocked games?
+  A: The term usually means browser games that open in a normal web page without downloads or plug-ins. Access still depends on the rules of the network you use.
+- Q: Are the games on this site free?
+  A: Yes. All 35 games are free to play in your browser.
+- Q: Do these games need Flash or plug-ins?
+  A: No. They are HTML5 games and run in modern browsers.
+- Q: Can I play on a school or work computer?
+  A: Only if the rules of that school, workplace or network allow it.
+
+### Mobile Browser Games
+
+- URL: https://klenzer.online/mobile-browser-games/
+
+Mobile browser games let you play on your phone or tablet without installing an app. All 35 games on Klenzer Games are designed to work with touch controls, so you can tap, swipe and drag your way through puzzles, arcade games, board games and card games.
+
+Open any game page in your mobile browser, turn your phone to the orientation that suits the game, and use the fullscreen button for a bigger view.
+
+- Q: Can I play these games on my phone without an app?
+  A: Yes. Open the game page in your mobile browser and play.
+- Q: Do mobile browser games support touch?
+  A: Yes. The games support taps, swipes and drags.
+- Q: Do these games work on tablets?
+  A: Yes. They scale to tablet screens.
+- Q: Is there a fullscreen mode?
+  A: Yes. Each game page has a fullscreen button.
+
+### Quick 5-Minute Games
+
+- URL: https://klenzer.online/quick-5-minute-games/
+
+Sometimes you only have five minutes. Quick games are made for exactly those moments: short rounds, simple controls and instant restarts. This page lists free games on Klenzer Games that are easy to start and easy to stop.
+
+Most of these games let you finish a round in a few minutes, and many save your best score so you can try to beat it next time.
+
+- Q: What are good 5-minute games?
+  A: Flap Hop, ZigZag Neon, Stack Tower, Snake, WordGrid and Trivia Duel Blitz are good short games.
+- Q: Are quick games free?
+  A: Yes. All games on Klenzer Games are free.
+- Q: Can I play quick games on my phone?
+  A: Yes. They work in mobile browsers with touch controls.
+- Q: Do quick games save my score?
+  A: Most games save your best score on your device.
+
+### Offline-Style Casual Games
+
+- URL: https://klenzer.online/offline-style-casual-games/
+
+Offline-style casual games are single-player games that feel self-contained: no lobbies, no waiting for other players, and no pressure to keep up with anyone. This page lists free games on Klenzer Games that play like classic offline casual games, even though you open them in your browser.
+
+You load the page once, and then you can play at your own pace. Many of these games save progress on your device.
+
+- Q: What are offline-style casual games?
+  A: They are single-player games that do not need other players and feel self-contained, like classic solitaire or block puzzles.
+- Q: Do I need internet to open these games?
+  A: You need internet to load the page. After loading, most games keep running in the open tab.
+- Q: Are these games free?
+  A: Yes. All games on Klenzer Games are free.
+- Q: Is progress saved?
+  A: Many games save progress and best scores on your device.
+
+### Best Chess Games Online: Play Chesz Free
+
+- URL: https://klenzer.online/best-chess-games-online/
+
+If you are looking for the best chess games online, the most important things are a clear board, a range of difficulty levels, and the freedom to play whenever you want. Chesz offers all three: a clean chess board, 50 bot levels from beginner to brutal, and instant play in your browser with no download or sign-up.
+
+This page explains what makes a good online chess game, how to get started with Chesz, and which other strategy games you might enjoy.
+
+- Q: What is the best free chess game to play online?
+  A: Chesz is a free chess game on this site that you can play against the computer across 50 bot levels.
+- Q: Can I play chess online without signing up?
+  A: Yes. Chesz needs no sign-up and no download.
+- Q: Is Chesz good for beginners?
+  A: Yes. The lower bot levels are gentle, and move hints help you learn.
+- Q: Can I play chess on my phone?
+  A: Yes. Chesz uses tap controls and works on phones.
+
+### Best Ludo Games Online: Play Ludoo Skanely Free
+
+- URL: https://klenzer.online/best-ludo-games-online/
+
+Ludo is one of the most loved board games in the world, and playing it online means you can start a match any time without gathering friends around a table. Ludoo Skanely is the free Ludo game on Klenzer Games, and it adds a twist: snakes on the board that send tokens backwards.
+
+This page explains what makes a good online Ludo game and how to play Ludoo Skanely.
+
+- Q: What is the best free Ludo game online?
+  A: Ludoo Skanely is a free Ludo game with snakes that you can play against bots in your browser.
+- Q: Can I play Ludo online alone?
+  A: Yes. You can play against one bot or three bots.
+- Q: Is Ludoo Skanely free?
+  A: Yes. It is free with no download and no sign-up.
+- Q: Can I play Ludo on my phone browser?
+  A: Yes. It works with touch controls on phones.
+
+### Best 2048 Games Online: Play Merge 2048 Free
+
+- URL: https://klenzer.online/best-2048-games-online/
+
+2048 became a favourite because it is simple to learn and surprisingly deep. If you are searching for the best 2048 games online, Merge 2048 on Klenzer Games is a free version with swipe controls, keyboard support, Undo and saved progress.
+
+This page explains what to look for in a 2048 game and suggests other merge games to try.
+
+- Q: What is the best free 2048 game online?
+  A: Merge 2048 is a free 2048 game on this site with undo and saved progress.
+- Q: Can I undo a move in Merge 2048?
+  A: Yes. The Undo button takes back your last move.
+- Q: Is 2048 free to play?
+  A: Yes. Merge 2048 is free with no download.
+- Q: Are there other merge games?
+  A: Yes. Fruit Merge Drop and Hexa Merge Blitz are free merge games here.
+
+### Best Solitaire Games Online: Play Klondike Free
+
+- URL: https://klenzer.online/best-solitaire-games-online/
+
+Solitaire is the classic solo card game, and Klondike is the version most people know. If you are looking for the best solitaire games online, Solitaire Classic Pro on Klenzer Games is a free Klondike game with Draw 1 or Draw 3, Standard or Vegas scoring, undo, hints and a daily deal.
+
+This page explains what makes a good online solitaire game and how to play.
+
+- Q: What is the best free solitaire game online?
+  A: Solitaire Classic Pro is a free Klondike solitaire game on this site.
+- Q: What is the difference between Draw 1 and Draw 3?
+  A: Draw 1 turns one stock card at a time and is easier. Draw 3 turns three and lets you play only the top one.
+- Q: Can every solitaire game be won?
+  A: Not every random deal can be won. The daily challenge uses a deal that can.
+- Q: Can I play solitaire on my phone?
+  A: Yes. It supports touch drag-and-drop.
+
+## Guides
+
+### How to Play Chesz: Chess Rules and Beginner Tips
+
+- URL: https://klenzer.online/how-to-play-chesz/
+
+Chesz is free chess against the computer, with 50 bot levels and move hints. If you are new to chess, this guide explains the goal, how each piece moves, and the basic ideas that help beginners win more games. If you already know the rules, skip to the strategy section.
+
+You can play Chesz right now on its game page, linked below.
+
+The goal of chess:
+- Chess is a game for two sides, White and Black. Each side starts with sixteen pieces: one king, one queen, two rooks, two bishops, two knights and eight pawns. The goal is checkmate: attack the enemy king so that it is under attack and has no legal way to escape.
+
+How each piece moves:
+- The king moves one square in any direction. The queen moves any number of squares in any direction, straight or diagonally. Rooks move any number of squares straight, and bishops move any number of squares diagonally.
+- Knights move in an L shape: two squares in one direction and then one square to the side. Knights can jump over other pieces. Pawns move one square forward, or two squares on their first move, and capture one square diagonally forward.
+
+Special moves:
+- Castling lets the king move two squares towards a rook, and the rook jumps to the other side of the king. It is only allowed if neither piece has moved, the squares between them are empty, and the king is not in check or moving through an attacked square.
+- En passant is a special pawn capture that can happen right after an enemy pawn moves two squares past yours. Promotion happens when a pawn reaches the far end of the board: it becomes a queen, rook, bishop or knight.
+
+Playing Chesz in your browser:
+- Open Chesz, choose a bot level, and tap a piece to see where it can go. Tap a highlighted square to move. Start at a low level and move up as you improve. Use hints when you are stuck.
+
+Beginner tips:
+- Control the centre early with pawns and knights.
+- Develop your minor pieces before bringing out the queen.
+- Castle early to keep your king safe.
+- Check for threats before every move, and do not leave pieces undefended.
+- In the endgame, use your king actively.
+
+- Q: How do I move pieces in Chesz?
+  A: Tap or click a piece, then tap the square you want to move it to.
+- Q: What is checkmate?
+  A: Checkmate is when the king is under attack and there is no legal move to escape, block or capture the attacker.
+- Q: Which bot level should a beginner choose?
+  A: Start at Level 1 and move up as you start winning.
+- Q: Is Chesz free?
+  A: Yes. Chesz is free to play in your browser.
+
+### How to Play Ludoo Skanely: Ludo With Snakes
+
+- URL: https://klenzer.online/how-to-play-ludo-snake/
+
+Ludoo Skanely is a free Ludo game with snakes added to the board. It is easy to learn if you know Ludo, and easy to pick up even if you have never played. This guide explains the rules, the snakes, and simple strategy for winning more games.
+
+You can play against one bot or three bots on the game page linked below.
+
+The basics of Ludo:
+- Each player has tokens that start in a yard in one corner of the board. Players take turns rolling a die and moving a token forward by the number rolled. Tokens travel around the board and then up their home column. The first player to bring all their tokens home wins.
+
+Getting tokens out:
+- A token usually needs a roll of six to leave the yard. Rolling a six is valuable early, because it puts another token into play and gives you more choices later.
+
+Capturing and safe squares:
+- If your token lands on a square occupied by an opponent's token, the opponent's token is usually sent back to its yard. Some squares are safe squares, where tokens cannot be captured. Use safe squares to protect tokens that are in danger.
+
+The snakes:
+- Ludoo Skanely adds snakes to the board. If a token lands on a snake's head, it slides back down the snake. This adds luck and comebacks, and it means you should count squares carefully before moving.
+
+Strategy tips:
+- Get more than one token out early.
+- Spread your tokens so you have choices each turn.
+- Chase opponents when you can capture them safely.
+- Avoid landing on snakes, and keep tokens on safe squares when opponents are close.
+- When ahead, move the safest token rather than the furthest.
+
+- Q: How many bots can I play against?
+  A: You can play against one bot or three bots.
+- Q: What do snakes do in Ludoo Skanely?
+  A: Landing on a snake sends your token backwards.
+- Q: How do I win?
+  A: Bring all your tokens home before the other players.
+- Q: Is Ludoo Skanely free?
+  A: Yes. It is free in your browser.
+
+### 2048 Strategy Guide: How to Reach 2048
+
+- URL: https://klenzer.online/2048-strategy-guide/
+
+2048 looks simple, but reaching the 2048 tile takes a clear strategy. This guide explains the corner strategy, how to keep your board organised, and how to recover when things go wrong. You can practise every tip in Merge 2048, linked below.
+
+The main idea is to keep your biggest tile in one corner and build the rest of the board in order around it.
+
+The corner strategy:
+- Choose one corner and keep your highest tile there for the whole game. Build a row next to it with tiles in descending order, such as 512, 256, 128, 64. When tiles merge, the new bigger tile stays close to the corner, and the chain continues.
+
+Limit your directions:
+- Pick two main directions, such as down and left, if your corner is bottom-left. Use the third direction only when needed. Avoid the fourth direction, because it pulls your biggest tile out of the corner and often ruins the order you built.
+
+Keep the board open:
+- Empty cells are your safety margin. Merge small tiles when you can so they do not clutter the board. Avoid creating tiles that are stuck between larger ones with no way to merge.
+
+Recovering from mistakes:
+- If your biggest tile leaves the corner, try to move it back as soon as possible. Use Undo in Merge 2048 to take back a bad swipe. If the board is nearly full, look for merges that free space rather than merges that only add points.
+
+Going beyond 2048:
+- After reaching 2048 you can keep playing. The same strategy works for 4096 and beyond, but the board gets tighter, so keeping order matters even more.
+
+- Q: What is the best strategy for 2048?
+  A: Keep your biggest tile in a corner, build descending rows next to it, and avoid the direction that moves it out of the corner.
+- Q: Can I undo in Merge 2048?
+  A: Yes. Undo takes back your last move.
+- Q: Is 2048 based on luck?
+  A: New tiles appear randomly, but good strategy greatly improves your chances.
+- Q: Can I keep playing after 2048?
+  A: Yes. You can continue to chase higher tiles and scores.
+
+### Minesweeper Tips and Tricks
+
+- URL: https://klenzer.online/minesweeper-tips-and-tricks/
+
+Minesweeper is a logic puzzle where every number tells you something. With the right techniques you can solve boards faster and with fewer guesses. This guide covers the basics, useful patterns and tips for each difficulty. Practise in Minesweeper, linked below, on Easy 9x9, Medium 12x12 or Hard 16x16.
+
+The key is to use logic first and guess only when logic runs out.
+
+How the numbers work:
+- Each number shows how many mines touch that square, including diagonally. A 1 means one of the up to eight surrounding squares is a mine. If you already know where some mines are, the remaining hidden squares around a number become easier to judge.
+
+Starting a board:
+- Open a corner or the middle to reveal a larger area. Look for zeros, which open up neighbouring squares automatically and give you more information.
+
+Useful patterns:
+- If a number equals the number of hidden squares around it, all those hidden squares are mines.
+- If a number equals the number of flagged mines around it, all other hidden squares around it are safe.
+- The 1-2-1 pattern along an edge means the mines are at the two ends, and the square beside the middle number is safe.
+- The 1-2-2-1 pattern along an edge means the mines are under the two 2s.
+
+Flagging strategy:
+- Flag mines when it helps you count, but do not spend too much time flagging every mine. On computers, some players use chording: clicking a number that already has the right number of flags around it to open the remaining neighbours.
+
+Speed tips:
+- Scan the edges of opened areas, where new information appears.
+- Work through obvious moves first.
+- When you must guess, choose the square with the lowest chance of being a mine based on the remaining mine count.
+
+- Q: What does a number mean in Minesweeper?
+  A: It shows how many mines touch that square, including diagonally.
+- Q: What difficulties are available?
+  A: Easy 9x9, Medium 12x12 and Hard 16x16.
+- Q: How do I flag a mine?
+  A: Long-press or right-click a square, or turn on Flag mode.
+- Q: Is Minesweeper free?
+  A: Yes. It is free in your browser.
+
+### Solitaire Winning Strategy
+
+- URL: https://klenzer.online/solitaire-winning-strategy/
+
+Klondike solitaire rewards careful choices. Many games are lost because of moves made too early, such as sending a card to the foundation before it is needed or emptying a column without a king. This guide shares a winning strategy you can use in Solitaire Classic Pro, linked below.
+
+The main goal is to reveal face-down cards as quickly and safely as possible.
+
+Reveal face-down cards first:
+- Face-down cards hide information. Before drawing from the stock, look for moves in the columns that turn over a face-down card. Columns with more face-down cards are usually the best to work on.
+
+Be careful with foundations:
+- Moving aces and twos to the foundations is almost always safe. Higher cards can be useful in the columns, especially if they let you move a stack and reveal a card. Do not rush every card to the foundation.
+
+Use empty columns wisely:
+- Only a king can move into an empty column. Do not empty a column unless you have a king ready, or unless emptying it reveals an important card and you have a plan.
+
+Draw 1 vs Draw 3:
+- Draw 1 lets you reach every stock card more easily. Draw 3 only lets you play the top card of each group of three, so plan which pass through the stock will bring the card you need to the top.
+
+Use undo and hints:
+- If a move leads to a dead end, undo it and try another order. Hints can show moves you missed.
+
+- Q: What is the best solitaire strategy?
+  A: Reveal face-down cards first, be careful moving higher cards to foundations, and only empty columns when a king is ready.
+- Q: Is Draw 1 easier than Draw 3?
+  A: Yes. Draw 1 turns one card at a time, so more cards are reachable.
+- Q: Can every Klondike deal be won?
+  A: No. Some deals cannot be won, but the daily challenge uses a deal that can.
+- Q: Is Solitaire Classic Pro free?
+  A: Yes. It is free in your browser.
+
+### Tower Defense Strategy Guide
+
+- URL: https://klenzer.online/tower-defense-strategy-guide/
+
+Tower defense is about making smart choices with limited gold. This guide explains the turrets in Tower Guard TD, where to place them, when to upgrade, and how to prepare for boss waves. You can try every tip in Tower Guard TD, linked below, across its 30 waves.
+
+Good placement and timing matter more than simply building as many turrets as you can.
+
+Know your turrets:
+- Pulse fires fast bolts at one enemy and costs 50 gold, which makes it a good first turret. Cannon deals splash damage to groups. Cryo slows enemies in an area. Tesla chains lightning between enemies. Each turret has a role, and mixing roles is stronger than using only one type.
+
+Placement:
+- Place turrets where they cover the most path, such as bends, loops and spots where the path passes close twice. Put slowing turrets where enemies will stay in range of damage turrets for longer.
+
+Turret combos:
+- Cryo next to Cannon is a strong combo, because slowed enemies stay in the splash area longer. Tesla works well against groups, and Pulse is reliable against single tough enemies.
+
+Gold and upgrades:
+- Upgrade a few well-placed turrets instead of building many weak ones. Keep some gold in reserve before boss waves, which arrive every fifth wave, so you can upgrade or add a turret when the boss appears.
+
+Boss waves:
+- Bosses take more damage to defeat. Focus your strongest damage on them, slow them down, and make sure they pass as many turrets as possible.
+
+- Q: What is the best first turret in Tower Guard TD?
+  A: Pulse is the cheapest at 50 gold, so it is an easy first choice.
+- Q: How often do bosses appear?
+  A: A boss arrives every fifth wave.
+- Q: How many waves are there?
+  A: There are 30 waves.
+- Q: Is Tower Guard TD free?
+  A: Yes. It is free in your browser.
+
+## Mobile apps
+
+The mobile apps directory is at https://klenzer.online/apps/. Individual app pages remain at their original URLs, such as https://klenzer.online/alarm-klock/, https://klenzer.online/hisaab/ and https://klenzer.online/klenzer-app/, and copies are also available under https://klenzer.online/apps/.
+
+# Apps by Googlinks LLC
+
+> Directory of 29 iPhone and Android apps published by Googlinks LLC. Contact: samayhuf@gmail.com.
+
+## Apps
+
+- [Klenzer AI: Storage Cleaner](https://klenzer.online/klenzer-app/): Free up phone storage in a few taps. Platforms: iPhone, Android. Free to scan and review, with 10 free actions a day. Klenzer Pro removes the daily limit and adds Convert Live Photo to still. Pro is a weekly, monthly or yearly subscription, or a one-time Lifetime unlock. Monthly and yearly plans can start with a 7-day free trial for eligible new subscribers. Prices are shown in the app and can differ by country.
+- [Lulla - Sleep Sounds](https://klenzer.online/lulla/): Calming sounds for faster, deeper sleep. Platforms: iPhone, Android. $4.99/month, annual plan 30% off.
+- [Chezz: City Chess League](https://klenzer.online/chezz/): Chess against bots and real players, with city leaderboards. Platforms: iPhone, Android. Free to start with a premium unlock.
+- [Twist 21](https://klenzer.online/twist-21/): Blackjack meets UNO-style action cards. Platforms: iPhone, Android. Free to play. Optional chip packs from $1.99 to $49.99. Chips have no cash value.
+- [Ludo Meets Snake](https://klenzer.online/ludo-meets-snake/): Classic Ludo with dice you can verify. Platforms: iPhone. Weekly plan $1.99 with a 7-day free trial, monthly $2.99, or annual $19.99.
+- [Alarm Klock](https://klenzer.online/alarm-klock/): An alarm clock that actually gets you out of bed. Platforms: iPhone, Android. 7-day free trial, then $2.99/month or $19.99/year. Cancel in Settings › your name › Subscriptions. Prices can differ by country and are shown in the App Store before you buy.
+- [Klarity](https://klenzer.online/klarity/): Pause before you open the apps that eat your day. Platforms: iPhone. Pricing will be announced at launch.
+- [Pondly](https://klenzer.online/pondly/): A water tracker with a penguin that grows as you hydrate. Platforms: iPhone. Pricing will be announced at launch.
+- [Surefit: Gym & Home Workouts](https://klenzer.online/surefit/): Strength sessions built around you, at home or in the gym. Platforms: iPhone. Beginner sessions, the workout player and progress are free. Surefit Pro is $2.99 a week, $5.99 a month or $29.99 a year, each with a 7-day free trial for new subscribers, or $39.99 lifetime. Prices can differ by country and are shown in the App Store before you buy.
+- [Hybrid Trainer](https://klenzer.online/hyrox-coach/): Hybrid training with an AI coach, at your pace. Platforms: iPhone. Free to start with 20 AI coach replies each month. Final pricing will be announced at launch.
+- [ClearScan](https://klenzer.online/clearscan/): Document scanner with no watermark, ever. Platforms: iPhone. Free core features with an optional subscription.
+- [Scanwise: QR Code Scanner](https://klenzer.online/scanwise/): Scan any QR code or barcode, and know if the link is safe before you open it. Platforms: iPhone. Scanning, Safe-Link Shield, basic QR creation and recent history are free. Scanwise Pro is $2.99 a month or $19.99 a year, each with a 7-day free trial. Prices can differ by country and are shown in the App Store before you buy.
+- [Photo Clutter Sorter](https://klenzer.online/photo-clutter-sorter/): Sort screenshots into lists. Platforms: iPhone. Pricing will be announced at launch.
+- [Photo Info Scanner](https://klenzer.online/photo-info-scanner/): Pull links, text and places out of your photos. Platforms: iPhone, Android. Free trial, then the same plans as our other apps.
+- [Ank Numerology](https://klenzer.online/ank-numerology/): Numerology readings built on the Lo Shu grid. Platforms: iPhone. Free short reading to start. Ank Pro: $1.99/week, $3.99/month or $19.99/year, as shown on the App Store. Prices can differ by country.
+- [Time Kundli](https://klenzer.online/time-kundli/): Kundli and match-making reports, month by month. Platforms: iPhone. Pricing will be announced at launch.
+- [Stargaze](https://klenzer.online/stargaze/): Point your phone at the night sky and learn what you see. Platforms: iPhone. Free to try. Stargaze Pro: $1.99/week with a 7-day free trial. Prices can differ by country and are shown in the App Store before you buy.
+- [Krosz Visa Guide](https://klenzer.online/krosz-visa-guide/): Do I need a visa? Get the answer in seconds. Platforms: iPhone, Android. Free.
+- [Fly Connect](https://klenzer.online/fly-connect/): A network for cabin crew and ground staff. Platforms: iPhone. Pricing will be announced at launch.
+- [Divi Mood](https://klenzer.online/divi-mood/): A mood and cycle tracker with a penguin called Divi. Platforms: iPhone. Free to start. Paid Divi Plus plans, if offered, are shown in the App Store before you buy. Restore purchases in the app. Cancel subscriptions in Settings › your name › Subscriptions.
+- [2 Patti](https://klenzer.online/2-patti/): A two-card take on Teen Patti that plays offline. Platforms: iPhone. Free.
+- [Hisaab](https://klenzer.online/hisaab/): GST billing and accounts for Indian small businesses. Platforms: iPhone. Free for up to 50 bills a month. Monthly and yearly plans for unlimited bills and premium features.
+- [Kids’ Home Workout Buddy](https://klenzer.online/kids-home-workout-buddy/): Short, fun home workouts for children. Platforms: iPhone. Pricing will be announced at launch.
+- [Passvio](https://klenzer.online/passvio/): See where your passport can take you, visa-free. Platforms: iPhone, Android. 7-day free trial, then $2.99/week, $5.99/month, $29.99/year or $39.99 lifetime.
+- [Travel Advisory Alerts](https://klenzer.online/travel-advisory-alerts/): Know if it is safe to travel, and get told when that changes. Platforms: iPhone, Android. 7-day free trial, then $2.99/week, $5.99/month, $29.99/year or $39.99 lifetime.
+- [Flag and Country Quiz](https://klenzer.online/flag-country-quiz/): A flag and country quiz with passport and visa fact rounds. Platforms: iPhone, Android. 7-day free trial, then $2.99/week, $5.99/month, $29.99/year or $39.99 lifetime.
+- [Digital Nomad Visa Finder](https://klenzer.online/digital-nomad-visa-finder/): Enter your income and passport, see every remote-work visa you qualify for. Platforms: iPhone, Android. 7-day free trial, then $2.99/week, $5.99/month, $29.99/year or $39.99 lifetime.
+- [Playsz](https://klenzer.online/playsz/): A private vault for your videos, locked with Face ID. Platforms: iPhone. Pricing will be announced at launch.
+- [Canada PR Guide](https://klenzer.online/canada-pr-guide/): Step-by-step guides to every route to Canadian permanent residence. Platforms: iPhone. 7-day free trial, then $2.99/week, $5.99/month, $29.99/year or $39.99 lifetime.
+
+## Guides
+
+- [iPhone storage guides](https://klenzer.online/guides/)
+- [iPhone storage full: what to do](https://klenzer.online/guides/iphone-storage-full/): Your iPhone says storage is full. See what is using the space, the quickest ways to free it, and what to do when deleting does not help.
+- [iPhone System Data storage: what it is and how to reduce it](https://klenzer.online/guides/iphone-system-data-storage/): System Data is the grey part of your iPhone storage bar. Learn what it contains, why it grows, and which fixes actually reduce it.
+- [Why is my iPhone storage still full after deleting everything?](https://klenzer.online/guides/iphone-storage-full-after-deleting/): Deleted photos and apps but the storage bar did not change? Learn why, and how to get the space back, from Recently Deleted to restarting.
+- [WhatsApp is filling my iPhone storage: how to free space](https://klenzer.online/guides/whatsapp-storage-iphone/): WhatsApp photos, videos and voice notes can use many GB. Find the biggest chats, clear large files, and stop media saving automatically.
+- [Why is my iPhone storage full when I have iCloud?](https://klenzer.online/guides/iphone-storage-full-with-icloud/): iCloud storage and iPhone storage are separate. Learn why your phone can be full with plenty of iCloud space, and how to set iCloud Photos correctly.
+- [Is 64GB enough for an iPhone?](https://klenzer.online/guides/is-64gb-enough-for-iphone/): Is 64GB enough for iPhone? A plain guide to what fits in 64GB, 128GB and 256GB, with photo and video size maths and who should pick which.
+- [What happens when your iPhone storage is full?](https://klenzer.online/guides/what-happens-when-iphone-storage-is-full/): A full iPhone can stop taking photos, installing updates and saving data. See the exact problems, the warning signs, and how to free enough space.
+- [iPhone storage full and you can't delete photos](https://klenzer.online/guides/cant-delete-photos-iphone-storage-full/): Photos will not delete from your iPhone, or storage will not free up? Check synced photos, iCloud, Recently Deleted, and a stuck phone, step by step.
+- [How to free up space on iPhone](https://klenzer.online/guides/how-to-free-up-space-on-iphone/): Free up space on your iPhone fast. Ten fixes ranked by how much space they usually recover, from offloading apps to clearing downloads and videos.
+- [How to clear storage on iPhone](https://klenzer.online/guides/how-to-clear-storage-on-iphone/): Clear iPhone storage by category: apps, photos, Messages, Safari, downloads and System Data. What each clean-up does and what you keep.
+- [How many photos can an iPhone hold?](https://klenzer.online/guides/how-many-photos-fit-on-64gb-128gb-256gb-iphone/): Rough photo counts for 64GB, 128GB and 256GB iPhones, with the maths shown and the reasons your real number will be lower.
+- [How much storage do you need on an iPhone?](https://klenzer.online/guides/how-much-storage-do-i-need-on-iphone/): Pick the right iPhone storage size by how you use your phone: photos, video, games and iCloud. A simple table and how to check your current use.
+
+## Company and policies
+
+- [Support](https://klenzer.online/legal/support/)
+- [Privacy Policy](https://klenzer.online/legal/privacy/)
+- [Terms of Use](https://klenzer.online/legal/terms/)
+
+<!-- seo:start -->
+## Reviews, comparisons and articles
+
+- [CGST + SGST or IGST? How to know which GST to charge on a bill](https://klenzer.online/articles/cgst-sgst-or-igst-which-gst-to-charge/): Same state means CGST + SGST, another state means IGST. How to find the place of supply for goods and services, with examples and what to print on the bill.
+- [Hisaab review: GST bills, UPI QR and udhaar tracking on iPhone](https://klenzer.online/reviews/hisaab-gst-bill-invoice/): A plain review of Hisaab: GST Bill & Invoice for iPhone: voice billing, CGST/SGST/IGST, WhatsApp sharing, the 50-bill free plan, Premium prices and privacy.
+- [Surefit vs Fitbod: short guided sessions, or a full AI gym planner?](https://klenzer.online/compare/surefit-vs-fitbod/): Surefit and Fitbod compared from their App Store listings: features, prices, trials, ratings, size, iOS, languages and privacy, and when each is the better pick.
+- [Surefit review: short, guided strength sessions for home or gym](https://klenzer.online/reviews/surefit-gym-home-workouts/): A plain review of Surefit: Gym & Home Workouts for iPhone: how sessions are built, what is free, Surefit Pro prices, privacy and what it does not do.
+- [Private QR scanner apps for iPhone: nine privacy labels compared](https://klenzer.online/best/private-qr-scanner-apps-iphone/): Which iPhone QR code scanners collect no data, which track you for ads, and which show ads, from each App Store privacy label on 14 December 2026.
+- [Best QR code scanner apps for iPhone: 9 apps compared on price, features and privacy](https://klenzer.online/best/qr-code-scanner-apps-iphone/): Nine iPhone QR code scanner apps compared from their App Store listings: price, trial, size, rating, privacy label and what each does best (Dec 2026).
+- [Scanwise review: a QR code scanner that checks links before they open](https://klenzer.online/reviews/scanwise-qr-code-scanner/): A plain review of Scanwise: QR Code Scanner for iPhone: Safe-Link Shield, code types, what is free, Scanwise Pro pricing, privacy and limits.
+- [A QR code scanner that checks the link before you open it](https://klenzer.online/use-cases/qr-scanner-that-checks-links/): Which iPhone QR scanner apps show or check a link before it opens, what those checks can and cannot catch, and a 30-second routine for unknown QR codes.
+- [How to make a Wi-Fi QR code on iPhone, with or without an app](https://klenzer.online/use-cases/wifi-qr-code-generator-iphone/): Make a Wi-Fi QR code on iPhone: the built-in Passwords app (iOS 18+), or free apps like Scanwise and QR Pro for printable codes. Plus security tips for guests.
+- [What's in the night sky in late December 2026: Ursids, the solstice, a supermoon and the planets](https://klenzer.online/articles/night-sky-late-december-2026/): After the Geminids: how to see the Ursid meteor shower, the December 21 solstice, the Christmas Eve supermoon and the planets in late December 2026.
+- [Stargaze review: a simple AR sky map for iPhone, free vs Pro](https://klenzer.online/reviews/stargaze-ar-sky-map-finder/): A plain review of Stargaze: AR Sky Map Finder for iPhone: Sky Align, Find, the Tonight list, what is free, Stargaze Pro at $2.99 a week, privacy and limits.
+- [Divi Mood vs Clue: a mood journal with a cycle calendar, or a full cycle tracker?](https://klenzer.online/compare/divi-mood-vs-clue/): Divi Mood and Clue compared from their App Store listings: features, prices, ratings, size, iOS, languages and privacy, with where each app is the better pick.
+- [Divi Mood review: a penguin mood journal and cycle calendar for iPhone](https://klenzer.online/reviews/divi-mood-cycle-journal/): A plain review of Divi Mood: Cycle & Journal for iPhone: mood journal, cycle calendar, partner code, Divi Plus prices, privacy and what it does not do.
+- [Lo Shu grid apps for iPhone: five ways to draw your birth chart](https://klenzer.online/best/lo-shu-grid-apps-iphone/): Five iPhone apps that draw a Lo Shu grid from your birth date, compared from App Store listings: price, planes, missing numbers, Kua number and privacy.
+- [Best numerology apps for iPhone: 8 apps compared on price, method and privacy](https://klenzer.online/best/numerology-apps-iphone/): Eight numerology apps for iPhone compared from their App Store listings: price, trial, size, rating, numerology system and privacy label, checked December 2026.
+- [Ank Numerology review: Mulank, Bhagyank, the Lo Shu grid and what Pro costs](https://klenzer.online/reviews/ank-numerology-calculator/): A plain review of Ank: Numerology Calculator for iPhone: Vedic, Chaldean and Western numbers, the Lo Shu grid, name checker, Pro prices, privacy and limits.
+- [Mulank and Bhagyank calculator: how to work them out, and iPhone apps that do it](https://klenzer.online/use-cases/mulank-bhagyank-calculator-app/): Work out your Mulank (root number) and Bhagyank (destiny number) by hand with three examples, then compare iPhone apps that calculate them, from their listings.
+- [Name numerology checker apps: test a spelling on your iPhone before you change it](https://klenzer.online/use-cases/name-numerology-checker-iphone/): How name numerology works, Chaldean vs Pythagorean letter values with a worked example, and five iPhone apps that check a name or spelling, from their listings.
+- [How to stop hitting snooze: 9 habits that make mornings easier](https://klenzer.online/articles/how-to-stop-hitting-snooze/): Why you keep hitting snooze, what morning grogginess really is, and 9 practical habits to stop, from sleep timing and light to alarms that need you awake.
+- [Alarm Klock review: mission alarms, what Premium adds and what to know first](https://klenzer.online/reviews/alarm-klock-wake-up-missions/): A plain review of Alarm Klock, the iPhone alarm that only stops after a wake-up mission: brain and move missions, snooze limits, Premium, privacy and limits.
+- [Klenzer vs Slidebox: which iPhone photo cleaner fits you?](https://klenzer.online/compare/klenzer-vs-slidebox/): Klenzer and Slidebox compared using their App Store listings: features, free limits, pricing, size, iOS support, languages and ratings, with where each one wins.
+- [Klenzer review: what it cleans, what is free and what to know first](https://klenzer.online/reviews/klenzer-ai-storage-cleaner/): A plain review of Klenzer, the iPhone photo and storage cleaner: duplicates, screenshots, large videos, contacts, the free daily limit, Pro, privacy and limits.
+<!-- seo:end -->
+
+## Free browser games
+
+- [All games](https://klenzer.online/games/): 15 free games, no download or sign-up.
+- [Merge 2048](https://klenzer.online/2048-game/): Free sliding-tile puzzle in your browser.
+- [Block Drop](https://klenzer.online/block-drop-game/): Free falling-block puzzle in your browser.
+- [WordGrid](https://klenzer.online/wordgrid-game/): Free daily five-letter word game in your browser.
+- [Snake](https://klenzer.online/snake-game/): Free classic snake in your browser.
+- [Minesweeper](https://klenzer.online/minesweeper-game/): Free classic minesweeper in your browser.
+- [Flap Hop](https://klenzer.online/flap-hop-game/): Free one-tap flying game in your browser.
+- [Color Sort](https://klenzer.online/color-sort-game/): Free colour sorting puzzle with endless levels.
+- [Stack Tower](https://klenzer.online/stack-tower-game/): Free block stacking timing game in your browser.
+- [Beat Tiles](https://klenzer.online/beat-tiles-game/): Free tap-the-tiles reflex game in your browser.
+- [Echo Memory](https://klenzer.online/echo-memory-game/): Free pattern memory game with lights and sounds.
+- [Dodge Rush](https://klenzer.online/dodge-rush-game/): Free space dodging game, drag to steer.
+
+## Free tools
+
+- [Life Path calculator](https://klenzer.online/life-path-calculator/): Works out a Life Path number from a birth date and shows each step.
+- [Lo Shu grid calculator](https://klenzer.online/lo-shu-grid-calculator/): Places the digits of a birth date on the 3x3 Lo Shu grid and lists missing and repeated numbers.
